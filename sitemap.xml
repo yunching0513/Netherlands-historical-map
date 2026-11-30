@@ -162,17 +162,17 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/city/gouda.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/city/dordrecht.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/city/amersfoort.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -187,17 +187,17 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/city/leeuwarden.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/city/zwolle.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/city/deventer.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -212,7 +212,7 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/city/denbosch.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -257,7 +257,7 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/landmark/amersfoort-onze-lieve-vrouwetoren.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -302,7 +302,7 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/landmark/denbosch-sint-jan.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -317,12 +317,12 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/landmark/deventer-lebuinuskerk.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/landmark/dordrecht-grote-kerk.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -337,7 +337,7 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/landmark/gouda-sint-janskerk.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -362,7 +362,7 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/landmark/leeuwarden-oldehove.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -412,12 +412,12 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/landmark/zwolle-sassenpoort.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/index.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -498,6 +498,41 @@
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/hilversum-dudok.html</loc>
     <lastmod>2026-11-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/amersfoort-rd-nulpunt.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/dordrecht-eiland.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/gouda-binnen-de-singels.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/zwolle-stadsgracht.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/deventer-ijsselfront.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/denbosch-vesting-binnendieze.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/leeuwarden-terpen-singels.html</loc>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>

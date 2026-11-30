@@ -109,6 +109,12 @@ Story ↔ archive pairing (send Email 4 with the matching URL, base `https://yun
 | Gelders Archief (Arnhem) / Airborne Museum Hartenstein | `arnhem-1944.html` |
 | Erfgoed Leiden en Omstreken | `leiden-buskruitramp.html` |
 | Gemeentearchief Hilversum / Museum Hilversum | `hilversum-dudok.html` |
+| Archief Eemland (Amersfoort) — and Kadaster itself (RD origin story) | `amersfoort-rd-nulpunt.html` |
+| Regionaal Archief Dordrecht / Nationaal Park De Biesbosch | `dordrecht-eiland.html` |
+| Streekarchief Midden-Holland (Gouda) | `gouda-binnen-de-singels.html` |
+| Collectie Overijssel (Zwolle, Deventer) | `zwolle-stadsgracht.html`, `deventer-ijsselfront.html` |
+| Erfgoed 's-Hertogenbosch (stadsarchief) | `denbosch-vesting-binnendieze.html` |
+| Tresoar / Historisch Centrum Leeuwarden | `leeuwarden-terpen-singels.html` |
 
 > **Onderwerp:** Gratis interactieve kaart "toen en nu" voor [stad] — in te sluiten op uw website
 >

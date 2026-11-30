@@ -761,6 +761,342 @@
           "compare": false
         }
       ]
+    },
+    {
+      "id": "amersfoort-rd-nulpunt",
+      "city": "amersfoort",
+      "landmarks": [
+        "amersfoort-onze-lieve-vrouwetoren"
+      ],
+      "title": {
+        "nl": "Amersfoort, het nulpunt van de Nederlandse kaart",
+        "en": "Amersfoort, the zero point of the Dutch map",
+        "zh": "阿默斯福特：荷蘭地圖的座標原點"
+      },
+      "lede": {
+        "nl": "De Onze Lieve Vrouwetoren in Amersfoort is het centrale punt van de Rijksdriehoeksmeting (RD), het coördinatenstelsel waarin Nederlandse topografische kaarten — ook de Kadasterkaarten op deze site — zijn getekend.",
+        "en": "The Onze Lieve Vrouwetoren in Amersfoort is the central point of the Rijksdriehoeksmeting (RD), the coordinate system in which Dutch topographic maps — including the Kadaster maps on this site — are drawn.",
+        "zh": "阿默斯福特的聖母塔是荷蘭國家三角測量座標系統(Rijksdriehoeksmeting, RD)的中心點；荷蘭的地形圖——包括本站使用的地籍局地圖——都是在這套座標系統中繪製的。"
+      },
+      "body": {
+        "nl": "Bij de landelijke driehoeksmeting van eind 19e / begin 20e eeuw werd de toren gekozen als centraal punt. Om alleen positieve getallen te krijgen kreeg hij de coördinaten x = 155 000 m, y = 463 000 m, zodat heel Nederland in het positieve kwadrant valt. De kerk naast de toren was in 1787 door een buskruitexplosie verwoest en in 1806 gesloopt; de toren bleef staan en werd een meetpunt. Deze site rekent de RD-kaarttegels om naar de webkaart (EPSG:3857) — vergelijk hier de binnenstad rond de toren in 1850 met nu.",
+        "en": "In the national triangulation of the late 19th / early 20th century the tower was chosen as the central point. To keep all numbers positive it was given the coordinates x = 155,000 m, y = 463,000 m, so that the whole country falls in the positive quadrant. The church beside the tower had been destroyed by a gunpowder explosion in 1787 and demolished in 1806; the tower survived and became a survey point. This site reprojects the RD map tiles onto the web map (EPSG:3857) — compare the old town around the tower in 1850 with today.",
+        "zh": "在19世紀末至20世紀初的全國三角測量中，這座塔被選為中心點。為了讓所有數字都是正值，它被賦予 x = 155,000 公尺、y = 463,000 公尺的座標，使整個荷蘭都落在正象限內。塔旁的教堂於1787年因火藥爆炸損毀、1806年拆除，只有塔樓留存，並成為測量基準點。本站將RD座標的地圖圖磚重新投影到網路地圖(EPSG:3857)——在此對照1850年與今日塔樓周邊的老城。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1850 vs. nu (vergelijk)",
+            "en": "1850 vs today (compare)",
+            "zh": "1850年 vs 今日（對照）"
+          },
+          "year": 1850,
+          "lat": 52.1552,
+          "lng": 5.3872,
+          "z": 16,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1900: de binnenstad",
+            "en": "1900: the old town",
+            "zh": "1900年：老城"
+          },
+          "year": 1900,
+          "lat": 52.1565,
+          "lng": 5.388,
+          "z": 15,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "dordrecht-eiland",
+      "city": "dordrecht",
+      "landmarks": [
+        "dordrecht-grote-kerk"
+      ],
+      "title": {
+        "nl": "Dordrecht, stad op een eiland: de Sint-Elisabethsvloed en de Biesbosch",
+        "en": "Dordrecht, a city on an island: the St Elizabeth's flood and the Biesbosch",
+        "zh": "多德雷赫特，島上之城：聖伊莉莎白洪水與比斯博斯"
+      },
+      "lede": {
+        "nl": "In november 1421 overstroomde de Sint-Elisabethsvloed de Grote of Zuid-Hollandse Waard. Dordrecht kwam op een eiland te liggen, en ten oosten van de stad ontstond het zoetwatergetijdengebied de Biesbosch.",
+        "en": "In November 1421 the St Elizabeth's flood inundated the Grote or Zuid-Hollandse Waard. Dordrecht ended up on an island, and east of the town the freshwater tidal wetland of the Biesbosch was formed.",
+        "zh": "1421年11月，聖伊莉莎白洪水淹沒了南荷蘭大圩田(Grote Waard)。多德雷赫特從此位於島上，城市東側則形成了淡水潮汐濕地比斯博斯(Biesbosch)。"
+      },
+      "body": {
+        "nl": "Op de kaart van 1850 is de Biesbosch nog een doolhof van kreken, platen en grienden (wilgenbossen voor hakhout). In de eeuwen na de vloed werd een deel weer ingepolderd. Sinds de afsluiting van het Haringvliet in 1970 als onderdeel van de Deltawerken is het getij er grotendeels verdwenen; sinds 1994 is het gebied Nationaal Park De Biesbosch. Zoom in op de oude haven rond de Grote Kerk om te zien hoe de stad zich aan het water vastklampt.",
+        "en": "On the 1850 map the Biesbosch is still a maze of creeks, sandbanks and 'grienden' (willow coppice). In the centuries after the flood parts were reclaimed again as polders. Since the Haringvliet was closed in 1970 as part of the Delta Works, the tide has largely disappeared; since 1994 the area has been De Biesbosch National Park. Zoom in on the old harbour around the Grote Kerk to see how the town clings to the water.",
+        "zh": "在1850年的地圖上，比斯博斯仍是由潮溝、沙洲與柳樹矮林(grienden)交織的迷宮。洪水後的數百年間，部分土地又被圍墾成圩田。1970年三角洲工程封閉哈靈水道(Haringvliet)後，這裡的潮汐大多消失；自1994年起，此地成為比斯博斯國家公園。放大到大教堂周邊的舊港，可以看到城市如何緊貼水岸而生。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1850 vs. nu: de Biesbosch (vergelijk)",
+            "en": "1850 vs today: the Biesbosch (compare)",
+            "zh": "1850年 vs 今日：比斯博斯（對照）"
+          },
+          "year": 1850,
+          "lat": 51.775,
+          "lng": 4.76,
+          "z": 12,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1900: oude haven en Grote Kerk",
+            "en": "1900: old harbour and Grote Kerk",
+            "zh": "1900年：舊港與大教堂"
+          },
+          "year": 1900,
+          "lat": 51.814,
+          "lng": 4.662,
+          "z": 16,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "gouda-binnen-de-singels",
+      "city": "gouda",
+      "landmarks": [
+        "gouda-sint-janskerk"
+      ],
+      "title": {
+        "nl": "Gouda binnen de singels: Gouwe, Markt en Waag",
+        "en": "Gouda within its moats: the Gouwe, the Markt and the Waag",
+        "zh": "護城河內的豪達：豪威河、市集廣場與過磅房"
+      },
+      "lede": {
+        "nl": "Gouda ontstond waar de Gouwe uitmondt in de Hollandse IJssel en kreeg in 1272 stadsrechten. Tot ver in de 19e eeuw bleef de stad binnen haar singels.",
+        "en": "Gouda grew up where the Gouwe flows into the Hollandse IJssel and received city rights in 1272. Until well into the 19th century the town stayed inside its moats.",
+        "zh": "豪達誕生於豪威河(Gouwe)注入荷蘭艾瑟爾河之處，1272年獲得城市權。直到19世紀後期，城市都未越出護城河的範圍。"
+      },
+      "body": {
+        "nl": "In het hart ligt de driehoekige Markt met het gotische stadhuis (midden 15e eeuw) en de Waag uit 1668 van Pieter Post, waar de kaas werd gewogen. Op de kaart van 1850 zie je het compacte grachtenpatroon met de Sint-Janskerk aan de rand van de Markt; de uitbreidingen buiten de singels volgen pas later. Vergelijk met nu om te zien hoe de historische kern vrijwel onveranderd in een veel grotere stad ligt.",
+        "en": "At its heart lies the triangular Markt with the Gothic town hall (mid-15th century) and Pieter Post's Waag (weigh house) of 1668, where the cheese was weighed. On the 1850 map you can see the compact canal pattern with the Sint-Janskerk near the Markt; the expansions beyond the moats come later. Compare with today to see how the historic core sits almost unchanged inside a much larger town.",
+        "zh": "市中心是三角形的市集廣場，矗立著15世紀中葉的哥德式市政廳，以及1668年由彼得·波斯特(Pieter Post)設計、用來秤量起司的過磅房(Waag)。在1850年的地圖上，可以看到緊湊的運河格局與市集旁的聖約翰教堂；護城河外的擴張要到後來才出現。與今日對照，便能看到歷史核心幾乎原封不動地嵌在一座大得多的城市之中。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1850 vs. nu (vergelijk)",
+            "en": "1850 vs today (compare)",
+            "zh": "1850年 vs 今日（對照）"
+          },
+          "year": 1850,
+          "lat": 52.0115,
+          "lng": 4.7105,
+          "z": 16,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1950: buiten de singels",
+            "en": "1950: beyond the moats",
+            "zh": "1950年：越出護城河"
+          },
+          "year": 1950,
+          "lat": 52.013,
+          "lng": 4.715,
+          "z": 14,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "zwolle-stadsgracht",
+      "city": "zwolle",
+      "landmarks": [
+        "zwolle-sassenpoort"
+      ],
+      "title": {
+        "nl": "Zwolle: de Hanzestad en haar stergracht",
+        "en": "Zwolle: the Hanseatic town and its star-shaped moat",
+        "zh": "茲沃勒：漢薩城市與星形護城河"
+      },
+      "lede": {
+        "nl": "De stadsgracht van Zwolle volgt nog altijd de vorm van de vroegmoderne bastions: een stervormige ring die op elke kaart van 1850 tot nu herkenbaar is.",
+        "en": "Zwolle's town moat still follows the outline of its early-modern bastions: a star-shaped ring recognisable on every map from 1850 to today.",
+        "zh": "茲沃勒的護城河至今仍依循近代早期稜堡的輪廓：一道星形水環，從1850年到今日的每張地圖上都清晰可辨。"
+      },
+      "body": {
+        "nl": "Zwolle werd rijk als Hanzestad (volwaardig lid vanaf 1407); de Sassenpoort is een van de herinneringen aan die tijd. In de 19e eeuw verloren de vestingwerken hun militaire functie en werden de wallen grotendeels omgevormd tot parken en plantsoenen, terwijl de gracht bleef. Op de kaart van 1850 ligt de stad nog vrijwel binnen de ster; vergelijk met nu en zie hoe de groene ring de binnenstad omsluit.",
+        "en": "Zwolle grew rich as a Hanseatic town (a full member from 1407); the Sassenpoort is one of the reminders of that era. In the 19th century the fortifications lost their military role and the ramparts were largely turned into parks and gardens, while the moat remained. On the 1850 map the town still lies almost entirely within the star; compare with today and see how the green ring encloses the old centre.",
+        "zh": "茲沃勒作為漢薩城市而致富(1407年起成為正式成員)，薩森門正是那個時代的見證。19世紀時城防失去軍事功能，城牆大多改建為公園與綠地，護城河則被保留下來。在1850年的地圖上，城市幾乎全在星形範圍內；與今日對照，看看這道綠環如何包圍老城。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1850 vs. nu (vergelijk)",
+            "en": "1850 vs today (compare)",
+            "zh": "1850年 vs 今日（對照）"
+          },
+          "year": 1850,
+          "lat": 52.5125,
+          "lng": 6.093,
+          "z": 15,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1925: de stad groeit",
+            "en": "1925: the town grows",
+            "zh": "1925年：城市擴張"
+          },
+          "year": 1925,
+          "lat": 52.5125,
+          "lng": 6.095,
+          "z": 14,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "deventer-ijsselfront",
+      "city": "deventer",
+      "landmarks": [
+        "deventer-lebuinuskerk"
+      ],
+      "title": {
+        "nl": "Deventer aan de IJssel: een van de oudste steden van Nederland",
+        "en": "Deventer on the IJssel: one of the oldest towns in the Netherlands",
+        "zh": "艾瑟爾河畔的代芬特爾：荷蘭最古老的城市之一"
+      },
+      "lede": {
+        "nl": "Rond 768 stak de missionaris Lebuinus de IJssel over en bouwde hier een houten kerk. Daaruit groeide een handelsstad die later lid werd van de Hanze.",
+        "en": "Around 768 the missionary Lebuinus crossed the IJssel and built a wooden church here. From it grew a trading town that later joined the Hanseatic League.",
+        "zh": "約768年，傳教士萊布伊努斯渡過艾瑟爾河，在此建立一座木造教堂。由此發展出一座商業城市，後來加入了漢薩同盟。"
+      },
+      "body": {
+        "nl": "De binnenstad ligt op de hoge oostoever van de IJssel; vanaf de overkant, bij De Worp, zie je het silhouet met de Lebuïnuskerk. De middeleeuwse structuur is opvallend gaaf: het Bergkwartier rond de Bergkerk werd vanaf de jaren 1960 grootschalig gerestaureerd in plaats van gesloopt. Op de kaart van 1850 is de stad nog compact; vergelijk met nu om te zien dat de groei vooral naar het oosten ging en de rivierzijde open bleef.",
+        "en": "The old town sits on the high east bank of the IJssel; from the opposite bank, at De Worp, you see the skyline with the Lebuïnuskerk. The medieval layout is remarkably intact: the Bergkwartier around the Bergkerk was restored on a large scale from the 1960s instead of being demolished. On the 1850 map the town is still compact; compare with today to see that growth went mainly east while the river side stayed open.",
+        "zh": "老城位於艾瑟爾河較高的東岸；從對岸的德沃普(De Worp)望去，可以看見以萊布伊努斯教堂為中心的天際線。中世紀格局保存得相當完整：貝格教堂周邊的貝格街區(Bergkwartier)自1960年代起大規模修復，而非拆除。在1850年的地圖上城市仍很緊湊；與今日對照，可見城市主要向東擴張，河岸一側則保持開闊。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1850 vs. nu (vergelijk)",
+            "en": "1850 vs today (compare)",
+            "zh": "1850年 vs 今日（對照）"
+          },
+          "year": 1850,
+          "lat": 52.2525,
+          "lng": 6.156,
+          "z": 16,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1950: groei naar het oosten",
+            "en": "1950: growth to the east",
+            "zh": "1950年：向東擴張"
+          },
+          "year": 1950,
+          "lat": 52.2535,
+          "lng": 6.17,
+          "z": 14,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "denbosch-vesting-binnendieze",
+      "city": "denbosch",
+      "landmarks": [
+        "denbosch-sint-jan"
+      ],
+      "title": {
+        "nl": "'s-Hertogenbosch: vesting, Bossche Broek en Binnendieze",
+        "en": "'s-Hertogenbosch: fortress, Bossche Broek and Binnendieze",
+        "zh": "斯海爾托亨博斯：要塞、博斯低地與內迪澤河"
+      },
+      "lede": {
+        "nl": "Eeuwenlang beschermde water de stad: de laaggelegen Bossche Broek kon onder water worden gezet. Pas in 1629 nam Frederik Hendrik de stad na een lang beleg in.",
+        "en": "For centuries water protected the town: the low-lying Bossche Broek could be flooded. Only in 1629 did Frederick Henry take the city after a long siege.",
+        "zh": "數百年來，水是這座城市的屏障：地勢低窪的博斯低地(Bossche Broek)可以引水淹沒。直到1629年，腓特烈·亨德里克才在長期圍城後攻下這座城市。"
+      },
+      "body": {
+        "nl": "Doordat de stad lang vesting bleef, is de Bossche Broek ten zuiden van de binnenstad tot vandaag onbebouwd — op de kaarten van 1850 en nu ligt het groene gebied vrijwel even groot naast de wallen. Binnen de stad loopt de Binnendieze, een middeleeuws stelsel van waterlopen dat deels onder huizen door stroomt; een deel werd in de 20e eeuw overkluisd of gedempt en later weer gerestaureerd. De Sint-Jan torent boven alles uit.",
+        "en": "Because the town long remained a fortress, the Bossche Broek south of the centre is still unbuilt today — on the 1850 map and today the green area lies beside the ramparts at almost the same size. Inside the town runs the Binnendieze, a medieval network of watercourses that partly flows underneath houses; parts were covered or filled in during the 20th century and later restored. St John's Cathedral rises above it all.",
+        "zh": "由於城市長期維持要塞地位，城南的博斯低地至今仍未開發——在1850年與今日的地圖上，這片綠地幾乎以相同大小緊鄰城牆。城內則有內迪澤河(Binnendieze)，一套部分從房屋底下穿流而過的中世紀水道系統；20世紀時部分被加蓋或填平，後來又重新修復。聖若望主教座堂高聳於一切之上。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1850 vs. nu: Bossche Broek (vergelijk)",
+            "en": "1850 vs today: Bossche Broek (compare)",
+            "zh": "1850年 vs 今日：博斯低地（對照）"
+          },
+          "year": 1850,
+          "lat": 51.682,
+          "lng": 5.305,
+          "z": 14,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1900: binnenstad en Sint-Jan",
+            "en": "1900: old town and St John's",
+            "zh": "1900年：老城與聖若望座堂"
+          },
+          "year": 1900,
+          "lat": 51.689,
+          "lng": 5.306,
+          "z": 16,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "leeuwarden-terpen-singels",
+      "city": "leeuwarden",
+      "landmarks": [
+        "leeuwarden-oldehove"
+      ],
+      "title": {
+        "nl": "Leeuwarden: van terpen aan de Middelzee tot stad binnen de singels",
+        "en": "Leeuwarden: from mounds on the Middelzee to a town within its moats",
+        "zh": "呂伐登：從中海畔的土丘到護城河內的城市"
+      },
+      "lede": {
+        "nl": "Leeuwarden groeide uit enkele terpen aan de inmiddels verlande Middelzee en kreeg in 1435 stadsrechten. De stervormige singel rond de binnenstad is op elke kaart terug te vinden.",
+        "en": "Leeuwarden grew out of several dwelling mounds (terpen) on the now silted-up Middelzee and received city rights in 1435. The star-shaped moat around the centre can be found on every map.",
+        "zh": "呂伐登由已淤積的中海(Middelzee)畔數座居住土丘(terp)發展而來，1435年獲得城市權。環繞市中心的星形護城河，在每一張地圖上都找得到。"
+      },
+      "body": {
+        "nl": "De Oldehove staat op de oudste terp; de scheve toren werd in 1532/33 onvoltooid achtergelaten. De Middelzee was toen al grotendeels dichtgeslibd en ingepolderd. Op de kaart van 1850 ligt de stad nog binnen de singels; in de 20e eeuw groeide ze in alle richtingen. In 2018 was Leeuwarden, samen met Valletta, Culturele Hoofdstad van Europa. Vergelijk 1850 met nu en zoek de Oldehove in het noordwesten van de binnenstad.",
+        "en": "The Oldehove stands on the oldest mound; the leaning tower was left unfinished in 1532/33. By then the Middelzee had largely silted up and been reclaimed. On the 1850 map the town still lies within its moats; in the 20th century it grew in every direction. In 2018 Leeuwarden was, together with Valletta, European Capital of Culture. Compare 1850 with today and find the Oldehove in the north-west of the centre.",
+        "zh": "奧德霍夫塔(Oldehove)立於最古老的土丘上；這座斜塔於1532/33年停工、從未完成。那時中海大多已淤積並圍墾成陸。在1850年的地圖上城市仍在護城河內；20世紀時則向四面八方擴張。2018年，呂伐登與瓦勒他(Valletta)並列歐洲文化之都。對照1850年與今日，在市中心西北角找找奧德霍夫塔。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1850 vs. nu (vergelijk)",
+            "en": "1850 vs today (compare)",
+            "zh": "1850年 vs 今日（對照）"
+          },
+          "year": 1850,
+          "lat": 53.2015,
+          "lng": 5.794,
+          "z": 15,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1950: groei buiten de singels",
+            "en": "1950: growth beyond the moats",
+            "zh": "1950年：越出護城河"
+          },
+          "year": 1950,
+          "lat": 53.2,
+          "lng": 5.798,
+          "z": 13,
+          "compare": false
+        }
+      ]
     }
   ]
 }
