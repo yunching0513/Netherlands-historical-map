@@ -4,8 +4,9 @@
 Each story is a short trilingual (NL/EN/ZH) then/now narrative whose "views"
 are deep links into the interactive map (?city=&year=&lat=&lng=&z=&compare=1),
 so every page is both an SEO anchor and an entry point that lands the visitor
-on the exact historical view the text describes. Output: stories/<id>.html and
-a stories/index.html hub. Same bake-and-commit pattern as build_city_pages.py.
+on the exact historical view the text describes. Output: stories/<id>.html, a
+stories/index.html hub, and one stories/thema-<id>.html collection page per
+cross-city theme listed under "themes" in stories.json. Same bake-and-commit pattern as build_city_pages.py.
 
 Usage: python3 tools/build_story_pages.py
 """
@@ -69,7 +70,29 @@ def view_url(city, v, rel=True):
     return ("../index.html?" if rel else SITE + "/?") + q
 
 
-def build_story(s, lm_by_id):
+def themes_for(story_id, themes):
+    return [t for t in themes if story_id in t["stories"]]
+
+
+def theme_block(story_id, themes, by_id):
+    """'Themes' links + up to 4 related stories from the same themes (other cities first)."""
+    ts = themes_for(story_id, themes)
+    if not ts: return ""
+    links = " · ".join(f'<a href="thema-{esc(t["id"])}.html">{esc(t["title"]["nl"])}</a>' for t in ts)
+    city = by_id[story_id]["city"]
+    seen, rel = {story_id}, []
+    for t in ts:
+        for i in t["stories"]:
+            if i not in seen and i in by_id:
+                seen.add(i); rel.append(by_id[i])
+    rel.sort(key=lambda x: x["city"] == city)
+    items = "".join(f'<li><a href="{esc(r["id"])}.html">{esc(r["title"]["nl"])}</a> · {esc(r["title"]["en"])}</li>'
+                    for r in rel[:4])
+    return (f'  <h2>Thema\'s · Themes</h2>\n  <p>{links}</p>\n'
+            + (f'  <ul class="list">{items}</ul>\n' if items else ""))
+
+
+def build_story(s, lm_by_id, themes=(), by_id=None):
     city = s["city"]; cname = CITY_NAMES.get(city, city.title())
     canonical = f"{SITE}/stories/{s['id']}.html"
     t = s["title"]
@@ -100,6 +123,8 @@ def build_story(s, lm_by_id):
         "isPartOf": {"@type": "WebSite", "name": "Oude-Kaart Wandeling", "url": SITE + "/"},
         "citation": f"https://doi.org/{DOI}",
     }
+    ts = themes_for(s["id"], themes)
+    if ts: ld["keywords"] = [t["title"]["nl"] for t in ts] + [t["title"]["en"] for t in ts]
     cite = (f"Wu, Y. (2026). {t['en']}. In <i>Oude-Kaart Wandeling / 荷蘭古地圖散策</i>. "
             f"{canonical}. https://doi.org/{DOI}. Historical maps © Kadaster, CC-BY 4.0.")
     return f"""<!DOCTYPE html>
@@ -135,14 +160,82 @@ def build_story(s, lm_by_id):
   <div class="views">
 {views}
   </div>
-{sections}{lm_html}  <div class="cite"><b>Citeer / Cite:</b> {cite}</div>
+{sections}{lm_html}{theme_block(s["id"], themes, by_id) if by_id else ""}  <div class="cite"><b>Citeer / Cite:</b> {cite}</div>
 {FOOT}
 </body>
 </html>
 """
 
 
-def build_index(stories):
+def build_theme(t, by_id, themes):
+    canonical = f"{SITE}/stories/thema-{t['id']}.html"
+    sts = [by_id[i] for i in t["stories"] if i in by_id]
+    cities = sorted({CITY_NAMES.get(x["city"], x["city"].title()) for x in sts})
+    desc = f"{t['intro']['nl']} {len(sts)} kaartverhalen: {', '.join(cities)}."
+    if len(desc) > 300: desc = desc[:297].rsplit(" ", 1)[0] + "…"
+    items = "\n".join(
+        f'    <li><a href="{esc(x["id"])}.html">{esc(x["title"]["nl"])}</a> '
+        f'<span class="sub">({esc(CITY_NAMES.get(x["city"], x["city"].title()))})</span><br>'
+        f'{esc(x["lede"]["nl"])}<br><span class="sub">{esc(x["title"]["en"])} · {esc(x["title"]["zh"])}</span>'
+        f' · <a href="{esc(view_url(x["city"], x["views"][0]))}">→ kaart / map</a></li>' for x in sts)
+    others = " · ".join(f'<a href="thema-{esc(o["id"])}.html">{esc(o["title"]["nl"])}</a>'
+                        for o in themes if o["id"] != t["id"])
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage",
+          "name": f"{t['title']['nl']} · {t['title']['en']}", "url": canonical, "description": desc,
+          "inLanguage": ["nl", "en", "zh-Hant"], "license": "https://creativecommons.org/licenses/by/4.0/",
+          "isPartOf": {"@type": "CollectionPage", "name": "Kaartverhalen · Map stories", "url": f"{SITE}/stories/index.html"},
+          "mainEntity": {"@type": "ItemList", "numberOfItems": len(sts), "itemListElement": [
+              {"@type": "ListItem", "position": n + 1, "url": f"{SITE}/stories/{x['id']}.html", "name": x["title"]["nl"]}
+              for n, x in enumerate(sts)]}}
+    og = f"{SITE}/assets/og/{sts[0]['city']}.jpg" if sts else f"{SITE}/assets/og-image.jpg"
+    cite = (f"Wu, Y. (2026). {t['title']['en']} [map story collection]. In <i>Oude-Kaart Wandeling / 荷蘭古地圖散策</i>. "
+            f"{canonical}. https://doi.org/{DOI}. Historical maps © Kadaster, CC-BY 4.0.")
+    return f"""<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{esc(t['title']['nl'])} — kaartverhalen over Nederlandse steden | Oude-Kaart Wandeling</title>
+<meta name="description" content="{esc(desc)}" />
+<link rel="canonical" href="{canonical}" />
+<link rel="icon" type="image/svg+xml" href="../icons/icon.svg" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="{esc(t['title']['nl'])} · {esc(t['title']['en'])} · {esc(t['title']['zh'])}" />
+<meta property="og:description" content="{esc(desc)}" />
+<meta property="og:url" content="{canonical}" />
+<meta property="og:image" content="{og}" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="{og}" />
+{HEAD_FONTS}
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+<style>
+{STYLE}
+</style>
+</head>
+<body>
+  <div class="crumb"><a href="../index.html">Oude-Kaart Wandeling</a> &rsaquo; <a href="index.html">Kaartverhalen · Map stories</a> &rsaquo; Thema</div>
+  <h1>{esc(t['title']['nl'])}</h1>
+  <p class="sub">{esc(t['title']['en'])}</p>
+  <p class="sub">{esc(t['title']['zh'])}</p>
+  <p lang="nl">{esc(t['intro']['nl'])}</p>
+  <p lang="en">{esc(t['intro']['en'])}</p>
+  <p lang="zh-Hant">{esc(t['intro']['zh'])}</p>
+  <h2>{len(sts)} kaartverhalen · map stories · 地圖故事</h2>
+  <ul class="list">
+{items}
+  </ul>
+  <h2>Andere thema's · Other themes</h2>
+  <p>{others}</p>
+  <div class="cite"><b>Citeer / Cite:</b> {cite}</div>
+{FOOT}
+</body>
+</html>
+"""
+
+
+def build_index(stories, themes=()):
     canonical = f"{SITE}/stories/index.html"
     items = "\n".join(
         f'    <li><a href="{esc(s["id"])}.html">{esc(s["title"]["nl"])}</a><br>'
@@ -153,7 +246,14 @@ def build_index(stories):
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Kaartverhalen · Map stories",
           "url": canonical, "description": desc,
           "hasPart": [{"@type": "Article", "headline": s["title"]["nl"],
-                       "url": f"{SITE}/stories/{s['id']}.html"} for s in stories]}
+                       "url": f"{SITE}/stories/{s['id']}.html"} for s in stories]
+                     + [{"@type": "CollectionPage", "name": t["title"]["nl"],
+                         "url": f"{SITE}/stories/thema-{t['id']}.html"} for t in themes]}
+    theme_items = "\n".join(
+        f'    <li><a href="thema-{esc(t["id"])}.html">{esc(t["title"]["nl"])}</a> ({len(t["stories"])})<br>'
+        f'<span class="sub">{esc(t["title"]["en"])} · {esc(t["title"]["zh"])}</span></li>' for t in themes)
+    theme_html = (f'  <h2>Thema\'s · Themes · 主題</h2>\n  <ul class="list">\n{theme_items}\n  </ul>\n'
+                  f'  <h2>Alle verhalen · All stories ({len(stories)})</h2>\n') if themes else ""
     return f"""<!DOCTYPE html>
 <html lang="nl">
 <head>
@@ -183,7 +283,7 @@ def build_index(stories):
   openen op precies het jaar en de plek waarover het gaat. · Short stories of how Dutch cities changed,
   each with buttons that open the interactive map at exactly the year and place described. ·
   荷蘭城市變遷的短篇故事，每篇都附有按鈕，直接打開互動地圖上對應的年代與地點。</p>
-  <ul class="list">
+{theme_html}  <ul class="list">
 {items}
   </ul>
 {FOOT}
@@ -193,14 +293,19 @@ def build_index(stories):
 
 
 def main():
-    stories = json.load(open(SRC, encoding="utf-8"))["items"]
+    data = json.load(open(SRC, encoding="utf-8"))
+    stories, themes = data["items"], data.get("themes", [])
+    by_id = {s["id"]: s for s in stories}
     lm = {l["id"]: l for l in json.load(open(LANDMARKS, encoding="utf-8"))["items"]}
     for s in stories:
         with open(os.path.join(OUT, f"{s['id']}.html"), "w", encoding="utf-8") as f:
-            f.write(build_story(s, lm))
+            f.write(build_story(s, lm, themes, by_id))
+    for t in themes:
+        with open(os.path.join(OUT, f"thema-{t['id']}.html"), "w", encoding="utf-8") as f:
+            f.write(build_theme(t, by_id, themes))
     with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as f:
-        f.write(build_index(stories))
-    print(f"wrote {len(stories)} stories + index")
+        f.write(build_index(stories, themes))
+    print(f"wrote {len(stories)} stories + {len(themes)} themes + index")
 
 
 if __name__ == "__main__":
