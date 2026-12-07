@@ -92,13 +92,28 @@ def theme_block(story_id, themes, by_id):
             + (f'  <ul class="list">{items}</ul>\n' if items else ""))
 
 
+def story_og(s):
+    """Per-story then/now card (tools/build_story_og.py), else the city card."""
+    if os.path.exists(os.path.join(ROOT, "assets", "og", "story", s["id"] + ".jpg")):
+        return f"{SITE}/assets/og/story/{s['id']}.jpg"
+    return f"{SITE}/assets/og/{s['city']}.jpg"
+
+
+def og_alt_text(s, cname):
+    if "/og/story/" in story_og(s):
+        v = ([v for v in s["views"] if v.get("compare")] or s["views"])[0]
+        return f"{cname}: Kadaster Topotijdreis map {v['year']} beside today's map (BRT Achtergrondkaart)"
+    return f"{cname}: Kadaster Topotijdreis map c. 1900"
+
+
 def build_story(s, lm_by_id, themes=(), by_id=None):
     city = s["city"]; cname = CITY_NAMES.get(city, city.title())
     canonical = f"{SITE}/stories/{s['id']}.html"
     t = s["title"]
     desc = s["lede"]["nl"]
     if len(desc) > 300: desc = desc[:297].rsplit(" ", 1)[0] + "…"
-    og_image = f"{SITE}/assets/og/{city}.jpg"
+    og_image = story_og(s)
+    og_alt = og_alt_text(s, cname)
     views = "\n".join(
         f'    <a href="{esc(view_url(city, v))}">→ {esc(v["label"]["nl"])} · {esc(v["label"]["en"])} · {esc(v["label"]["zh"])}</a>'
         for v in s["views"])
@@ -143,7 +158,7 @@ def build_story(s, lm_by_id, themes=(), by_id=None):
 <meta property="og:image" content="{og_image}" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="{esc(cname)}: Kadaster Topotijdreis map c. 1900" />
+<meta property="og:image:alt" content="{esc(og_alt)}" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="{og_image}" />
 {HEAD_FONTS}
@@ -187,7 +202,7 @@ def build_theme(t, by_id, themes):
           "mainEntity": {"@type": "ItemList", "numberOfItems": len(sts), "itemListElement": [
               {"@type": "ListItem", "position": n + 1, "url": f"{SITE}/stories/{x['id']}.html", "name": x["title"]["nl"]}
               for n, x in enumerate(sts)]}}
-    og = f"{SITE}/assets/og/{sts[0]['city']}.jpg" if sts else f"{SITE}/assets/og-image.jpg"
+    og = story_og(sts[0]) if sts else f"{SITE}/assets/og-image.jpg"
     cite = (f"Wu, Y. (2026). {t['title']['en']} [map story collection]. In <i>Oude-Kaart Wandeling / 荷蘭古地圖散策</i>. "
             f"{canonical}. https://doi.org/{DOI}. Historical maps © Kadaster, CC-BY 4.0.")
     return f"""<!DOCTYPE html>

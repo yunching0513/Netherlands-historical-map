@@ -43,3 +43,19 @@ service exactly as before. Missing library / manifest → everything stays onlin
 
 `pmtiles/amsterdam-1900.pmtiles` — Amsterdam, 1900, z12–16, ~3.2 MB, 192 tiles
 (~17 KB/tile). Verify by scrubbing the year to 1900 in Amsterdam.
+
+## Per-story share images (`build_story_og.py`)
+
+`tools/build_story_og.py` bakes a 1200×630 then/now Open Graph image per map story
+into `assets/og/story/<id>.jpg`: left half the Topotijdreis map for the story's
+compare year (local PMTiles first, online service fallback, same reprojection as
+`bake_pmtiles.py`), right half today's PDOK BRT Achtergrondkaart, both centred on the
+story's first compare view, with the Dutch title and both CC-BY 4.0 attributions.
+`build_story_pages.py` picks the image up automatically (falls back to the city card).
+
+```bash
+python tools/build_story_og.py              # only stories without an image
+python tools/build_story_og.py <story-id>   # (re)build one
+python tools/build_story_og.py --force      # rebuild all
+python tools/build_story_pages.py           # then regenerate the HTML
+```

@@ -128,3 +128,29 @@ Story ↔ archive pairing (send Email 4 with the matching URL, base `https://yun
 >
 > Met vriendelijke groet,
 > Yunching Wu
+
+## Email 5 — national bodies, pitched by theme (NL, themed collection page)
+
+Where Email 4 goes to *local* archives with one city story, Email 5 goes to *national* organisations with a cross-city theme page. Each theme page lists 4–9 stories with direct map links and has its own then/now share image (from the first story), so it works as a single link in a newsletter, education portal or social post. Base URL `https://yunching0513.github.io/Netherlands-historical-map/stories/`.
+
+| Organisation | Theme page | Why it fits |
+|---|---|---|
+| Rijksdienst voor het Cultureel Erfgoed (RCE) | `thema-vestingsteden.html`, `thema-stadsplanning.html` | historic town structure, ramparts → parks, planned extensions |
+| Stichting Menno van Coehoorn (fortress heritage) | `thema-vestingsteden.html` | 7 fortress towns side by side (Groningen, Maastricht, Zwolle, Den Bosch …) |
+| NIOD / Nationaal Comité 4 en 5 mei | `thema-oorlog.html` | Rotterdam, Middelburg, Nijmegen, Arnhem 1940–45 on the maps before and after |
+| Watersnoodmuseum / Unie van Waterschappen | `thema-water.html` | reclamation, floods, river fronts (Haarlemmermeer, Dordrecht 1421, IJssel) |
+| Het Nieuwe Instituut (architecture & urban planning archive) | `thema-stadsplanning.html` | Plan Zuid, Dudok's Hilversum, Groot-Eindhoven, TU-wijk Delft |
+| Kadaster (communicatie / Topotijdreis team) and KNAG (geography education) | `thema-stadsplanning.html` | opens with the RD zero point in Amersfoort — the map grid the app itself uses |
+
+> **Onderwerp:** [Thema] in kaart: [aantal] Nederlandse steden toen en nu — gratis te gebruiken
+>
+> Beste [naam],
+>
+> Op basis van de historische kaarten van het Kadaster (Topotijdreis, CC-BY 4.0) heb ik een gratis, open webkaart gemaakt waarop je met een schuifregelaar tussen toen en nu wisselt. Rond het thema "[thema]" heb ik [aantal] korte kaartverhalen gebundeld, elk met een directe link naar het juiste kaartbeeld: [thema-URL, bv. https://yunching0513.github.io/Netherlands-historical-map/stories/thema-vestingsteden.html].
+>
+> De pagina is vrij te delen en te gebruiken in nieuwsbrieven, lesmateriaal of op sociale media; de kaart kan ook met één regel code op uw website worden ingesloten (https://yunching0513.github.io/Netherlands-historical-map/press.html#embed). Bronvermelding van het Kadaster is automatisch inbegrepen, en het project is citeerbaar via DOI 10.5281/zenodo.21924251.
+>
+> Ik ben een onafhankelijke onderzoeker uit Taiwan met belangstelling voor Nederlandse ruimtelijke geschiedenis. Aanvullingen of correcties vanuit uw expertise neem ik graag op, met vermelding van uw organisatie.
+>
+> Met vriendelijke groet,
+> Yunching Wu
