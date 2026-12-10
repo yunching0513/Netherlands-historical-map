@@ -1191,6 +1191,198 @@
           "compare": false
         }
       ]
+    },
+    {
+      "id": "amsterdam-grachtengordel",
+      "city": "amsterdam",
+      "landmarks": [
+        "amsterdam-tuschinski"
+      ],
+      "title": {
+        "nl": "Amsterdam: de grachtengordel van 1613",
+        "en": "Amsterdam: the canal ring of 1613",
+        "zh": "阿姆斯特丹：1613年的運河帶"
+      },
+      "lede": {
+        "nl": "In 1613 begon Amsterdam aan zijn grote stadsuitleg: Herengracht, Keizersgracht en Prinsengracht in halve cirkels rond de middeleeuwse stad. Twee eeuwen later lag de stad nog altijd binnen de Singelgracht — dat is precies wat de kaart van 1815 laat zien.",
+        "en": "In 1613 Amsterdam began its great extension: the Herengracht, Keizersgracht and Prinsengracht in half-rings around the medieval town. Two centuries later the city still lay within the Singelgracht — exactly what the 1815 map shows.",
+        "zh": "1613年，阿姆斯特丹展開大規模擴城：紳士運河(Herengracht)、皇帝運河(Keizersgracht)與王子運河(Prinsengracht)以半環形包圍中世紀老城。兩個世紀後，城市仍完全位於辛厄爾外環運河(Singelgracht)之內——1815年的地圖正好呈現這個狀態。"
+      },
+      "body": {
+        "nl": "De uitleg verliep in twee fasen: eerst het westelijke deel vanaf de Brouwersgracht, vanaf de jaren 1660 de verlenging naar de Amstel en verder oostwaarts. Tegelijk werd de Jordaan aangelegd voor werkplaatsen en woningen van ambachtslieden. Buiten de Singelgracht lagen tot ver in de negentiende eeuw vooral weilanden en molens; pas daarna groeiden De Pijp en Oud-West. Sinds 2010 staat de zeventiende-eeuwse grachtengordel binnen de Singelgracht op de Werelderfgoedlijst van UNESCO. Vergelijk 1815 met nu, en zie in 1900 hoe de stad over haar oude grens heen springt.",
+        "en": "The extension came in two phases: first the western part from the Brouwersgracht, then from the 1660s the continuation to the Amstel and further east. At the same time the Jordaan was laid out for workshops and artisans' housing. Outside the Singelgracht lay mostly meadows and windmills until well into the nineteenth century; only then did De Pijp and Oud-West grow. Since 2010 the seventeenth-century canal ring inside the Singelgracht has been a UNESCO World Heritage Site. Compare 1815 with today, and see in 1900 how the city leaps over its old boundary.",
+        "zh": "擴城分兩期進行：先是從布勞沃斯運河(Brouwersgracht)起的西段，1660年代起再延伸至阿姆斯特爾河(Amstel)並繼續向東。同一時期也規劃了約旦區(Jordaan)，作為工坊與工匠住宅區。辛厄爾外環運河之外，直到十九世紀中後期仍以牧草地和風車為主；之後才長出德派普(De Pijp)與舊西區(Oud-West)。2010年起，辛厄爾外環運河以內的十七世紀運河帶列入聯合國教科文組織世界遺產。對照1815年與今日，再看1900年城市如何越過舊有邊界。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1815 vs. nu (vergelijk)",
+            "en": "1815 vs today (compare)",
+            "zh": "1815年 vs 今日（對照）"
+          },
+          "year": 1815,
+          "lat": 52.3695,
+          "lng": 4.887,
+          "z": 15,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1900: de stad buiten de Singelgracht",
+            "en": "1900: the city beyond the Singelgracht",
+            "zh": "1900年：越出辛厄爾外環運河"
+          },
+          "year": 1900,
+          "lat": 52.365,
+          "lng": 4.89,
+          "z": 14,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "denhaag-binnenhof",
+      "city": "denhaag",
+      "landmarks": [
+        "denhaag-mauritshuis"
+      ],
+      "title": {
+        "nl": "Den Haag: het Binnenhof aan de Hofvijver",
+        "en": "The Hague: the Binnenhof on the Hofvijver",
+        "zh": "海牙：宮廷池畔的內庭(Binnenhof)"
+      },
+      "lede": {
+        "nl": "Den Haag groeide rond het hof van de graven van Holland, niet rond een stadsmuur. Het Binnenhof met de dertiende-eeuwse Ridderzaal werd het politieke centrum van het land — terwijl de plaats zelf pas in 1806 stadsrechten kreeg.",
+        "en": "The Hague grew around the court of the Counts of Holland, not around a town wall. The Binnenhof with its thirteenth-century Ridderzaal became the country's political centre — while the place itself only received city rights in 1806.",
+        "zh": "海牙是圍繞荷蘭伯爵的宮廷發展起來的，而不是圍繞城牆。擁有十三世紀騎士廳(Ridderzaal)的內庭成為全國政治中心——而這個地方本身直到1806年才取得城市權。"
+      },
+      "body": {
+        "nl": "De graven van Holland bouwden hier in de dertiende eeuw een residentie; de Ridderzaal dateert uit de tijd van graaf Floris V. Sinds het einde van de zestiende eeuw vergaderen de Staten-Generaal op het Binnenhof. Omdat Den Haag lang een 'dorp' zonder stadsmuur bleef, kon het vrij uitgroeien; op de kaart van 1815 ligt het hof met de Hofvijver en het Mauritshuis als een compact hart in een open stadsplattegrond. Lodewijk Napoleon verleende in 1806 stadsrechten. Sinds 2021 wordt het complex grondig gerenoveerd en zit het parlement tijdelijk elders. Vergelijk 1815 met nu en zie in 1900 hoe de stad rond het hof is gegroeid.",
+        "en": "The Counts of Holland built a residence here in the thirteenth century; the Ridderzaal dates from the time of Count Floris V. Since the late sixteenth century the States General have met at the Binnenhof. Because The Hague long remained a 'village' without a town wall, it could grow freely; on the 1815 map the court with the Hofvijver and the Mauritshuis lies as a compact heart within an open street plan. Louis Napoleon granted city rights in 1806. Since 2021 the complex has been undergoing a major renovation and parliament sits elsewhere for the time being. Compare 1815 with today and see in 1900 how the city has grown around the court.",
+        "zh": "荷蘭伯爵於十三世紀在此建造居所；騎士廳建於弗洛里斯五世(Floris V)伯爵時期。自十六世紀末起，國會(Staten-Generaal)便在內庭開會。由於海牙長期是沒有城牆的「村莊」，得以自由擴張；在1815年的地圖上，宮廷連同宮廷池(Hofvijver)與莫瑞泰斯皇家美術館(Mauritshuis)構成一個緊湊的核心，周圍是開放的街道格局。路易・拿破崙(Lodewijk Napoleon)於1806年授予城市權。自2021年起整個建築群進行大規模修繕，國會暫時遷往他處辦公。對照1815年與今日，再看1900年城市如何圍繞宮廷成長。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1815 vs. nu (vergelijk)",
+            "en": "1815 vs today (compare)",
+            "zh": "1815年 vs 今日（對照）"
+          },
+          "year": 1815,
+          "lat": 52.0798,
+          "lng": 4.3128,
+          "z": 17,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1900: de stad rond het hof",
+            "en": "1900: the city around the court",
+            "zh": "1900年：圍繞宮廷的城市"
+          },
+          "year": 1900,
+          "lat": 52.08,
+          "lng": 4.31,
+          "z": 15,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "groningen-grote-markt-1945",
+      "city": "groningen",
+      "landmarks": [
+        "groningen-der-aa-kerk"
+      ],
+      "title": {
+        "nl": "Groningen: de Grote Markt na april 1945",
+        "en": "Groningen: the Grote Markt after April 1945",
+        "zh": "格羅寧根：1945年4月之後的大市集廣場"
+      },
+      "lede": {
+        "nl": "Bij de bevrijding van Groningen, van 13 tot 16 april 1945, gingen grote delen van de noord- en oostwand van de Grote Markt in vlammen op. De Martinitoren bleef staan; de markt werd na de oorlog opnieuw — en ruimer — opgebouwd.",
+        "en": "During the liberation of Groningen, from 13 to 16 April 1945, large parts of the north and east sides of the Grote Markt went up in flames. The Martinitoren survived; after the war the square was rebuilt — and enlarged.",
+        "zh": "1945年4月13日至16日格羅寧根解放戰役期間，大市集廣場(Grote Markt)北側與東側的大片建築陷入火海。馬丁尼塔(Martinitoren)倖存；戰後廣場重建，且比以前更寬闊。"
+      },
+      "body": {
+        "nl": "Canadese troepen bevrijdden de stad na enkele dagen straatgevechten. De branden verwoestten de historische gevels rond de markt; in de wederopbouw werd het plein vergroot en kregen de wanden nieuwe, sobere gebouwen. Decennia later kwam de oostzijde opnieuw in beweging, met onder meer het Forum (2019). Vergelijk 1925 — de dicht bebouwde marktwanden — met nu, en zie op de kaart van 1950 de open ruimte van de wederopbouw. Op loopafstand staat de Der Aa-kerk.",
+        "en": "Canadian troops liberated the city after several days of street fighting. The fires destroyed the historic façades around the square; in the reconstruction the square was enlarged and its sides received new, sober buildings. Decades later the east side changed again, with the Forum (2019) among others. Compare 1925 — the densely built market sides — with today, and see the open space of reconstruction on the 1950 map. The Der Aa-kerk is a short walk away.",
+        "zh": "加拿大部隊經過數日巷戰後解放了這座城市。大火摧毀了廣場周邊的歷史立面；重建時廣場被擴大，四周換上樸素的新建築。數十年後東側再度改造，包括2019年啟用的Forum。對照1925年——建築密集的廣場周邊——與今日，再看1950年地圖上重建時期的開闊空間。亞教堂(Der Aa-kerk)就在步行可達之處。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1925 vs. nu (vergelijk)",
+            "en": "1925 vs today (compare)",
+            "zh": "1925年 vs 今日（對照）"
+          },
+          "year": 1925,
+          "lat": 53.2192,
+          "lng": 6.5677,
+          "z": 17,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1950: de wederopbouw",
+            "en": "1950: reconstruction",
+            "zh": "1950年：戰後重建"
+          },
+          "year": 1950,
+          "lat": 53.2192,
+          "lng": 6.5677,
+          "z": 16,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "maastricht-ceramique",
+      "city": "maastricht",
+      "landmarks": [
+        "maastricht-sint-servaasbasiliek"
+      ],
+      "title": {
+        "nl": "Maastricht: van aardewerkfabriek tot Céramique",
+        "en": "Maastricht: from pottery works to Céramique",
+        "zh": "馬斯垂克：從陶瓷工廠到Céramique新區"
+      },
+      "lede": {
+        "nl": "Op de oostoever van de Maas, in Wyck, stond ruim een eeuw lang de aardewerkfabriek Société Céramique. Toen de fabriek vertrok, werd het terrein vanaf eind jaren 1980 een nieuw stadsdeel — met het Bonnefantenmuseum van Aldo Rossi (1995) als baken.",
+        "en": "On the east bank of the Maas, in Wyck, the Société Céramique pottery works stood for more than a century. When the factory left, the site became a new district from the late 1980s — with Aldo Rossi's Bonnefanten Museum (1995) as its landmark.",
+        "zh": "在馬斯河東岸的韋克(Wyck)區，Société Céramique陶瓷工廠矗立了一個多世紀。工廠遷離後，這片土地自1980年代末起成為新的城區——以阿爾多・羅西(Aldo Rossi)設計的博內凡登美術館(Bonnefantenmuseum, 1995年)為地標。"
+      },
+      "body": {
+        "nl": "Maastricht was in de negentiende eeuw een vroege industriestad: aardewerk, glas en papier werden langs de Maas gemaakt. Het Céramique-terrein werd na de sluiting van de fabriek herontwikkeld naar een masterplan van Jo Coenen, met woningen, de openbare bibliotheek en het museum aan de rivier. Aan de overkant verbindt de dertiende-eeuwse Sint-Servaasbrug Wyck met de oude binnenstad rond de Sint-Servaasbasiliek. Vergelijk 1900 — fabriekshallen aan de oever — met nu, en zie in 1975 het terrein vlak voor de omvorming.",
+        "en": "In the nineteenth century Maastricht was an early industrial town: pottery, glass and paper were made along the Maas. After the factory closed, the Céramique site was redeveloped to a master plan by Jo Coenen, with housing, the public library and the museum on the river. Across the water the thirteenth-century Sint-Servaasbrug links Wyck to the old centre around the Basilica of Saint Servatius. Compare 1900 — factory halls on the bank — with today, and see the site in 1975 just before its transformation.",
+        "zh": "十九世紀的馬斯垂克是早期的工業城市：沿著馬斯河生產陶瓷、玻璃與紙張。工廠關閉後，Céramique基地依照喬・科能(Jo Coenen)的總體規劃重新開發，沿河配置住宅、公共圖書館與美術館。河對岸，十三世紀的聖瑟法斯橋(Sint-Servaasbrug)連接韋克區與聖瑟法斯聖殿周圍的老城。對照1900年——河岸上的廠房——與今日，再看1975年改造前夕的基地。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1900 vs. nu (vergelijk)",
+            "en": "1900 vs today (compare)",
+            "zh": "1900年 vs 今日（對照）"
+          },
+          "year": 1900,
+          "lat": 50.8455,
+          "lng": 5.7005,
+          "z": 16,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1975: vlak voor de omvorming",
+            "en": "1975: just before the transformation",
+            "zh": "1975年：改造前夕"
+          },
+          "year": 1975,
+          "lat": 50.846,
+          "lng": 5.699,
+          "z": 15,
+          "compare": false
+        }
+      ]
     }
   ],
   "themes": [
@@ -1215,7 +1407,8 @@
         "denhaag-scheveningen",
         "deventer-ijsselfront",
         "denbosch-vesting-binnendieze",
-        "leeuwarden-terpen-singels"
+        "leeuwarden-terpen-singels",
+        "amsterdam-grachtengordel"
       ]
     },
     {
@@ -1234,7 +1427,8 @@
         "rotterdam-1940",
         "middelburg-1940",
         "nijmegen-1944",
-        "arnhem-1944"
+        "arnhem-1944",
+        "groningen-grote-markt-1945"
       ]
     },
     {
@@ -1278,7 +1472,8 @@
         "rotterdam-1940",
         "middelburg-1940",
         "nijmegen-1944",
-        "arnhem-1944"
+        "arnhem-1944",
+        "groningen-grote-markt-1945"
       ]
     },
     {
@@ -1301,7 +1496,9 @@
         "delft-tu-wijk",
         "denhaag-vredespaleis",
         "rotterdam-1940",
-        "rotterdam-kop-van-zuid"
+        "rotterdam-kop-van-zuid",
+        "amsterdam-grachtengordel",
+        "maastricht-ceramique"
       ]
     }
   ]

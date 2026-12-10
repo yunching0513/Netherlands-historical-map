@@ -127,7 +127,7 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/city/amsterdam.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -137,7 +137,7 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/city/denhaag.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -182,7 +182,7 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/city/groningen.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -222,7 +222,7 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/city/maastricht.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -287,7 +287,7 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/landmark/amsterdam-tuschinski.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -307,7 +307,7 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/landmark/denhaag-mauritshuis.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -342,7 +342,7 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/landmark/groningen-der-aa-kerk.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -372,7 +372,7 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/landmark/maastricht-sint-servaasbasiliek.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -417,12 +417,12 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/index.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/rotterdam-1940.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -432,12 +432,12 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/middelburg-1940.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/nijmegen-1944.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -487,7 +487,7 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/arnhem-1944.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -542,17 +542,17 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/thema-oorlog.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/thema-rampen.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/thema-stadsplanning.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -562,12 +562,32 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/thema-water.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/utrecht-dom-1674.html</loc>
     <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/amsterdam-grachtengordel.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/denhaag-binnenhof.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/groningen-grote-markt-1945.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/maastricht-ceramique.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>

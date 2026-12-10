@@ -242,3 +242,63 @@ legt, GPS-gesynchroniseerd, werkt offline. 21 steden, CC-BY data netjes vermeld,
 open source.
 
 https://yunching0513.github.io/Netherlands-historical-map/
+
+---
+
+## Theme-page variant — r/thenetherlands (NL, post the *story*, not the app)
+
+> Why: a launch post about "an app" is self-promotion; a post about *how nine Dutch cities lived
+> with water*, with the map as evidence, is content. The theme page carries its own share card
+> (then/now image per story, B-40) and every story deep-links into the exact map view.
+> Link: https://yunching0513.github.io/Netherlands-historical-map/stories/thema-water.html
+
+**Title (NL):** Hoe tien Nederlandse steden met water leefden — 200 jaar Kadaster-kaarten naast elkaar (Haarlemmermeer, Biesbosch, Catharijnesingel, grachtengordel…)
+
+**Body (NL):**
+
+Ik heb tien korte "kaartverhalen" geschreven waarin je met één klik de oude Kadaster-kaart
+(Topotijdreis, CC-BY 4.0) naast de kaart van nu ziet, precies op de plek waar het verhaal over gaat:
+de drooglegging van de Haarlemmermeer (1849–52), de Sint-Elisabethsvloed en de Biesbosch bij
+Dordrecht, de gedempte en weer geopende Catharijnesingel in Utrecht, de Binnendieze in Den Bosch,
+de grachtengordel van 1613 en meer.
+
+https://yunching0513.github.io/Netherlands-historical-map/stories/thema-water.html
+
+Alle teksten staan in het Nederlands, Engels en Chinees; ik ben zelf Taiwanees en geen historicus,
+dus correcties uit lokale archieven of heemkundekringen zijn heel welkom.
+
+**First comment (NL):** Er zijn nog vier andere thema's: 1940–1945 (Rotterdam, Middelburg, Nijmegen,
+Arnhem, Groningen), vestingsteden, rampen en herbouw, en meten/plannen/uitbreiden — allemaal via
+https://yunching0513.github.io/Netherlands-historical-map/stories/index.html
+
+## Theme-page variant — r/MapPorn (EN)
+
+**Title (EN):** Amsterdam in 1815 vs today: the 1613 canal ring still held the whole city two centuries later [Kadaster, CC-BY 4.0]
+
+**Image:** `assets/og/story/amsterdam-grachtengordel.jpg` (1200×630, attribution baked in).
+
+**First comment (EN):** Source maps: Kadaster Topotijdreis (1815) and BRT Achtergrondkaart (today),
+both CC-BY 4.0. Interactive version with a slider, plus 28 more Dutch then/now stories:
+https://yunching0513.github.io/Netherlands-historical-map/stories/amsterdam-grachtengordel.html
+
+---
+
+## Anniversary calendar — one story per date (repeatable every year)
+
+> Why: dated hooks give a reason to post the same evergreen pages again each year, and local
+> media/archives already publish on these days (easy quote-tweets, easy pitch). Post the story
+> link on the date (or the morning before) with its share card; NL first, EN second.
+
+| date | story link (`stories/…`) | hook (NL) |
+|---|---|---|
+| 1 Jan | `eindhoven-groot-eindhoven.html` | 1 januari 1920: vijf gemeenten worden Groot-Eindhoven |
+| 12 Jan | `leiden-buskruitramp.html` | 12 januari 1807: het kruitschip ontploft op het Rapenburg |
+| 22 Feb | `nijmegen-1944.html` | 22 februari 1944: het bombardement op Nijmegen |
+| 13–16 Apr | `groningen-grote-markt-1945.html` | De bevrijding van Groningen en de brand op de Grote Markt |
+| 5 May | `thema-oorlog.html` | Bevrijdingsdag: vijf steden, toen en nu |
+| 14 May | `rotterdam-1940.html` | 14 mei 1940: het bombardement en het Basisplan |
+| 17 May | `middelburg-1940.html` | 17 mei 1940: de brand in Middelburg |
+| 1 Aug | `utrecht-dom-1674.html` | 1 augustus 1674: de storm die het schip van de Dom wegblies |
+| 17 Sep | `arnhem-1944.html` | 17 september 1944: Market Garden begint |
+| 2nd weekend Sep | `../landmark/index.html` | Open Monumentendag: 32 gebouwen op de oude kaart |
+| 18–19 Nov | `dordrecht-eiland.html` | De Sint-Elisabethsvloed van 1421 en het ontstaan van de Biesbosch |
