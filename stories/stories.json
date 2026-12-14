@@ -1,9 +1,10 @@
 {
-  "_schema": "Map stories: short trilingual then/now narratives. Each 'view' is a deep link into index.html (city, year, lat, lng, z, compare). Facts limited to well-established dates; map imagery is Kadaster Topotijdreis (CC-BY 4.0). Rendered to stories/<id>.html by tools/build_story_pages.py.",
+  "_schema": "Map stories: short trilingual then/now narratives. Each 'view' is a deep link into index.html (city, year, lat, lng, z, compare). 'when' = key year of the story (int; 'when_approx': true renders as 'c.'), used for the chronological timeline (stories/tijdlijn.html) and city-page ordering. Facts limited to well-established dates; map imagery is Kadaster Topotijdreis (CC-BY 4.0). Rendered to stories/<id>.html by tools/build_story_pages.py.",
   "items": [
     {
       "id": "rotterdam-1940",
       "city": "rotterdam",
+      "when": 1940,
       "landmarks": [
         "rotterdam-witte-huis"
       ],
@@ -52,6 +53,7 @@
     {
       "id": "amsterdam-plan-zuid",
       "city": "amsterdam",
+      "when": 1917,
       "landmarks": [
         "amsterdam-de-dageraad"
       ],
@@ -100,6 +102,7 @@
     {
       "id": "middelburg-1940",
       "city": "middelburg",
+      "when": 1940,
       "landmarks": [
         "middelburg-stadhuis"
       ],
@@ -148,6 +151,7 @@
     {
       "id": "nijmegen-1944",
       "city": "nijmegen",
+      "when": 1944,
       "landmarks": [
         "nijmegen-sint-stevenskerk"
       ],
@@ -196,6 +200,8 @@
     {
       "id": "utrecht-catharijnesingel",
       "city": "utrecht",
+      "when": 1970,
+      "when_approx": true,
       "landmarks": [],
       "title": {
         "nl": "Utrecht: de Catharijnesingel — gedempt voor de auto, terug als water",
@@ -242,6 +248,7 @@
     {
       "id": "amsterdam-centraal",
       "city": "amsterdam",
+      "when": 1889,
       "landmarks": [],
       "title": {
         "nl": "Centraal Station: hoe Amsterdam zijn open IJ-front verloor",
@@ -288,6 +295,7 @@
     {
       "id": "denhaag-vredespaleis",
       "city": "denhaag",
+      "when": 1913,
       "landmarks": [
         "denhaag-vredespaleis"
       ],
@@ -336,6 +344,7 @@
     {
       "id": "eindhoven-groot-eindhoven",
       "city": "eindhoven",
+      "when": 1920,
       "landmarks": [
         "eindhoven-witte-dame"
       ],
@@ -384,6 +393,7 @@
     {
       "id": "groningen-vestingwet",
       "city": "groningen",
+      "when": 1874,
       "landmarks": [
         "groningen-der-aa-kerk"
       ],
@@ -432,6 +442,7 @@
     {
       "id": "haarlem-haarlemmermeer",
       "city": "haarlem",
+      "when": 1849,
       "landmarks": [],
       "title": {
         "nl": "De Haarlemmermeer drooggelegd (1849–1852): van waterwolf tot polder",
@@ -478,6 +489,7 @@
     {
       "id": "denhaag-scheveningen",
       "city": "denhaag",
+      "when": 1885,
       "landmarks": [],
       "title": {
         "nl": "Scheveningen: van vissersdorp tot badplaats met Kurhaus (1885)",
@@ -524,6 +536,7 @@
     {
       "id": "maastricht-vesting",
       "city": "maastricht",
+      "when": 1867,
       "landmarks": [
         "maastricht-sint-servaasbasiliek"
       ],
@@ -572,6 +585,8 @@
     {
       "id": "delft-tu-wijk",
       "city": "delft",
+      "when": 1950,
+      "when_approx": true,
       "landmarks": [
         "delft-nieuwe-kerk"
       ],
@@ -620,6 +635,7 @@
     {
       "id": "arnhem-1944",
       "city": "arnhem",
+      "when": 1944,
       "landmarks": [
         "arnhem-sint-eusebiuskerk"
       ],
@@ -668,6 +684,7 @@
     {
       "id": "leiden-buskruitramp",
       "city": "leiden",
+      "when": 1807,
       "landmarks": [
         "leiden-pieterskerk"
       ],
@@ -716,6 +733,7 @@
     {
       "id": "hilversum-dudok",
       "city": "hilversum",
+      "when": 1915,
       "landmarks": [
         "hilversum-dudok-raadhuis",
         "hilversum-zonnestraal"
@@ -765,6 +783,7 @@
     {
       "id": "amersfoort-rd-nulpunt",
       "city": "amersfoort",
+      "when": 1787,
       "landmarks": [
         "amersfoort-onze-lieve-vrouwetoren"
       ],
@@ -813,6 +832,7 @@
     {
       "id": "dordrecht-eiland",
       "city": "dordrecht",
+      "when": 1421,
       "landmarks": [
         "dordrecht-grote-kerk"
       ],
@@ -861,6 +881,7 @@
     {
       "id": "gouda-binnen-de-singels",
       "city": "gouda",
+      "when": 1272,
       "landmarks": [
         "gouda-sint-janskerk"
       ],
@@ -909,6 +930,7 @@
     {
       "id": "zwolle-stadsgracht",
       "city": "zwolle",
+      "when": 1407,
       "landmarks": [
         "zwolle-sassenpoort"
       ],
@@ -957,6 +979,8 @@
     {
       "id": "deventer-ijsselfront",
       "city": "deventer",
+      "when": 768,
+      "when_approx": true,
       "landmarks": [
         "deventer-lebuinuskerk"
       ],
@@ -1005,6 +1029,7 @@
     {
       "id": "denbosch-vesting-binnendieze",
       "city": "denbosch",
+      "when": 1629,
       "landmarks": [
         "denbosch-sint-jan"
       ],
@@ -1053,6 +1078,7 @@
     {
       "id": "leeuwarden-terpen-singels",
       "city": "leeuwarden",
+      "when": 1435,
       "landmarks": [
         "leeuwarden-oldehove"
       ],
@@ -1101,6 +1127,7 @@
     {
       "id": "utrecht-dom-1674",
       "city": "utrecht",
+      "when": 1674,
       "landmarks": [],
       "title": {
         "nl": "Utrecht 1674: de storm die de Dom doormidden brak",
@@ -1147,6 +1174,7 @@
     {
       "id": "rotterdam-kop-van-zuid",
       "city": "rotterdam",
+      "when": 1901,
       "landmarks": [
         "rotterdam-witte-huis"
       ],
@@ -1195,6 +1223,7 @@
     {
       "id": "amsterdam-grachtengordel",
       "city": "amsterdam",
+      "when": 1613,
       "landmarks": [
         "amsterdam-tuschinski"
       ],
@@ -1243,6 +1272,8 @@
     {
       "id": "denhaag-binnenhof",
       "city": "denhaag",
+      "when": 1280,
+      "when_approx": true,
       "landmarks": [
         "denhaag-mauritshuis"
       ],
@@ -1291,6 +1322,7 @@
     {
       "id": "groningen-grote-markt-1945",
       "city": "groningen",
+      "when": 1945,
       "landmarks": [
         "groningen-der-aa-kerk"
       ],
@@ -1339,6 +1371,7 @@
     {
       "id": "maastricht-ceramique",
       "city": "maastricht",
+      "when": 1995,
       "landmarks": [
         "maastricht-sint-servaasbasiliek"
       ],
@@ -1383,6 +1416,152 @@
           "compare": false
         }
       ]
+    },
+    {
+      "id": "delft-vermeer-oostpoort",
+      "city": "delft",
+      "when": 1660,
+      "when_approx": true,
+      "landmarks": [
+        "delft-nieuwe-kerk"
+      ],
+      "title": {
+        "nl": "Delft: het Gezicht van Vermeer, de Oostpoort en het spoor",
+        "en": "Delft: Vermeer's view, the Oostpoort and the railway",
+        "zh": "台夫特：維梅爾的〈台夫特一景〉、東城門與鐵道"
+      },
+      "lede": {
+        "nl": "Rond 1660–1661 schilderde Johannes Vermeer zijn Gezicht op Delft: de stad gezien over de Kolk, met de Schiedamse en de Rotterdamse Poort en de zonbeschenen toren van de Nieuwe Kerk. Van de acht Delftse stadspoorten staat vandaag alleen de Oostpoort nog overeind.",
+        "en": "Around 1660–1661 Johannes Vermeer painted his View of Delft: the town seen across the Kolk harbour, with the Schiedam and Rotterdam gates and the sunlit tower of the Nieuwe Kerk. Of Delft's eight town gates, only the Oostpoort still stands today.",
+        "zh": "約1660–1661年，維梅爾畫下〈台夫特一景〉：隔著南端的科爾克(Kolk)港灣眺望城市，畫中有斯希丹門、鹿特丹門，以及陽光照亮的新教堂塔樓。台夫特原有八座城門，今天只剩東城門(Oostpoort)仍然矗立。"
+      },
+      "body": {
+        "nl": "De poorten in het schilderij zijn verdwenen: rond 1840 werden de Delftse stadspoorten afgebroken. Alleen de Oostpoort, met haar land- en waterpoort in een uithoek van de stad, bleef gespaard; haar torens waren in 1519 verhoogd. In 1847 kreeg Delft een station aan de spoorlijn tussen Den Haag en Rotterdam, vlak langs de zuidwestkant van de oude stad. Ruim anderhalve eeuw liep het spoor bovengronds en later over een viaduct; sinds 2015 rijden de treinen door een tunnel en is de Spoorzone opnieuw ingericht. Vergelijk 1850 met vandaag rond de Kolk en het station, en zoek daarna de Oostpoort aan de oostkant van de binnenstad.",
+        "en": "The gates in the painting have gone: around 1840 Delft's town gates were demolished. Only the Oostpoort, with its land gate and water gate in a corner of the town, was spared; its towers had been raised in 1519. In 1847 Delft got a station on the railway between The Hague and Rotterdam, right along the south-west side of the old town. For more than a century and a half the line ran at ground level and later on a viaduct; since 2015 the trains run through a tunnel and the Spoorzone has been redesigned. Compare 1850 with today around the Kolk and the station, then find the Oostpoort on the east side of the inner city.",
+        "zh": "畫中的城門如今都已消失：約1840年，台夫特的城門陸續拆除，只有位於城市一隅、由陸門與水門組成的東城門得以保留；它的塔樓曾在1519年加高。1847年，台夫特在海牙—鹿特丹鐵路上設站，緊貼舊城西南側。一個半世紀以來鐵道一直在地面、後來改走高架；2015年起列車改走地下隧道，鐵道沿線(Spoorzone)也重新規劃。對照1850年與今日的科爾克港灣與車站一帶，再到內城東側找找東城門。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1850 vs. nu: Kolk en station (vergelijk)",
+            "en": "c. 1850 vs today: Kolk and station (compare)",
+            "zh": "約1850年 vs 今日：科爾克港灣與車站（對照）"
+          },
+          "year": 1850,
+          "lat": 52.0065,
+          "lng": 4.3605,
+          "z": 15,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1900: de Oostpoort",
+            "en": "c. 1900: the Oostpoort",
+            "zh": "約1900年：東城門"
+          },
+          "year": 1900,
+          "lat": 52.0077,
+          "lng": 4.3672,
+          "z": 17,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "haarlem-spoorweg-1839",
+      "city": "haarlem",
+      "when": 1839,
+      "landmarks": [
+        "haarlem-stadhuis"
+      ],
+      "title": {
+        "nl": "Haarlem 1839: de eerste spoorlijn van Nederland",
+        "en": "Haarlem 1839: the first railway in the Netherlands",
+        "zh": "哈倫1839：荷蘭第一條鐵路"
+      },
+      "lede": {
+        "nl": "Op 20 september 1839 reed de eerste trein van Nederland van Amsterdam naar Haarlem. De lijn kwam aan de noordkant van de oude stad binnen, op loopafstand van de Grote Markt met de Sint-Bavokerk en het stadhuis.",
+        "en": "On 20 September 1839 the first train in the Netherlands ran from Amsterdam to Haarlem. The line entered on the north side of the old town, a short walk from the Grote Markt with the Sint-Bavokerk and the town hall.",
+        "zh": "1839年9月20日，荷蘭第一列火車從阿姆斯特丹開到哈倫。鐵道從舊城北側進城，距離有聖巴弗教堂與市政廳的大市集廣場(Grote Markt)步行不遠。"
+      },
+      "body": {
+        "nl": "De lijn werd later doorgetrokken naar Leiden, Den Haag en Rotterdam — de Oude Lijn. Het huidige stationsgebouw van Haarlem, een rijksmonument in art-nouveaustijl, dateert van 1908. Op de kaart van rond 1850 zie je hoe het spoor de stad net buiten de singels raakt, terwijl de binnenstad nog binnen haar grachten ligt; rond 1900 is de stad al buiten de singels aan het groeien. Vergelijk met vandaag: het stratenpatroon rond de Grote Markt is nauwelijks veranderd, maar de stad is aan alle kanten om het spoor heen gegroeid.",
+        "en": "The line was later extended to Leiden, The Hague and Rotterdam — the Oude Lijn. Haarlem's present station building, a national monument in Art Nouveau style, dates from 1908. On the c. 1850 map you can see the railway touching the town just outside its moats while the inner city still lies within its canals; by c. 1900 the town is already growing beyond its moats. Compare with today: the street pattern around the Grote Markt has hardly changed, but the town has grown around the railway on every side.",
+        "zh": "這條鐵路後來延伸到萊登、海牙與鹿特丹，也就是所謂的「老線」(Oude Lijn)。現在的哈倫車站建於1908年，是新藝術風格的國家級古蹟。在約1850年的地圖上，可以看到鐵道剛好擦過城壕外緣，內城仍被運河環繞；到了約1900年，城市已開始越過城壕向外擴張。對照今日：大市集廣場周邊的街道紋理幾乎沒變，城市卻已從四面八方把鐵道包了進來。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1850 vs. nu: Grote Markt en spoor (vergelijk)",
+            "en": "c. 1850 vs today: Grote Markt and railway (compare)",
+            "zh": "約1850年 vs 今日：大市集廣場與鐵道（對照）"
+          },
+          "year": 1850,
+          "lat": 52.3845,
+          "lng": 4.637,
+          "z": 15,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1900: groei buiten de singels",
+            "en": "c. 1900: growth beyond the moats",
+            "zh": "約1900年：越過城壕的擴張"
+          },
+          "year": 1900,
+          "lat": 52.3874,
+          "lng": 4.6383,
+          "z": 15,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "nijmegen-spiegelwaal",
+      "city": "nijmegen",
+      "when": 2016,
+      "landmarks": [],
+      "title": {
+        "nl": "Nijmegen: ruimte voor de Waal bij Lent (2016)",
+        "en": "Nijmegen: room for the Waal at Lent (2016)",
+        "zh": "奈梅亨：在倫特還地於瓦爾河（2016）"
+      },
+      "lede": {
+        "nl": "Bij Nijmegen maakt de Waal een scherpe bocht en wordt de rivier smal — een flessenhals bij hoogwater. In het programma Ruimte voor de Rivier werd de dijk bij Lent ongeveer 350 meter landinwaarts verlegd en een nevengeul gegraven: de Spiegelwaal, klaar in 2016.",
+        "en": "At Nijmegen the Waal makes a sharp bend and the river narrows — a bottleneck at high water. Under the Room for the River programme the dike at Lent was moved about 350 metres inland and a side channel was dug: the Spiegelwaal, completed in 2016.",
+        "zh": "瓦爾河在奈梅亨急轉彎、河道收窄，洪水時成為瓶頸。在「還地於河」(Ruimte voor de Rivier)計畫下，倫特(Lent)一側的堤防向內陸後退約350公尺，並挖出一條副河道——2016年完工的「鏡瓦爾」(Spiegelwaal)。"
+      },
+      "body": {
+        "nl": "Tussen de oude rivier en de nieuwe geul ontstond het eiland Veur-Lent, met nieuwe bruggen en een stadspark aan het water. Op de kaart van rond 1950 ligt Lent nog als dorp aan de noordoever, tegenover de stad en de Waalbrug van 1936. Vanaf de jaren negentig groeide Nijmegen over de rivier heen met de nieuwbouwwijk Waalsprong; daardoor moest de extra ruimte voor het water hier worden gevonden in plaats van in leeg polderland. Vergelijk 1950 met vandaag en zoek de nieuwe geul ten noorden van de Waal, en bekijk de kaart van 2000 om te zien hoe smal de rivier hier vóór de werken was.",
+        "en": "Between the old river and the new channel the island of Veur-Lent was formed, with new bridges and a city park on the water. On the c. 1950 map Lent is still a village on the north bank, facing the city and the Waal Bridge of 1936. From the 1990s Nijmegen grew across the river with the new Waalsprong district, so the extra room for the water had to be found here rather than in empty polder land. Compare 1950 with today and find the new channel north of the Waal, then look at the 2000 map to see how narrow the river was here before the works.",
+        "zh": "在舊河道與新河道之間形成了「前倫特島」(Veur-Lent)，島上有新橋與水岸城市公園。約1950年的地圖上，倫特仍是北岸的小村，隔河面對城市與1936年落成的瓦爾大橋。1990年代起，奈梅亨以新市鎮「瓦爾躍進」(Waalsprong)跨河向北擴張，因此給河流的額外空間必須在城市裡找，而不是在空曠的圩田。對照1950年與今日，找找瓦爾河北側的新河道；再看2000年的地圖，便知道工程前這段河道有多窄。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1950 vs. nu: Lent en de Spiegelwaal (vergelijk)",
+            "en": "c. 1950 vs today: Lent and the Spiegelwaal (compare)",
+            "zh": "約1950年 vs 今日：倫特與鏡瓦爾（對照）"
+          },
+          "year": 1950,
+          "lat": 51.856,
+          "lng": 5.862,
+          "z": 14,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 2000: de smalle Waal vóór de werken",
+            "en": "c. 2000: the narrow Waal before the works",
+            "zh": "約2000年：工程前狹窄的瓦爾河"
+          },
+          "year": 2000,
+          "lat": 51.856,
+          "lng": 5.862,
+          "z": 14,
+          "compare": false
+        }
+      ]
     }
   ],
   "themes": [
@@ -1408,7 +1587,8 @@
         "deventer-ijsselfront",
         "denbosch-vesting-binnendieze",
         "leeuwarden-terpen-singels",
-        "amsterdam-grachtengordel"
+        "amsterdam-grachtengordel",
+        "nijmegen-spiegelwaal"
       ]
     },
     {
@@ -1450,7 +1630,8 @@
         "denbosch-vesting-binnendieze",
         "gouda-binnen-de-singels",
         "leeuwarden-terpen-singels",
-        "utrecht-catharijnesingel"
+        "utrecht-catharijnesingel",
+        "delft-vermeer-oostpoort"
       ]
     },
     {
@@ -1498,7 +1679,9 @@
         "rotterdam-1940",
         "rotterdam-kop-van-zuid",
         "amsterdam-grachtengordel",
-        "maastricht-ceramique"
+        "maastricht-ceramique",
+        "delft-vermeer-oostpoort",
+        "haarlem-spoorweg-1839"
       ]
     }
   ]

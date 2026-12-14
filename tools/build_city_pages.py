@@ -31,7 +31,8 @@ STORIES_JSON = os.path.join(ROOT, "stories", "stories.json")
 def stories_for(city_id):
     try:
         with open(STORIES_JSON, encoding="utf-8") as f:
-            return [x for x in json.load(f)["items"] if x["city"] == city_id]
+            st = [x for x in json.load(f)["items"] if x["city"] == city_id]
+            return sorted(st, key=lambda x: x.get("when", 9999))
     except (OSError, ValueError, KeyError):
         return []
 OUT_DIR = os.path.join(ROOT, "city")
@@ -283,8 +284,9 @@ def build_city_page(city_id, cname, blurb, years, landmarks, postcards):
     st = stories_for(city_id)
     stories_section = (
         f'  <h2>Map stories · Kaartverhalen ({len(st)})</h2>\n  <ul>\n' + "\n".join(
-            f'    <li><a href="../stories/{esc(x["id"])}.html">{esc(x["title"]["nl"])}</a> · {esc(x["title"]["en"])}</li>'
-            for x in st) + '\n  </ul>\n'
+            f'    <li>{"<b>" + ("ca. " if x.get("when_approx") else "") + str(x["when"]) + "</b> · " if x.get("when") is not None else ""}'
+            f'<a href="../stories/{esc(x["id"])}.html">{esc(x["title"]["nl"])}</a> · {esc(x["title"]["en"])}</li>'
+            for x in st) + '\n  </ul>\n  <p><a href="../stories/tijdlijn.html">→ Tijdlijn van alle kaartverhalen · Timeline of all map stories</a></p>\n'
         if st else ''
     )
     related = " · ".join(

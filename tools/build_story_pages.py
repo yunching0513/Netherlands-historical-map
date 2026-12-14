@@ -25,6 +25,7 @@ CITY_NAMES = {
     "leiden": "Leiden", "delft": "Delft", "haarlem": "Haarlem", "arnhem": "Arnhem", "hilversum": "Hilversum",
     "amersfoort": "Amersfoort", "dordrecht": "Dordrecht", "gouda": "Gouda", "zwolle": "Zwolle",
     "deventer": "Deventer", "denbosch": "'s-Hertogenbosch", "leeuwarden": "Leeuwarden",
+    "groningen": "Groningen", "maastricht": "Maastricht", "eindhoven": "Eindhoven",
 }
 
 STYLE = """  body { font-family:'Noto Sans TC',system-ui,sans-serif; max-width:760px; margin:0 auto;
@@ -57,7 +58,7 @@ FOOT = """  <div class="foot">
     Part of <a href="../index.html">Oude-Kaart Wandeling / 荷蘭古地圖散策</a>, an open-data overlay of
     Dutch historical topographic maps. Historical maps © Kadaster, CC-BY 4.0 (Topotijdreis).
     Text by Yunching Wu, CC-BY 4.0. See the <a href="../about.html">colofon &amp; method</a> ·
-    <a href="index.html">all map stories</a> · <a href="../city/index.html">city guides</a>.
+    <a href="index.html">all map stories</a> · <a href="tijdlijn.html">timeline</a> · <a href="../city/index.html">city guides</a>.
   </div>"""
 
 
@@ -68,6 +69,13 @@ def view_url(city, v, rel=True):
     q = f"city={city}&year={v['year']}&lat={v['lat']}&lng={v['lng']}&z={v['z']}"
     if v.get("compare"): q += "&compare=1"
     return ("../index.html?" if rel else SITE + "/?") + q
+
+
+def when_label(s):
+    """Key year of the story, e.g. '1940' or 'ca. 768' (None if unset)."""
+    w = s.get("when")
+    if w is None: return None
+    return ("ca. " if s.get("when_approx") else "") + str(w)
 
 
 def themes_for(story_id, themes):
@@ -139,6 +147,8 @@ def build_story(s, lm_by_id, themes=(), by_id=None):
         "citation": f"https://doi.org/{DOI}",
     }
     ts = themes_for(s["id"], themes)
+    if s.get("when") is not None:
+        ld["temporalCoverage"] = str(s["when"]).zfill(4)
     if ts: ld["keywords"] = [t["title"]["nl"] for t in ts] + [t["title"]["en"] for t in ts]
     cite = (f"Wu, Y. (2026). {t['en']}. In <i>Oude-Kaart Wandeling / 荷蘭古地圖散策</i>. "
             f"{canonical}. https://doi.org/{DOI}. Historical maps © Kadaster, CC-BY 4.0.")
@@ -172,7 +182,7 @@ def build_story(s, lm_by_id, themes=(), by_id=None):
   <h1>{esc(t['nl'])}</h1>
   <p class="sub">{esc(t['en'])}</p>
   <p class="sub">{esc(t['zh'])}</p>
-  <div class="views">
+{f'  <p class="sub">Kernjaar · Key year · 關鍵年份: <a href="tijdlijn.html#y-{esc(s["id"])}">{esc(when_label(s))}</a></p>{chr(10)}' if when_label(s) else ''}  <div class="views">
 {views}
   </div>
 {sections}{lm_html}{theme_block(s["id"], themes, by_id) if by_id else ""}  <div class="cite"><b>Citeer / Cite:</b> {cite}</div>
@@ -250,6 +260,89 @@ def build_theme(t, by_id, themes):
 """
 
 
+def build_timeline(stories):
+    """All stories on one chronological page (stories/tijdlijn.html), grouped by century."""
+    canonical = f"{SITE}/stories/tijdlijn.html"
+    sts = sorted([s for s in stories if s.get("when") is not None], key=lambda s: (s["when"], s["id"]))
+    lo, hi = sts[0]["when"], sts[-1]["when"]
+    ncity = len({s["city"] for s in sts})
+    desc = (f"Tijdlijn van {len(sts)} kaartverhalen uit {ncity} Nederlandse steden, van {lo} tot {hi}: "
+            f"overstromingen, vestingwerken, oorlog, wederopbouw en stadsuitbreiding, elk met een link naar de "
+            f"historische Kadaster-kaart. / A timeline of {len(sts)} map stories, {lo}–{hi}.")
+    blocks, cur = [], None
+    for s in sts:
+        c = s["when"] // 100 + 1
+        if c != cur:
+            if cur is not None: blocks.append("  </ol>")
+            blocks.append(f'  <h2>{c}e eeuw · {c}{"th" if 10 <= c % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(c % 10, "th")} century · {c} 世紀</h2>\n  <ol class="tl">'); cur = c
+        cname = CITY_NAMES.get(s["city"], s["city"].title())
+        blocks.append(
+            f'    <li id="y-{esc(s["id"])}"><span class="yr">{esc(when_label(s))}</span> '
+            f'<a href="{esc(s["id"])}.html">{esc(s["title"]["nl"])}</a> <span class="sub">({esc(cname)})</span><br>'
+            f'<span class="sub">{esc(s["title"]["en"])} · {esc(s["title"]["zh"])}</span>'
+            f' · <a href="{esc(view_url(s["city"], s["views"][0]))}">→ kaart / map</a></li>')
+    blocks.append("  </ol>")
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage",
+          "name": "Tijdlijn · Timeline · 年表 — Kaartverhalen", "url": canonical, "description": desc,
+          "inLanguage": ["nl", "en", "zh-Hant"], "license": "https://creativecommons.org/licenses/by/4.0/",
+          "temporalCoverage": f"{str(lo).zfill(4)}/{hi}",
+          "isPartOf": {"@type": "CollectionPage", "name": "Kaartverhalen · Map stories", "url": f"{SITE}/stories/index.html"},
+          "mainEntity": {"@type": "ItemList", "itemListOrder": "https://schema.org/ItemListOrderAscending",
+                         "numberOfItems": len(sts), "itemListElement": [
+              {"@type": "ListItem", "position": n + 1, "url": f"{SITE}/stories/{x['id']}.html",
+               "name": f"{when_label(x)} — {x['title']['nl']}"} for n, x in enumerate(sts)]}}
+    og = f"{SITE}/assets/og/story/amsterdam-grachtengordel.jpg"
+    cite = (f"Wu, Y. (2026). Timeline of Dutch map stories, {lo}–{hi} [map story collection]. In <i>Oude-Kaart Wandeling / 荷蘭古地圖散策</i>. "
+            f"{canonical}. https://doi.org/{DOI}. Historical maps © Kadaster, CC-BY 4.0.")
+    body = "\n".join(blocks)
+    return f"""<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tijdlijn: {lo}–{hi} in {len(sts)} kaartverhalen over Nederlandse steden | Oude-Kaart Wandeling</title>
+<meta name="description" content="{esc(desc)}" />
+<link rel="canonical" href="{canonical}" />
+<link rel="icon" type="image/svg+xml" href="../icons/icon.svg" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Tijdlijn {lo}–{hi} · Timeline · 年表 — {len(sts)} kaartverhalen" />
+<meta property="og:description" content="{esc(desc)}" />
+<meta property="og:url" content="{canonical}" />
+<meta property="og:image" content="{og}" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="{og}" />
+{HEAD_FONTS}
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+<style>
+{STYLE}
+  ol.tl {{ list-style:none; padding-left:0; border-left:2px solid #C15F3C; margin-left:6px; }}
+  ol.tl li {{ margin:14px 0; padding-left:16px; position:relative; }}
+  ol.tl li::before {{ content:''; position:absolute; left:-6px; top:10px; width:10px; height:10px; border-radius:50%; background:#C15F3C; }}
+  .yr {{ font-family:'EB Garamond',Georgia,serif; font-weight:700; font-size:17px; margin-right:4px; }}
+  ol.tl li:target {{ background:rgba(193,95,60,.12); }}
+</style>
+</head>
+<body>
+  <div class="crumb"><a href="../index.html">Oude-Kaart Wandeling</a> &rsaquo; <a href="index.html">Kaartverhalen · Map stories</a> &rsaquo; Tijdlijn</div>
+  <h1>Tijdlijn {lo}–{hi} · Timeline · 年表</h1>
+  <p class="sub">{len(sts)} map stories from {ncity} Dutch cities, in chronological order</p>
+  <p class="sub">{ncity} 座荷蘭城市、{len(sts)} 篇地圖故事，依年代排列</p>
+  <p lang="nl">Elk kaartverhaal draait om één kernjaar: een stadsrecht, een overstroming, een belegering, een bombardement
+  of een stadsplan. Op een rij gezet vormen ze een korte geschiedenis van de Nederlandse stad, telkens met een link
+  naar de historische kaart van precies die plek.</p>
+  <p lang="en">Each map story turns on one key year — a town charter, a flood, a siege, a bombing or a town plan.
+  Lined up, they form a short history of the Dutch city, each linking to the historical map of exactly that place.</p>
+  <p lang="zh-Hant">每篇地圖故事都圍繞一個關鍵年份：取得城市權、洪災、圍城、轟炸或一份都市計畫。依序排開，便是一部荷蘭城市的簡史，每一則都能直接打開該地點的歷史地圖。</p>
+{body}
+  <div class="cite"><b>Citeer / Cite:</b> {cite}</div>
+{FOOT}
+</body>
+</html>
+"""
+
+
 def build_index(stories, themes=()):
     canonical = f"{SITE}/stories/index.html"
     items = "\n".join(
@@ -263,11 +356,13 @@ def build_index(stories, themes=()):
           "hasPart": [{"@type": "Article", "headline": s["title"]["nl"],
                        "url": f"{SITE}/stories/{s['id']}.html"} for s in stories]
                      + [{"@type": "CollectionPage", "name": t["title"]["nl"],
-                         "url": f"{SITE}/stories/thema-{t['id']}.html"} for t in themes]}
+                         "url": f"{SITE}/stories/thema-{t['id']}.html"} for t in themes]
+                     + [{"@type": "CollectionPage", "name": "Tijdlijn · Timeline", "url": f"{SITE}/stories/tijdlijn.html"}]}
     theme_items = "\n".join(
         f'    <li><a href="thema-{esc(t["id"])}.html">{esc(t["title"]["nl"])}</a> ({len(t["stories"])})<br>'
         f'<span class="sub">{esc(t["title"]["en"])} · {esc(t["title"]["zh"])}</span></li>' for t in themes)
-    theme_html = (f'  <h2>Thema\'s · Themes · 主題</h2>\n  <ul class="list">\n{theme_items}\n  </ul>\n'
+    theme_html = (f'  <p><a href="tijdlijn.html">→ Tijdlijn · Timeline · 年表</a> — alle verhalen chronologisch / all stories in date order</p>\n'
+                  f'  <h2>Thema\'s · Themes · 主題</h2>\n  <ul class="list">\n{theme_items}\n  </ul>\n'
                   f'  <h2>Alle verhalen · All stories ({len(stories)})</h2>\n') if themes else ""
     return f"""<!DOCTYPE html>
 <html lang="nl">
@@ -320,7 +415,9 @@ def main():
             f.write(build_theme(t, by_id, themes))
     with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as f:
         f.write(build_index(stories, themes))
-    print(f"wrote {len(stories)} stories + {len(themes)} themes + index")
+    with open(os.path.join(OUT, "tijdlijn.html"), "w", encoding="utf-8") as f:
+        f.write(build_timeline(stories))
+    print(f"wrote {len(stories)} stories + {len(themes)} themes + index + timeline")
 
 
 if __name__ == "__main__":

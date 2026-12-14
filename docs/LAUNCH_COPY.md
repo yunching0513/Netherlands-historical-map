@@ -300,5 +300,18 @@ https://yunching0513.github.io/Netherlands-historical-map/stories/amsterdam-grac
 | 17 May | `middelburg-1940.html` | 17 mei 1940: de brand in Middelburg |
 | 1 Aug | `utrecht-dom-1674.html` | 1 augustus 1674: de storm die het schip van de Dom wegblies |
 | 17 Sep | `arnhem-1944.html` | 17 september 1944: Market Garden begint |
+| 20 Sep | `haarlem-spoorweg-1839.html` | 20 september 1839: de eerste trein van Nederland rijdt Amsterdam–Haarlem |
 | 2nd weekend Sep | `../landmark/index.html` | Open Monumentendag: 32 gebouwen op de oude kaart |
 | 18–19 Nov | `dordrecht-eiland.html` | De Sint-Elisabethsvloed van 1421 en het ontstaan van de Biesbosch |
+
+### Timeline post (any quiet week)
+
+The new `stories/tijdlijn.html` turns all 32 stories into one chronological list (768–2016).
+Suggested r/thenetherlands / Bluesky copy:
+
+> **NL:** 1250 jaar Nederlandse stad in 32 kaarten — van Lebuinus in Deventer (ca. 768) tot de
+> Spiegelwaal in Nijmegen (2016). Elk jaartal opent de oude Kadaster-kaart op precies die plek.
+> https://yunching0513.github.io/Netherlands-historical-map/stories/tijdlijn.html
+>
+> **EN:** 1,250 years of the Dutch city in 32 old maps, 768–2016 — each date opens the historical
+> Kadaster map at exactly that spot. (same link)
