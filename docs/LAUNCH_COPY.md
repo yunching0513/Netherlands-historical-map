@@ -315,3 +315,23 @@ Suggested r/thenetherlands / Bluesky copy:
 >
 > **EN:** 1,250 years of the Dutch city in 32 old maps, 768–2016 — each date opens the historical
 > Kadaster map at exactly that spot. (same link)
+
+### Kaartkalender + open data (added 2026-12-17)
+
+`stories/kalender.html` lists the anniversary dates above as one page (11 dates; it highlights today
+or the next date automatically), and the app now shows the same "Vandaag / binnenkort in de
+kaartgeschiedenis" strip under the time slider. Use the calendar link as the evergreen URL in bios
+or a pinned post; it stays current all year.
+
+> **NL (Bluesky/Mastodon bio-link of pinned post):** Elke gedenkdag in de Nederlandse stadsgeschiedenis
+> op de oude Kadaster-kaart — van de buskruitramp in Leiden (12 jan 1807) tot de eerste trein (20 sep 1839).
+> https://yunching0513.github.io/Netherlands-historical-map/stories/kalender.html
+
+Open data post (r/gis, r/datasets, r/openstreetmap-NL, DH mailing lists — a research/reuse audience,
+not a general one):
+
+> **EN:** I released the content layer of my Dutch historical-map app as open data: 32 then/now map
+> stories (768–2016, NL/EN/ZH, with key year, anniversary date, point and deep links into exact
+> Kadaster Topotijdreis map views) + 32 architecture landmarks, as GeoJSON/CSV under CC-BY 4.0,
+> with schema.org Dataset metadata and a Zenodo DOI.
+> https://yunching0513.github.io/Netherlands-historical-map/data/index.html

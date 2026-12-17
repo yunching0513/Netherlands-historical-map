@@ -58,7 +58,7 @@ FOOT = """  <div class="foot">
     Part of <a href="../index.html">Oude-Kaart Wandeling / 荷蘭古地圖散策</a>, an open-data overlay of
     Dutch historical topographic maps. Historical maps © Kadaster, CC-BY 4.0 (Topotijdreis).
     Text by Yunching Wu, CC-BY 4.0. See the <a href="../about.html">colofon &amp; method</a> ·
-    <a href="index.html">all map stories</a> · <a href="tijdlijn.html">timeline</a> · <a href="../city/index.html">city guides</a>.
+    <a href="index.html">all map stories</a> · <a href="tijdlijn.html">timeline</a> · <a href="kalender.html">calendar</a> · <a href="../city/index.html">city guides</a>.
   </div>"""
 
 
@@ -76,6 +76,37 @@ def when_label(s):
     w = s.get("when")
     if w is None: return None
     return ("ca. " if s.get("when_approx") else "") + str(w)
+
+
+MONTHS = {
+    "nl": ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september",
+           "oktober", "november", "december"],
+    "en": ["January", "February", "March", "April", "May", "June", "July", "August", "September",
+           "October", "November", "December"],
+}
+
+
+def on_parts(s):
+    """'on' -> ((m, d), (m, d)) start/end, or None. 'MM-DD' or 'MM-DD/MM-DD'."""
+    o = s.get("on")
+    if not o: return None
+    a, _, b = o.partition("/")
+    pa = tuple(int(x) for x in a.split("-")); pb = tuple(int(x) for x in (b or a).split("-"))
+    return pa, pb
+
+
+def on_label(s, lang="nl", year=True):
+    """'14 mei 1940' / '14 May 1940' / '1940年5月14日'; spans '13–16 april 1945' (same month only)."""
+    p = on_parts(s)
+    if not p: return None
+    (m1, d1), (m2, d2) = p
+    y = s.get("when") if year else None
+    if lang == "zh":
+        days = f"{d1}日" if (m1, d1) == (m2, d2) else f"{d1}–{d2}日"
+        return (f"{y}年" if y else "") + f"{m1}月{days}"
+    days = str(d1) if (m1, d1) == (m2, d2) else f"{d1}–{d2}"
+    out = f"{days} {MONTHS[lang][m1 - 1]}" if lang == "nl" else f"{days} {MONTHS['en'][m1 - 1]}"
+    return out + (f" {y}" if y else "")
 
 
 def themes_for(story_id, themes):
@@ -182,7 +213,7 @@ def build_story(s, lm_by_id, themes=(), by_id=None):
   <h1>{esc(t['nl'])}</h1>
   <p class="sub">{esc(t['en'])}</p>
   <p class="sub">{esc(t['zh'])}</p>
-{f'  <p class="sub">Kernjaar · Key year · 關鍵年份: <a href="tijdlijn.html#y-{esc(s["id"])}">{esc(when_label(s))}</a></p>{chr(10)}' if when_label(s) else ''}  <div class="views">
+{f'  <p class="sub">Kernjaar · Key year · 關鍵年份: <a href="tijdlijn.html#y-{esc(s["id"])}">{esc(when_label(s))}</a></p>{chr(10)}' if when_label(s) else ''}{f'  <p class="sub">Gedenkdag · On this day · 紀念日: <a href="kalender.html#d-{esc(s["id"])}">{esc(on_label(s, "nl"))}</a> · {esc(on_label(s, "en"))} · {esc(on_label(s, "zh"))}</p>{chr(10)}' if on_label(s) else ''}  <div class="views">
 {views}
   </div>
 {sections}{lm_html}{theme_block(s["id"], themes, by_id) if by_id else ""}  <div class="cite"><b>Citeer / Cite:</b> {cite}</div>
@@ -342,6 +373,137 @@ def build_timeline(stories):
 </html>
 """
 
+# Fixed-date hooks that point at a theme page rather than one story (shown on the calendar + in the app).
+CAL_EXTRA = [
+    {"id": "thema-oorlog", "on": "05-05", "href": "thema-oorlog.html",
+     "title": {"nl": "Bevrijdingsdag: steden in 1940–1945, toen en nu",
+               "en": "Liberation Day: Dutch cities in 1940–1945, then and now",
+               "zh": "解放日：1940–1945年的荷蘭城市，今昔對照"}},
+]
+
+
+def almanac(stories):
+    """Dated entries for the calendar page and the app strip, sorted by month-day."""
+    out = []
+    for s in stories:
+        p = on_parts(s)
+        if p:
+            out.append({"id": s["id"], "city": s["city"], "on": s["on"], "when": s.get("when"),
+                        "href": f"{s['id']}.html", "title": s["title"]})
+    for e in CAL_EXTRA:
+        out.append({"id": e["id"], "city": None, "on": e["on"], "when": None, "href": e["href"], "title": e["title"]})
+    out.sort(key=lambda e: (on_parts(e), e["id"]))
+    return out
+
+
+def build_calendar(stories):
+    """stories/kalender.html: dated anniversaries month by month ('on this day in map history')."""
+    canonical = f"{SITE}/stories/kalender.html"
+    al = almanac(stories)
+    desc = (f"Kaartkalender: {len(al)} gedenkdagen uit de Nederlandse stadsgeschiedenis door het jaar heen — "
+            f"bombardementen, rampen, bevrijding, de eerste trein — elk met de historische Kadaster-kaart van die plek. "
+            f"/ On this day in Dutch map history: {len(al)} anniversaries, each opening the historical map.")
+    blocks, cur = [], None
+    for e in al:
+        m = on_parts(e)[0][0]
+        if m != cur:
+            if cur is not None: blocks.append("  </ol>")
+            blocks.append(f'  <h2 id="m-{m:02d}">{MONTHS["nl"][m - 1].capitalize()} · {MONTHS["en"][m - 1]} · {m}月</h2>\n  <ol class="tl">'); cur = m
+        (m1, d1), (m2, d2) = on_parts(e)
+        stamp = f"{m1:02d}-{d1:02d}/{m2:02d}-{d2:02d}"
+        cname = CITY_NAMES.get(e["city"], "") if e["city"] else "thema"
+        date_nl = on_label(e, "nl", year=False)
+        yr = f' <span class="sub">{e["when"]}</span>' if e["when"] else ""
+        maplink = ""
+        if e["city"]:
+            st = next(x for x in stories if x["id"] == e["id"])
+            maplink = f' · <a href="{esc(view_url(st["city"], st["views"][0]))}">→ kaart / map</a>'
+        blocks.append(
+            f'    <li id="d-{esc(e["id"])}" data-on="{stamp}"><span class="yr">{esc(date_nl)}</span>{yr} '
+            f'<a href="{esc(e["href"])}">{esc(e["title"]["nl"])}</a> <span class="sub">({esc(cname)})</span><br>'
+            f'<span class="sub">{esc(on_label(e, "en", year=False))}: {esc(e["title"]["en"])} · {esc(e["title"]["zh"])}</span>{maplink}</li>')
+    blocks.append("  </ol>")
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage",
+          "name": "Kaartkalender · On this day in Dutch map history · 地圖日曆", "url": canonical, "description": desc,
+          "inLanguage": ["nl", "en", "zh-Hant"], "license": "https://creativecommons.org/licenses/by/4.0/",
+          "isPartOf": {"@type": "CollectionPage", "name": "Kaartverhalen · Map stories", "url": f"{SITE}/stories/index.html"},
+          "mainEntity": {"@type": "ItemList", "numberOfItems": len(al), "itemListElement": [
+              {"@type": "ListItem", "position": n + 1, "url": f"{SITE}/stories/{e['href']}",
+               "name": f"{on_label(e, 'nl')} — {e['title']['nl']}"} for n, e in enumerate(al)]}}
+    og = f"{SITE}/assets/og/story/rotterdam-1940.jpg"
+    cite = (f"Wu, Y. (2026). Kaartkalender: on this day in Dutch map history [map story collection]. In <i>Oude-Kaart Wandeling / 荷蘭古地圖散策</i>. "
+            f"{canonical}. https://doi.org/{DOI}. Historical maps © Kadaster, CC-BY 4.0.")
+    body = "\n".join(blocks)
+    return f"""<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kaartkalender: vandaag in de Nederlandse stadsgeschiedenis | Oude-Kaart Wandeling</title>
+<meta name="description" content="{esc(desc)}" />
+<link rel="canonical" href="{canonical}" />
+<link rel="icon" type="image/svg+xml" href="../icons/icon.svg" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Kaartkalender · On this day · 地圖日曆 — {len(al)} gedenkdagen" />
+<meta property="og:description" content="{esc(desc)}" />
+<meta property="og:url" content="{canonical}" />
+<meta property="og:image" content="{og}" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="{og}" />
+{HEAD_FONTS}
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+<style>
+{STYLE}
+  ol.tl {{ list-style:none; padding-left:0; border-left:2px solid #C15F3C; margin-left:6px; }}
+  ol.tl li {{ margin:14px 0; padding-left:16px; position:relative; }}
+  ol.tl li::before {{ content:''; position:absolute; left:-6px; top:10px; width:10px; height:10px; border-radius:50%; background:#C15F3C; }}
+  .yr {{ font-family:'EB Garamond',Georgia,serif; font-weight:700; font-size:17px; margin-right:4px; }}
+  ol.tl li:target, ol.tl li.today {{ background:rgba(193,95,60,.12); }}
+  .now {{ font-size:13.5px; background:#1F1D19; color:#F1EFE9; padding:10px 14px; margin:20px 0 0; }}
+  .now a {{ color:#F2B79F; }}
+  .now[hidden] {{ display:none; }}
+  @media (prefers-color-scheme: dark) {{ .now {{ background:#E8E5DC; color:#1B1A17; }} .now a {{ color:#C15F3C; }} }}
+</style>
+</head>
+<body>
+  <div class="crumb"><a href="../index.html">Oude-Kaart Wandeling</a> &rsaquo; <a href="index.html">Kaartverhalen · Map stories</a> &rsaquo; Kaartkalender</div>
+  <h1>Kaartkalender · On this day · 地圖日曆</h1>
+  <p class="sub">{len(al)} anniversaries in Dutch urban history, month by month</p>
+  <p class="sub">荷蘭城市史上的 {len(al)} 個紀念日，依月份排列</p>
+  <p class="now" id="now" hidden></p>
+  <p lang="nl">Sommige kaartverhalen hebben een precieze datum: een bombardement, een storm, een ontploffing, de eerste trein.
+  Deze kalender zet ze door het jaar heen op een rij, met telkens een link naar het verhaal en naar de historische kaart van die plek.
+  Zie ook de <a href="tijdlijn.html">tijdlijn</a> met alle verhalen op jaartal.</p>
+  <p lang="en">Some map stories have an exact date — a bombing, a storm, an explosion, the first train. This calendar lists them
+  through the year, each linking to the story and to the historical map of that place. See also the <a href="tijdlijn.html">timeline</a>.</p>
+  <p lang="zh-Hant">有些地圖故事有確切的日期：一場轟炸、一場風暴、一次爆炸、第一班火車。這份日曆依月份排列這些紀念日，每一則都連到故事與該地點的歷史地圖。另見依年代排列的<a href="tijdlijn.html">年表</a>。</p>
+{body}
+  <div class="cite"><b>Citeer / Cite:</b> {cite}</div>
+{FOOT}
+<script>
+(function () {{
+  var d = new Date(), md = ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  var items = document.querySelectorAll('ol.tl li[data-on]'), hit = null, next = null;
+  for (var i = 0; i < items.length; i++) {{
+    var r = items[i].getAttribute('data-on').split('/');
+    if (md >= r[0] && md <= r[1]) {{ hit = items[i]; break; }}
+    if (!next && r[0] > md) next = items[i];
+  }}
+  var el = hit || next || items[0];
+  if (!el) return;
+  if (hit) hit.classList.add('today');
+  var a = el.querySelector('a'), box = document.getElementById('now');
+  box.innerHTML = (hit ? 'Vandaag · Today · 今天: ' : 'Volgende · Next · 下一個: ')
+    + el.querySelector('.yr').textContent + ' — <a href="' + a.getAttribute('href') + '">' + a.textContent + '</a>';
+  box.hidden = false;
+}})();
+</script>
+</body>
+</html>
+"""
+
 
 def build_index(stories, themes=()):
     canonical = f"{SITE}/stories/index.html"
@@ -357,11 +519,13 @@ def build_index(stories, themes=()):
                        "url": f"{SITE}/stories/{s['id']}.html"} for s in stories]
                      + [{"@type": "CollectionPage", "name": t["title"]["nl"],
                          "url": f"{SITE}/stories/thema-{t['id']}.html"} for t in themes]
-                     + [{"@type": "CollectionPage", "name": "Tijdlijn · Timeline", "url": f"{SITE}/stories/tijdlijn.html"}]}
+                     + [{"@type": "CollectionPage", "name": "Tijdlijn · Timeline", "url": f"{SITE}/stories/tijdlijn.html"},
+                        {"@type": "CollectionPage", "name": "Kaartkalender · On this day", "url": f"{SITE}/stories/kalender.html"}]}
     theme_items = "\n".join(
         f'    <li><a href="thema-{esc(t["id"])}.html">{esc(t["title"]["nl"])}</a> ({len(t["stories"])})<br>'
         f'<span class="sub">{esc(t["title"]["en"])} · {esc(t["title"]["zh"])}</span></li>' for t in themes)
     theme_html = (f'  <p><a href="tijdlijn.html">→ Tijdlijn · Timeline · 年表</a> — alle verhalen chronologisch / all stories in date order</p>\n'
+                  f'  <p><a href="kalender.html">→ Kaartkalender · On this day · 地圖日曆</a> — gedenkdagen door het jaar / anniversaries through the year</p>\n'
                   f'  <h2>Thema\'s · Themes · 主題</h2>\n  <ul class="list">\n{theme_items}\n  </ul>\n'
                   f'  <h2>Alle verhalen · All stories ({len(stories)})</h2>\n') if themes else ""
     return f"""<!DOCTYPE html>
@@ -417,7 +581,14 @@ def main():
         f.write(build_index(stories, themes))
     with open(os.path.join(OUT, "tijdlijn.html"), "w", encoding="utf-8") as f:
         f.write(build_timeline(stories))
-    print(f"wrote {len(stories)} stories + {len(themes)} themes + index + timeline")
+    with open(os.path.join(OUT, "kalender.html"), "w", encoding="utf-8") as f:
+        f.write(build_calendar(stories))
+    with open(os.path.join(OUT, "almanac.json"), "w", encoding="utf-8") as f:
+        json.dump({"_schema": "Generated by tools/build_story_pages.py from stories.json 'on' dates (+ CAL_EXTRA). "
+                              "Used by the app's 'on this day' strip. href is relative to stories/.",
+                   "items": almanac(stories)}, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    print(f"wrote {len(stories)} stories + {len(themes)} themes + index + timeline + calendar ({len(almanac(stories))} dates)")
 
 
 if __name__ == "__main__":

@@ -1,10 +1,11 @@
 {
-  "_schema": "Map stories: short trilingual then/now narratives. Each 'view' is a deep link into index.html (city, year, lat, lng, z, compare). 'when' = key year of the story (int; 'when_approx': true renders as 'c.'), used for the chronological timeline (stories/tijdlijn.html) and city-page ordering. Facts limited to well-established dates; map imagery is Kadaster Topotijdreis (CC-BY 4.0). Rendered to stories/<id>.html by tools/build_story_pages.py.",
+  "_schema": "Map stories: short trilingual then/now narratives. Each 'view' is a deep link into index.html (city, year, lat, lng, z, compare). 'when' = key year of the story (int; 'when_approx': true renders as 'c.'), used for the chronological timeline (stories/tijdlijn.html) and city-page ordering. Facts limited to well-established dates; map imagery is Kadaster Topotijdreis (CC-BY 4.0). Rendered to stories/<id>.html by tools/build_story_pages.py. 'on' = calendar date of the event in the key year ('MM-DD', or 'MM-DD/MM-DD' for a span), only where the date is well established; drives stories/kalender.html, stories/almanac.json and the app's 'on this day' strip.",
   "items": [
     {
       "id": "rotterdam-1940",
       "city": "rotterdam",
       "when": 1940,
+      "on": "05-14",
       "landmarks": [
         "rotterdam-witte-huis"
       ],
@@ -103,6 +104,7 @@
       "id": "middelburg-1940",
       "city": "middelburg",
       "when": 1940,
+      "on": "05-17",
       "landmarks": [
         "middelburg-stadhuis"
       ],
@@ -152,6 +154,7 @@
       "id": "nijmegen-1944",
       "city": "nijmegen",
       "when": 1944,
+      "on": "02-22",
       "landmarks": [
         "nijmegen-sint-stevenskerk"
       ],
@@ -345,6 +348,7 @@
       "id": "eindhoven-groot-eindhoven",
       "city": "eindhoven",
       "when": 1920,
+      "on": "01-01",
       "landmarks": [
         "eindhoven-witte-dame"
       ],
@@ -636,6 +640,7 @@
       "id": "arnhem-1944",
       "city": "arnhem",
       "when": 1944,
+      "on": "09-17",
       "landmarks": [
         "arnhem-sint-eusebiuskerk"
       ],
@@ -685,6 +690,7 @@
       "id": "leiden-buskruitramp",
       "city": "leiden",
       "when": 1807,
+      "on": "01-12",
       "landmarks": [
         "leiden-pieterskerk"
       ],
@@ -833,6 +839,7 @@
       "id": "dordrecht-eiland",
       "city": "dordrecht",
       "when": 1421,
+      "on": "11-18/11-19",
       "landmarks": [
         "dordrecht-grote-kerk"
       ],
@@ -1128,6 +1135,7 @@
       "id": "utrecht-dom-1674",
       "city": "utrecht",
       "when": 1674,
+      "on": "08-01",
       "landmarks": [],
       "title": {
         "nl": "Utrecht 1674: de storm die de Dom doormidden brak",
@@ -1323,6 +1331,7 @@
       "id": "groningen-grote-markt-1945",
       "city": "groningen",
       "when": 1945,
+      "on": "04-13/04-16",
       "landmarks": [
         "groningen-der-aa-kerk"
       ],
@@ -1471,6 +1480,7 @@
       "id": "haarlem-spoorweg-1839",
       "city": "haarlem",
       "when": 1839,
+      "on": "09-20",
       "landmarks": [
         "haarlem-stadhuis"
       ],
