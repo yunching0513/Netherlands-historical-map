@@ -302,6 +302,7 @@ https://yunching0513.github.io/Netherlands-historical-map/stories/amsterdam-grac
 | 17 Sep | `arnhem-1944.html` | 17 september 1944: Market Garden begint |
 | 20 Sep | `haarlem-spoorweg-1839.html` | 20 september 1839: de eerste trein van Nederland rijdt Amsterdam–Haarlem |
 | 2nd weekend Sep | `../landmark/index.html` | Open Monumentendag: 32 gebouwen op de oude kaart |
+| 3 Oct | `leiden-ontzet-1574.html` | 3 oktober 1574: Leidens Ontzet — de vloot voer over ondergelopen land |
 | 18–19 Nov | `dordrecht-eiland.html` | De Sint-Elisabethsvloed van 1421 en het ontstaan van de Biesbosch |
 
 ### Timeline post (any quiet week)

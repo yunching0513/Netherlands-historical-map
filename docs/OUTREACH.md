@@ -97,17 +97,17 @@ Story ↔ archive pairing (send Email 4 with the matching URL, base `https://yun
 |---|---|
 | Stadsarchief Rotterdam | `rotterdam-1940.html` |
 | Stadsarchief Amsterdam | `amsterdam-plan-zuid.html`, `amsterdam-centraal.html` |
-| Het Utrechts Archief | `utrecht-catharijnesingel.html` |
+| Het Utrechts Archief | `utrecht-catharijnesingel.html`, `utrecht-dom-1674.html`, `utrecht-waterlinie.html` |
 | Zeeuws Archief (Middelburg) | `middelburg-1940.html` |
 | Regionaal Archief Nijmegen | `nijmegen-1944.html` |
 | Haags Gemeentearchief | `denhaag-vredespaleis.html`, `denhaag-scheveningen.html` |
-| Regionaal Historisch Centrum Eindhoven | `eindhoven-groot-eindhoven.html` |
+| Regionaal Historisch Centrum Eindhoven / Philips Museum | `eindhoven-groot-eindhoven.html`, `eindhoven-strijp-s.html` |
 | Groninger Archieven | `groningen-vestingwet.html` |
 | Noord-Hollands Archief (Haarlem) | `haarlem-haarlemmermeer.html` |
 | Regionaal Historisch Centrum Limburg (Maastricht) | `maastricht-vesting.html` |
 | Stadsarchief Delft / TU Delft Library | `delft-tu-wijk.html` |
 | Gelders Archief (Arnhem) / Airborne Museum Hartenstein | `arnhem-1944.html` |
-| Erfgoed Leiden en Omstreken | `leiden-buskruitramp.html` |
+| Erfgoed Leiden en Omstreken / 3 October Vereeniging | `leiden-buskruitramp.html`, `leiden-ontzet-1574.html` |
 | Gemeentearchief Hilversum / Museum Hilversum | `hilversum-dudok.html` |
 | Archief Eemland (Amersfoort) — and Kadaster itself (RD origin story) | `amersfoort-rd-nulpunt.html` |
 | Regionaal Archief Dordrecht / Nationaal Park De Biesbosch | `dordrecht-eiland.html` |
@@ -136,7 +136,8 @@ Where Email 4 goes to *local* archives with one city story, Email 5 goes to *nat
 | Organisation | Theme page | Why it fits |
 |---|---|---|
 | Rijksdienst voor het Cultureel Erfgoed (RCE) | `thema-vestingsteden.html`, `thema-stadsplanning.html` | historic town structure, ramparts → parks, planned extensions |
-| Stichting Menno van Coehoorn (fortress heritage) | `thema-vestingsteden.html` | 7 fortress towns side by side (Groningen, Maastricht, Zwolle, Den Bosch …) |
+| Stichting Menno van Coehoorn (fortress heritage) | `thema-vestingsteden.html` | fortress towns side by side (Groningen, Maastricht, Zwolle, Den Bosch …) |
+| Hollandse Waterlinies (UNESCO site partners: Provincie Utrecht, Waterliniemuseum Fort bij Vechten) | `utrecht-waterlinie.html`, `thema-water.html` | lunettes on the 1850 map → today's Lunetten district; Fort bij Rijnauwen |
 | NIOD / Nationaal Comité 4 en 5 mei | `thema-oorlog.html` | Rotterdam, Middelburg, Nijmegen, Arnhem 1940–45 on the maps before and after |
 | Watersnoodmuseum / Unie van Waterschappen | `thema-water.html` | reclamation, floods, river fronts (Haarlemmermeer, Dordrecht 1421, IJssel) |
 | Het Nieuwe Instituut (architecture & urban planning archive) | `thema-stadsplanning.html` | Plan Zuid, Dudok's Hilversum, Groot-Eindhoven, TU-wijk Delft |

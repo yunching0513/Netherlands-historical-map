@@ -142,12 +142,12 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/city/utrecht.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/city/leiden.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -217,7 +217,7 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/city/eindhoven.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -367,7 +367,7 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/landmark/leiden-pieterskerk.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -417,7 +417,7 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/index.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -552,17 +552,17 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/thema-stadsplanning.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/thema-vestingsteden.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/thema-water.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -592,7 +592,7 @@
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/tijdlijn.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -611,13 +611,28 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/utrecht-waterlinie.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/leiden-ontzet-1574.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/eindhoven-strijp-s.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/stories/kalender.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://yunching0513.github.io/Netherlands-historical-map/data/index.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>

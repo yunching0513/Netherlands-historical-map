@@ -1572,6 +1572,150 @@
           "compare": false
         }
       ]
+    },
+    {
+      "id": "leiden-ontzet-1574",
+      "city": "leiden",
+      "when": 1574,
+      "on": "10-03",
+      "landmarks": [
+        "leiden-pieterskerk"
+      ],
+      "title": {
+        "nl": "Leiden 1574: het ontzet over ondergelopen land",
+        "en": "Leiden 1574: relief across flooded land",
+        "zh": "萊登1574：越過淹水大地的解圍"
+      },
+      "lede": {
+        "nl": "Van oktober 1573 tot 3 oktober 1574 werd Leiden door Spaanse troepen belegerd, met een korte onderbreking in het voorjaar. Het ontzet kwam over het water: de dijken werden doorgestoken en een vloot van zo'n 320 schepen voer over het ondergelopen land naar de stad.",
+        "en": "From October 1573 to 3 October 1574 Leiden was besieged by Spanish troops, with a short break in spring. Relief came over water: the dikes were breached and a fleet of some 320 vessels sailed across the flooded land to the city.",
+        "zh": "1573年10月至1574年10月3日，萊登遭西班牙軍隊圍城，期間春天曾短暫解除。解圍是從水上來的：堤防被刻意掘開，約320艘船組成的船隊駛過淹水的土地抵達城市。"
+      },
+      "body": {
+        "nl": "Op 3 augustus 1574 gaf Willem van Oranje opdracht de dijken op zestien plaatsen door te steken; de vloot onder Louis de Boisot vertrok op 10 september uit Rotterdam. Pas toen storm en regen het water eind september hoger opstuwden, trokken de belegeraars zich terug; in de nacht van 2 op 3 oktober verlieten zij de laatste schans, de Lammenschans ten zuiden van de stad, en voeren de bevoorradingsschepen Leiden binnen. Als beloning kreeg de stad een universiteit, op 8 februari 1575 ingehuldigd in de Pieterskerk. Elk jaar op 3 oktober viert Leiden het Ontzet. De oudste kaart in de app is van rond 1815, maar de stad ligt dan nog grotendeels binnen dezelfde singels die zij in 1574 verdedigde; vergelijk met vandaag hoe Leiden daar overal buiten gegroeid is. De naam Lammenschans leeft voort in het station aan de zuidkant.",
+        "en": "On 3 August 1574 William of Orange ordered the dikes to be breached at sixteen points; the fleet under Louis de Boisot left Rotterdam on 10 September. Only when storm and rain pushed the water higher at the end of September did the besiegers withdraw; in the night of 2 to 3 October they abandoned the last fort, the Lammenschans south of the town, and the supply boats sailed into Leiden. As a reward the city was given a university, inaugurated in the Pieterskerk on 8 February 1575. Every year on 3 October Leiden celebrates the Relief. The oldest map in the app dates from c. 1815, but the town then still lies largely within the same singels it defended in 1574; compare with today to see how Leiden has grown beyond them on every side. The name Lammenschans lives on in the station on the south side.",
+        "zh": "1574年8月3日，奧蘭治的威廉下令在十六處掘開堤防；路易．德．博伊索(Louis de Boisot)率領的船隊於9月10日從鹿特丹出發。直到9月底風雨把水位推高，圍城軍才撤退；10月2日至3日夜裡，他們放棄了城南最後的據點拉門堡(Lammenschans)，補給船隨即駛入萊登。作為獎賞，萊登獲得一所大學，1575年2月8日在聖彼得教堂(Pieterskerk)舉行成立典禮。每年10月3日，萊登都會慶祝「萊登解圍日」。App裡最早的地圖約為1815年，但當時城市大致仍在1574年守住的那圈環城水道之內；對照今日，可以看到萊登已從四面八方越出城壕。拉門堡這個名字至今仍留在城南的火車站名上。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1815 vs. nu: de stad binnen de singels (vergelijk)",
+            "en": "c. 1815 vs today: the town within its singels (compare)",
+            "zh": "約1815年 vs 今日：環城水道內的城市（對照）"
+          },
+          "year": 1815,
+          "lat": 52.1585,
+          "lng": 4.4905,
+          "z": 15,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1850: het land ten zuiden van de stad, richting Lammenschans",
+            "en": "c. 1850: the land south of the town, towards the Lammenschans",
+            "zh": "約1850年：城南往拉門堡方向的土地"
+          },
+          "year": 1850,
+          "lat": 52.15,
+          "lng": 4.495,
+          "z": 15,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "utrecht-waterlinie",
+      "city": "utrecht",
+      "when": 1815,
+      "landmarks": [],
+      "title": {
+        "nl": "Utrecht en de Nieuwe Hollandse Waterlinie",
+        "en": "Utrecht and the New Dutch Waterline",
+        "zh": "烏特勒支與新荷蘭水防線"
+      },
+      "lede": {
+        "nl": "In 1815 besloot koning Willem I tot een nieuwe waterlinie, verder naar het oosten dan de oude — en dit keer met Utrecht erbinnen. In geval van oorlog zou het land voor de stad onder water worden gezet; een ring van forten bewaakte de plekken waar dat niet kon.",
+        "en": "In 1815 King William I decided on a new waterline, further east than the old one — and this time with Utrecht inside it. In wartime the land in front of the city would be flooded; a ring of forts guarded the places where that was impossible.",
+        "zh": "1815年，國王威廉一世決定興建一條新的水防線，位置比舊線更往東——這一次把烏特勒支包了進來。戰時城市前方的土地會被刻意淹沒；無法淹水的地方，則由一圈要塞把守。"
+      },
+      "body": {
+        "nl": "Ten zuidoosten van de stad lagen eerst lunetten op de Houtense Vlakte; later kwamen grotere forten verder naar buiten, zoals Fort bij Vechten en Fort bij Rijnauwen (1867–1869), met 32 hectare het grootste fort van de linie. De linie was rond 1870 voltooid en werd tot 1945 viermaal onder water gezet: in 1870, 1914–1918, 1939–1940 en 1944–1945. Op de kaart van rond 1850 zie je de lunetten als scherpe vijfhoekjes in het open land; vandaag ligt daar de wijk Lunetten, die naar hen genoemd is, en zijn de forten groene eilanden tussen snelwegen en woonwijken. Sinds 26 juli 2021 staat de Nieuwe Hollandse Waterlinie, samen met de Stelling van Amsterdam, als 'Hollandse Waterlinies' op de Werelderfgoedlijst van UNESCO.",
+        "en": "South-east of the city lay first the lunettes on the Houtense Vlakte; later larger forts were built further out, such as Fort bij Vechten and Fort bij Rijnauwen (1867–1869), at 32 hectares the largest fort of the line. The line was completed around 1870 and was flooded four times up to 1945: in 1870, 1914–1918, 1939–1940 and 1944–1945. On the c. 1850 map the lunettes show up as sharp little pentagons in open country; today the Lunetten district, named after them, stands there, and the forts are green islands between motorways and housing. Since 26 July 2021 the New Dutch Waterline, together with the Defence Line of Amsterdam, has been on UNESCO's World Heritage List as the 'Dutch Water Defence Lines'.",
+        "zh": "城市東南方最早是霍滕斯平原(Houtense Vlakte)上的前哨堡(lunetten)；後來在更外圍興建更大的要塞，例如費赫滕要塞(Fort bij Vechten)與萊瑙文要塞(Fort bij Rijnauwen，1867–1869年)，後者占地32公頃，是整條防線最大的要塞。防線約在1870年完成，到1945年為止共淹水四次：1870、1914–1918、1939–1940與1944–1945年。在約1850年的地圖上，可以看到前哨堡在空曠田野中呈尖銳的小五角形；今天那裡是以它們命名的Lunetten住宅區，而要塞成了高速公路與住宅區之間的綠色小島。2021年7月26日起，新荷蘭水防線與阿姆斯特丹防線一起以「荷蘭水防線」之名列入聯合國教科文組織世界遺產。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1850 vs. nu: lunetten en forten ten zuidoosten van Utrecht (vergelijk)",
+            "en": "c. 1850 vs today: lunettes and forts south-east of Utrecht (compare)",
+            "zh": "約1850年 vs 今日：烏特勒支東南的前哨堡與要塞（對照）"
+          },
+          "year": 1850,
+          "lat": 52.074,
+          "lng": 5.155,
+          "z": 14,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1900: Fort bij Rijnauwen",
+            "en": "c. 1900: Fort bij Rijnauwen",
+            "zh": "約1900年：萊瑙文要塞"
+          },
+          "year": 1900,
+          "lat": 52.075,
+          "lng": 5.1767,
+          "z": 16,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "eindhoven-strijp-s",
+      "city": "eindhoven",
+      "when": 1916,
+      "landmarks": [],
+      "title": {
+        "nl": "Eindhoven Strijp-S: van Philips-fabriek tot stadswijk",
+        "en": "Eindhoven Strijp-S: from Philips works to city district",
+        "zh": "恩荷芬Strijp-S：從飛利浦工廠到城市街區"
+      },
+      "lede": {
+        "nl": "In 1916 liet Anton Philips op het land van Strijp een eerste fabriek bouwen, een glasfabriek voor gloeilampen. Daaromheen groeide in enkele decennia een complete fabrieksstad; sinds 2002 wordt het terrein omgebouwd tot een woon- en werkwijk.",
+        "en": "In 1916 Anton Philips had a first factory built on the land of Strijp, a glassworks for light bulbs. Around it a complete factory town grew within a few decades; since 2002 the site has been turned into a district for living and working.",
+        "zh": "1916年，安東．飛利浦在Strijp的土地上蓋了第一座工廠，一座生產燈泡玻璃的玻璃廠。數十年間，四周長出了一整座工廠城；2002年起，這片廠區被改造成住商混合的城市街區。"
+      },
+      "body": {
+        "nl": "Het Natuurkundig Laboratorium (NatLab) volgde begin jaren 1920, de Hoge Rug-gebouwen voor radio's en later televisies rond 1927–1930, het Klokgebouw in 1928 voor de productie van philite (Philips' bakeliet) en het Ketelhuis in 1929. Op 6 december 1942 bombardeerde de RAF het complex, dat toen radio- en radaronderdelen maakte. In de jaren 1990 trok Philips zich geleidelijk uit Eindhoven terug; in 2002 werd het terrein verkocht aan een samenwerking van gemeente en VolkerWessels, en in 2012 kwamen de eerste vaste bewoners. Op de kaart van rond 1900 is Strijp nog een landelijke gemeente van akkers en verspreide boerderijen ten westen van Eindhoven; vergelijk met vandaag hoe de fabrieksblokken het stratenpatroon hebben vastgelegd waarin nu lofts, ateliers en de Dutch Design Week een plek vinden.",
+        "en": "The Physics Laboratory (NatLab) followed in the early 1920s, the Hoge Rug buildings for radios and later televisions around 1927–1930, the Klokgebouw in 1928 for producing philite (Philips' Bakelite) and the boiler house in 1929. On 6 December 1942 the RAF bombed the complex, which was then making radio and radar parts. In the 1990s Philips gradually withdrew from Eindhoven; in 2002 the site was sold to a partnership of the municipality and VolkerWessels, and in 2012 the first permanent residents moved in. On the c. 1900 map Strijp is still a rural municipality of fields and scattered farms west of Eindhoven; compare with today to see how the factory blocks fixed the street pattern that now holds lofts, studios and Dutch Design Week.",
+        "zh": "物理實驗室(NatLab)於1920年代初落成，生產收音機、戰後生產電視的Hoge Rug廠房建於約1927–1930年，1928年的鐘樓大樓(Klokgebouw)用來生產飛利浦的電木(philite)，鍋爐房則建於1929年。1942年12月6日，英國皇家空軍轟炸了當時生產無線電與雷達零件的廠區。1990年代飛利浦逐步撤出恩荷芬；2002年廠區賣給市政府與VolkerWessels合組的公司，2012年迎來第一批常住居民。在約1900年的地圖上，Strijp還是恩荷芬西邊由田地與零星農舍組成的鄉村自治市；對照今日，可以看到工廠街廓如何定下了街道紋理，如今容納閣樓住宅、工作室與荷蘭設計週。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1900 vs. nu: van akkers tot Strijp-S (vergelijk)",
+            "en": "c. 1900 vs today: from fields to Strijp-S (compare)",
+            "zh": "約1900年 vs 今日：從田地到Strijp-S（對照）"
+          },
+          "year": 1900,
+          "lat": 51.4483,
+          "lng": 5.4572,
+          "z": 16,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1950: het Philips-complex op zijn hoogtepunt",
+            "en": "c. 1950: the Philips complex at its height",
+            "zh": "約1950年：鼎盛時期的飛利浦廠區"
+          },
+          "year": 1950,
+          "lat": 51.4483,
+          "lng": 5.4572,
+          "z": 15,
+          "compare": false
+        }
+      ]
     }
   ],
   "themes": [
@@ -1598,7 +1742,9 @@
         "denbosch-vesting-binnendieze",
         "leeuwarden-terpen-singels",
         "amsterdam-grachtengordel",
-        "nijmegen-spiegelwaal"
+        "nijmegen-spiegelwaal",
+        "leiden-ontzet-1574",
+        "utrecht-waterlinie"
       ]
     },
     {
@@ -1641,7 +1787,9 @@
         "gouda-binnen-de-singels",
         "leeuwarden-terpen-singels",
         "utrecht-catharijnesingel",
-        "delft-vermeer-oostpoort"
+        "delft-vermeer-oostpoort",
+        "leiden-ontzet-1574",
+        "utrecht-waterlinie"
       ]
     },
     {
@@ -1691,7 +1839,8 @@
         "amsterdam-grachtengordel",
         "maastricht-ceramique",
         "delft-vermeer-oostpoort",
-        "haarlem-spoorweg-1839"
+        "haarlem-spoorweg-1839",
+        "eindhoven-strijp-s"
       ]
     }
   ]
