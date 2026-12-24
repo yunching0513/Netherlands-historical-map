@@ -59,3 +59,12 @@ python tools/build_story_og.py <story-id>   # (re)build one
 python tools/build_story_og.py --force      # rebuild all
 python tools/build_story_pages.py           # then regenerate the HTML
 ```
+
+## Release check (`check_site.py`)
+
+```bash
+python3 tools/check_site.py          # syntax, JSON, JSON-LD, internal links, sitemap
+python3 tools/check_site.py --live   # also: which sitemap URLs are not deployed yet
+```
+
+GitHub Pages serves `main`, so a page pushed to another branch is not live until merged.

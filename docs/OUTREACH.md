@@ -1,5 +1,9 @@
 # Outreach drafts — institutional & media
 
+> ⚠️ **Not live yet (checked 2026-12-24):** links below to `stories/`, `press.html`, `data/`,
+> `city/` and `landmark/` pages return 404 until the branch is merged into `main` (ROADMAP B-50).
+> The app link and `about.html` work. Check with `python3 tools/check_site.py --live`.
+
 > Owner sends these from a personal address. Adjust names before sending.
 > Tone: concrete, modest, license-respecting. The app is the portfolio; the ask is small
 > (a conversation / a retweet / a pointer), not a job in the first email.
