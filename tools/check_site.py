@@ -3,17 +3,22 @@
 
     python3 tools/check_site.py          # local: syntax, JSON, links, sitemap
     python3 tools/check_site.py --live   # also: is every sitemap URL deployed?
+    python3 tools/check_site.py --images # also: do the Commons photos exist, with the
+                                         # licence and maker we state? (few API calls)
 
 GitHub Pages serves `main`; the dev loop pushes to another branch. `--live` shows
 which pages exist here but still 404 for visitors. Exit code 1 if anything fails.
 """
+import html
 import json
 import os
 import re
 import subprocess
 import sys
 import tempfile
+import time
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
@@ -156,8 +161,88 @@ def check_live():
     return bad
 
 
+COMMONS = "https://commons.wikimedia.org/w/api.php?"
+
+
+def commons_file(url):
+    """'File:Name.jpg' for a Commons page, upload or Special:Redirect URL, else None."""
+    url = unquote(url)
+    for pat in (r"/wiki/(File:.+)$", r"Redirect/file/([^&]+)",
+                r"/commons/thumb/./../([^/]+)/", r"/commons/./../([^/?]+)$"):
+        m = re.search(pat, url)
+        if m:
+            name = m.group(1).replace("_", " ")
+            return name if name.startswith("File:") else "File:" + name
+    return None
+
+
+def licence_key(text):
+    """'CC BY-SA 3.0 nl' and 'CC-BY-SA 3.0' -> 'ccbysa30'; public domain and CC0 -> 'pd'."""
+    if re.search(r"public domain|^pd|^cc[ -]?0", text, re.I):
+        return "pd"
+    m = re.match(r"cc[ -]?(by(?:-sa)?)[ -]?([\d.]*)", text, re.I)
+    if not m:
+        return text
+    return "cc" + m.group(1).lower().replace("-", "") + m.group(2).replace(".", "")
+
+
+def commons_info(titles):
+    info, deadline = {}, time.monotonic() + 100
+    for i in range(0, len(titles), 50):
+        query = urllib.parse.urlencode({
+            "action": "query", "format": "json", "prop": "imageinfo", "iiprop": "extmetadata",
+            "iiextmetadatafilter": "Artist|LicenseShortName", "titles": "|".join(titles[i:i + 50])})
+        req = urllib.request.Request(COMMONS + query, headers={"User-Agent": "image-licence-check/1.0"})
+        while True:
+            try:
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    pages = json.load(r)["query"]["pages"].values()
+                break
+            except urllib.error.HTTPError as e:  # Commons throttles shared IPs: wait as told
+                wait = max(int(e.headers.get("Retry-After") or 0), 5)
+                if e.code != 429 or time.monotonic() + wait > deadline:
+                    raise
+                time.sleep(wait)
+        for page in pages:
+            meta = page["imageinfo"][0]["extmetadata"] if page.get("imageinfo") else None
+            info[page["title"]] = meta and {
+                k: html.unescape(re.sub(r"<[^>]+>", "", v["value"])).strip() for k, v in meta.items()}
+    return info
+
+
+def check_images():
+    """Landmark and postcard photos: file exists, source link matches, licence as stated."""
+    bad, items = [], []
+    for f in ("landmarks/landmarks.json", "postcards/postcards.json"):
+        items += [(f.split("/")[0], x) for x in json.loads((ROOT / f).read_text("utf-8"))["items"]]
+    try:
+        info = commons_info(sorted({n for _, x in items if (n := commons_file(x["img"]))}))
+    except OSError as e:
+        return [f"images: NOT CHECKED, Commons did not answer ({e}); try again later"]
+    for kind, x in items:
+        name = commons_file(x["img"])
+        meta = info.get(name)
+        if not meta:
+            bad.append(f"images: {x['id']}: no such file on Commons: {name or x['img']}")
+            continue
+        if "Special:Redirect" in x["img"]:
+            bad.append(f"images: {x['id']}: redirect URL has no CORS header, share card fails; "
+                       "use the direct thumb URL")
+        if commons_file(x["sourceUrl"]) != name:
+            bad.append(f"images: {x['id']}: sourceUrl is not the page of {name}")
+        stated, real = x.get("license", ""), meta.get("LicenseShortName", "")
+        if licence_key(stated) != licence_key(real):
+            bad.append(f"images: {x['id']}: we state {stated!r}, Commons says {real!r}")
+        if kind == "landmarks" and "/" not in x.get("credit", ""):
+            bad.append(f"images: {x['id']}: maker missing from credit, Commons says {meta.get('Artist')!r}")
+    print(f"images: {len(items)} checked on Commons, {len(bad)} errors")
+    return bad
+
+
 if __name__ == "__main__":
     problems = check_local()
+    if "--images" in sys.argv[1:]:
+        problems += check_images()
     if "--live" in sys.argv[1:]:
         problems += check_live()
     for p in problems:

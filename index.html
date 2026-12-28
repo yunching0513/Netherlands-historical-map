@@ -3007,9 +3007,9 @@
           ctx.fillStyle = '#807C73';
           ctx.font = "400 20px 'Noto Sans TC',system-ui,sans-serif";
           const licLabel = isArchShare
-            ? (item.license || 'CC-BY-SA')
+            ? photoCredit(item)
             : ('公眾領域 · Public Domain · via Wikimedia Commons');
-          ctx.fillText(licLabel, PAD, y);
+          ctx.fillText(licLabel, PAD, y, maxTextW);
           y += LINE_SM;
 
           // URL / watermark (silver mono, mirrors bottom of lightbox)
@@ -3031,10 +3031,13 @@
     try {
       const blob = await buildShareCard(item);
       const file = new File([blob], item.id + '.jpg', { type: 'image/jpeg' });
-      const text = locName(item.title) + ' — ' + locName(item.artist) + ' (' + item.year + ')\n'
-        + item.credit + ' · Public Domain, via Wikimedia Commons\n荷蘭古地圖散策 https://yunching0513.github.io/Netherlands-historical-map/';
+      const isArch = !!item.architect, title = locName(isArch ? item.name : item.title);
+      const text = title + ' — ' + locName(isArch ? item.architect : item.artist) + ' (' + item.year + ')\n'
+        + (isArch ? photoCredit(item) + '\n' + item.sourceUrl : item.credit + ' · Public Domain, via Wikimedia Commons')
+        + '\n荷蘭古地圖散策 https://yunching0513.github.io/Netherlands-historical-map/'
+        + (isArch ? '?landmark=' + item.id : '');
       if (navigator.canShare && navigator.canShare({ files: [file] })) {
-        await navigator.share({ files: [file], title: locName(item.title), text: text });
+        await navigator.share({ files: [file], title: title, text: text });
       } else {
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a'); a.href = url; a.download = item.id + '.jpg';
@@ -3065,6 +3068,10 @@
     }
   }
 
+  // Photo credit for landmark photos: "Photo: <maker> · <licence>" (CC-BY/-SA require the maker's name).
+  function photoCredit(item) {
+    return 'Photo: ' + String(item.credit || '').replace(/^Wikimedia Commons \/ /, '') + ' · ' + item.license + ' · via Wikimedia Commons';
+  }
   function openLightbox(item) {
     currentCard = item;
     const isArch = !!item.architect;
@@ -3090,7 +3097,7 @@
     descEl.textContent = dtext || '';
     descEl.hidden = !dtext;
     document.getElementById('lc-credit').textContent = isArch
-      ? (item.license || 'CC-BY-SA') + ' · via Wikimedia Commons'
+      ? photoCredit(item)
       : t('card.pd');
     const src = document.getElementById('lc-source');
     src.href = item.sourceUrl;
