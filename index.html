@@ -275,7 +275,11 @@
   .almanac .alm-k { display:block; font-family:var(--mono); font-size:10px; letter-spacing:0.12em; text-transform:uppercase; color:var(--vermilion); margin-bottom:3px; }
   .almanac .alm-t { display:block; font-size:12.5px; }
   .almanac .alm-d { font-family:var(--en-serif); font-weight:600; margin-right:4px; }
-  .embed .almanac { display:none !important; }
+  .alm-share { display:block; width:100%; padding:9px 12px; border:1px solid var(--stone); border-top:0; background:transparent; color:var(--graphite); font-family:var(--sans); font-size:12px; text-align:center; cursor:pointer; -webkit-tap-highlight-color:transparent; }
+  .alm-share[hidden] { display:none; }
+  .alm-share:hover { color:var(--vermilion); }
+  .alm-share:disabled { opacity:0.6; cursor:default; }
+  .embed .almanac, .embed .alm-share { display:none !important; }
   .panel-foot { margin-top:22px; padding-top:16px; border-top:1px solid var(--mist); font-family:var(--sans); font-size:10px; color:var(--ash); line-height:1.8; }
   .panel-foot a { color:var(--graphite); text-decoration:none; border-bottom:1px solid var(--stone); }
   .panel-foot a:hover { color:var(--vermilion); border-color:var(--vermilion); }
@@ -683,6 +687,7 @@
         <span class="alm-k" id="alm-k"></span>
         <span class="alm-t"><span class="alm-d" id="alm-d"></span><span id="alm-t"></span></span>
       </a>
+      <button type="button" class="alm-share" id="alm-share" hidden data-i18n="alm.share">分享這一天</button>
     </div>
 
     <!-- PANE: layers -->
@@ -1177,6 +1182,7 @@
       'locate.btn': 'Vind mijn locatie', 'loc.fix': 'HUIDIGE POSITIE',
       'foot.maps': 'Historie', 'foot.base': 'Basiskaart', 'foot.made': 'Ontwerp & bouw', 'foot.credits': 'Bronvermelding', 'foot.about': 'Over', 'foot.landmarks': 'Landmarks', 'foot.cities': 'Stedengidsen', 'foot.stories': 'Kaartverhalen',
       'alm.today': 'Vandaag in de kaartgeschiedenis', 'alm.soon': 'Kaartkalender · over {n} dagen', 'alm.tomorrow': 'Morgen in de kaartgeschiedenis',
+      'alm.card': 'Kaartkalender', 'alm.share': 'Deel deze dag als kaartje', 'alm.saved': 'Afbeelding bewaard, tekst gekopieerd', 'alm.then': 'Links: Topotijdreis © Kadaster, CC-BY 4.0', 'alm.now': 'Rechts: BRT Achtergrondkaart © Kadaster/PDOK, CC-BY 4.0',
       'about.kicker': 'Nederland · door de tijd', 'about.title': 'Over dit platform', 'about.colofon': 'Colofon · methode & citatie',
       'sister.label': 'Oude kaarten van Taiwan', 'sister.full': 'Zusterproject: Oude kaarten van Taiwan',
       'theme.light': 'Papier', 'theme.dark': 'Inkt', 'loading': 'Laden…', 'sheet.hint': 'Tik om te openen',
@@ -1231,6 +1237,7 @@
       'locate.btn': 'Find my location', 'loc.fix': 'CURRENT FIX',
       'foot.maps': 'History', 'foot.base': 'Base map', 'foot.made': 'Design & build', 'foot.credits': 'Credits', 'foot.about': 'About', 'foot.landmarks': 'Landmarks', 'foot.cities': 'City guides', 'foot.stories': 'Map stories',
       'alm.today': 'On this day in map history', 'alm.soon': 'Map calendar · in {n} days', 'alm.tomorrow': 'Tomorrow in map history',
+      'alm.card': 'Map calendar', 'alm.share': 'Share this day as a card', 'alm.saved': 'Image saved, text copied', 'alm.then': 'Left: Topotijdreis © Kadaster, CC-BY 4.0', 'alm.now': 'Right: BRT Achtergrondkaart © Kadaster/PDOK, CC-BY 4.0',
       'about.kicker': 'Netherlands · through time', 'about.title': 'About this platform', 'about.colofon': 'Colophon · methodology & citation',
       'sister.label': 'Taiwan old maps', 'sister.full': 'Sister project: Taiwan historical maps',
       'theme.light': 'Paper', 'theme.dark': 'Ink', 'loading': 'Loading…', 'sheet.hint': 'Tap to open',
@@ -1285,6 +1292,7 @@
       'locate.btn': '找我的位置', 'loc.fix': '目前定位',
       'foot.maps': '歷史圖資', 'foot.base': '底圖', 'foot.made': '設計・製作', 'foot.credits': '致謝', 'foot.about': '關於', 'foot.landmarks': '建築地標', 'foot.cities': '城市導覽', 'foot.stories': '地圖故事',
       'alm.today': '地圖史上的今天', 'alm.soon': '地圖日曆・{n} 天後', 'alm.tomorrow': '地圖史上的明天',
+      'alm.card': '地圖日曆', 'alm.share': '把這一天做成圖卡分享', 'alm.saved': '圖片已下載，文字已複製', 'alm.then': '左：Topotijdreis © Kadaster, CC-BY 4.0', 'alm.now': '右：BRT Achtergrondkaart © Kadaster/PDOK, CC-BY 4.0',
       'about.kicker': '荷蘭 · 穿越時光', 'about.title': '關於這個平台', 'about.colofon': '學術資訊・方法與引用',
       'sister.label': '台灣舊地圖', 'sister.full': '姊妹專案：台灣舊地圖',
       'theme.light': '紙色', 'theme.dark': '墨色', 'loading': '載入中…', 'sheet.hint': '點此展開',
@@ -3306,12 +3314,81 @@
     document.getElementById('alm-t').textContent = '— ' + ((e.title && (e.title[lang] || e.title.nl)) || '');
     box.href = 'stories/' + e.href;
     box.hidden = false;
+    almShown = pick;
+    document.getElementById('alm-share').hidden = !e.img;
+  }
+  // Share card for the shown anniversary: the map part of the story's then/now image
+  // (assets/og/story/, baked by tools/build_story_og.py) with date + title in the UI language.
+  var almShown = null;
+  async function buildAlmanacCard(pick) {
+    const e = pick.e, W = 1080, H = 1080, PAD = 56, MAP_Y = 270;
+    const img = await new Promise((resolve, reject) => {
+      const im = new Image();
+      im.onload = () => resolve(im); im.onerror = () => reject(new Error('img')); im.src = e.img;
+    });
+    if (document.fonts && document.fonts.ready) { try { await document.fonts.ready; } catch (err) {} }
+    const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+    const ctx = cv.getContext('2d');
+    ctx.fillStyle = '#EAE8E2'; ctx.fillRect(0, 0, W, H);
+    ctx.textBaseline = 'alphabetic';
+    ctx.fillStyle = '#9E4B2E'; ctx.font = "500 26px 'JetBrains Mono','Noto Sans TC',monospace";
+    ctx.fillText((pick.days === 0 ? t('alm.today') : t('alm.card')).toUpperCase(), PAD, 100, W - PAD * 2);
+    ctx.fillStyle = '#1F1D19'; ctx.font = "600 92px 'EB Garamond','Noto Serif TC',Georgia,serif";
+    ctx.fillText(almanacDate(e), PAD, 210, W - PAD * 2);
+    // The baked image is 1200x630; its bottom 168 px hold a Dutch title bar, which is replaced here.
+    const srcH = Math.round(img.naturalHeight * 462 / 630), mapH = Math.round(W * srcH / img.naturalWidth);
+    ctx.drawImage(img, 0, 0, img.naturalWidth, srcH, 0, MAP_Y, W, mapH);
+    ctx.fillStyle = '#C15F3C'; ctx.fillRect(0, MAP_Y + mapH, W, 6);
+    const title = (e.title && (e.title[lang] || e.title.nl)) || '';
+    let size = 52, lines;
+    do {
+      ctx.font = '600 ' + size + "px 'Noto Serif TC','Songti TC',Georgia,serif";
+      lines = wrapLines(ctx, title, W - PAD * 2);
+    } while (lines.length > 3 && (size -= 4) > 28);
+    ctx.fillStyle = '#1F1D19';
+    let y = MAP_Y + mapH + 86;
+    lines.forEach(line => { ctx.fillText(line, PAD, y); y += Math.round(size * 1.25); });
+    ctx.fillStyle = '#6B675E'; ctx.font = "400 20px 'Noto Sans TC',system-ui,sans-serif";
+    ctx.fillText(t('alm.then'), PAD, H - 116, W - PAD * 2);
+    ctx.fillText(t('alm.now'), PAD, H - 86, W - PAD * 2);
+    ctx.font = "400 18px 'JetBrains Mono',monospace";
+    ctx.fillText('yunching0513.github.io/Netherlands-historical-map', PAD, H - 44, W - PAD * 2);
+    return new Promise((resolve, reject) => {
+      cv.toBlob(b => b ? resolve(b) : reject(new Error('blob')), 'image/jpeg', 0.92);
+    });
+  }
+  async function shareAlmanac() {
+    const pick = almShown; if (!pick || !pick.e.img) return;
+    const e = pick.e, btn = document.getElementById('alm-share');
+    btn.disabled = true; btn.textContent = t('card.saving');
+    let done = '';
+    try {
+      const file = new File([await buildAlmanacCard(pick)], 'kaartkalender-' + e.id + '.jpg', { type: 'image/jpeg' });
+      const title = (e.title && (e.title[lang] || e.title.nl)) || '';
+      const text = almanacDate(e) + ' — ' + title + '\n' + new URL('stories/' + e.href, location.href).href;
+      let shared = false;
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        try { await navigator.share({ files: [file], title: title, text: text }); shared = true; }
+        catch (err) { if (err && err.name === 'AbortError') shared = true; }
+      }
+      if (!shared) {
+        const url = URL.createObjectURL(file), a = document.createElement('a');
+        a.href = url; a.download = file.name;
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 5000);
+        try { await navigator.clipboard.writeText(text); done = t('alm.saved'); } catch (err) {}
+      }
+    } catch (err) { done = t('card.saveerr'); }
+    btn.disabled = false;
+    if (done) { btn.textContent = done; setTimeout(() => { btn.textContent = t('alm.share'); }, 2200); }
+    else btn.textContent = t('alm.share');
   }
   function initAlmanac() {
     if (EMBED || !window.fetch) return;
     fetch('stories/almanac.json').then(r => r.ok ? r.json() : null).then(j => {
       if (!j || !Array.isArray(j.items)) return;
       ALMANAC = j.items.filter(e => e && typeof e.on === 'string' && typeof e.href === 'string' && /^[a-z0-9-]+\.html$/.test(e.href));
+      document.getElementById('alm-share').addEventListener('click', shareAlmanac);
       renderAlmanac();
     }).catch(() => {});
   }

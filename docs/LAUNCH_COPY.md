@@ -1,6 +1,6 @@
 # Launch copy pack — ready to paste
 
-> ⚠️ **Not live yet (checked 2026-12-24):** links below to `stories/`, `press.html`, `data/`,
+> ⚠️ **Not live yet (checked 2026-12-31):** links below to `stories/`, `press.html`, `data/`,
 > `city/` and `landmark/` pages return 404 until the branch is merged into `main` (ROADMAP B-50).
 > The app link and `about.html` work. Check with `python3 tools/check_site.py --live`.
 
@@ -309,6 +309,30 @@ https://yunching0513.github.io/Netherlands-historical-map/stories/amsterdam-grac
 | 3 Oct | `leiden-ontzet-1574.html` | 3 oktober 1574: Leidens Ontzet — de vloot voer over ondergelopen land |
 | 18–19 Nov | `dordrecht-eiland.html` | De Sint-Elisabethsvloed van 1421 en het ontstaan van de Biesbosch |
 
+### Ready to paste: January dates (added 2026-12-31)
+
+> Post only after B-50 is merged: both links return 404 until then. Image: tap "Deel deze dag als
+> kaartje" under the time slider on the day itself (square card, credits included), or use
+> `assets/og/story/<id>.jpg`.
+
+**1 January, Eindhoven**
+
+> **NL:** Op 1 januari 1920 werden Woensel, Stratum, Strijp, Gestel en Tongelre samengevoegd met
+> Eindhoven. Op de kaart van rond 1900 zijn het nog losse dorpen om een klein stadje. Kaart van toen
+> naast die van nu: https://yunching0513.github.io/Netherlands-historical-map/stories/eindhoven-groot-eindhoven.html (kaarten © Kadaster, CC-BY 4.0)
+>
+> **EN:** On 1 January 1920 five villages were merged into Eindhoven, driven by the growth of Philips.
+> The map of c. 1900 still shows them as separate places around a small town. Then and now, same link.
+
+**12 January, Leiden**
+
+> **NL:** Op 12 januari 1807 ontplofte midden in Leiden een schip met buskruit. Ruim 150 mensen kwamen
+> om. Op de kaart van 1815 is de open plek nog te zien; nu ligt daar het Van der Werfpark.
+> https://yunching0513.github.io/Netherlands-historical-map/stories/leiden-buskruitramp.html (kaarten © Kadaster, CC-BY 4.0)
+>
+> **EN:** On 12 January 1807 a ship loaded with gunpowder exploded in the centre of Leiden, killing more
+> than 150 people. The gap is still visible on the 1815 map; today it is a park. Same link.
+
 ### Timeline post (any quiet week)
 
 The new `stories/tijdlijn.html` turns all 32 stories into one chronological list (768–2016).
@@ -323,7 +347,7 @@ Suggested r/thenetherlands / Bluesky copy:
 
 ### Kaartkalender + open data (added 2026-12-17)
 
-`stories/kalender.html` lists the anniversary dates above as one page (11 dates; it highlights today
+`stories/kalender.html` lists the anniversary dates above as one page (12 dates; it highlights today
 or the next date automatically), and the app now shows the same "Vandaag / binnenkort in de
 kaartgeschiedenis" strip under the time slider. Use the calendar link as the evergreen URL in bios
 or a pinned post; it stays current all year.
