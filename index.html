@@ -269,6 +269,17 @@
     background:linear-gradient(90deg,var(--mist),var(--vermilion)); outline:none; }
   .walk-op input[type=range]::-webkit-slider-thumb { -webkit-appearance:none; width:14px; height:14px; border-radius:50%; background:var(--vermilion); border:2px solid var(--paper); cursor:pointer; }
   .walk-op .wo-val { font-family:var(--mono); font-size:10px; color:var(--ash); min-width:32px; text-align:right; }
+  .almanac { display:block; margin-top:20px; padding:10px 12px; border:1px solid var(--stone); border-left:3px solid var(--vermilion); background:var(--paper); color:var(--graphite); text-decoration:none; font-family:var(--sans); line-height:1.5; -webkit-tap-highlight-color:transparent; }
+  .almanac[hidden] { display:none; }
+  .almanac:hover { border-color:var(--vermilion); }
+  .almanac .alm-k { display:block; font-family:var(--mono); font-size:10px; letter-spacing:0.12em; text-transform:uppercase; color:var(--vermilion); margin-bottom:3px; }
+  .almanac .alm-t { display:block; font-size:12.5px; }
+  .almanac .alm-d { font-family:var(--en-serif); font-weight:600; margin-right:4px; }
+  .alm-share { display:block; width:100%; padding:9px 12px; border:1px solid var(--stone); border-top:0; background:transparent; color:var(--graphite); font-family:var(--sans); font-size:12px; text-align:center; cursor:pointer; -webkit-tap-highlight-color:transparent; }
+  .alm-share[hidden] { display:none; }
+  .alm-share:hover { color:var(--vermilion); }
+  .alm-share:disabled { opacity:0.6; cursor:default; }
+  .embed .almanac, .embed .alm-share { display:none !important; }
   .panel-foot { margin-top:22px; padding-top:16px; border-top:1px solid var(--mist); font-family:var(--sans); font-size:10px; color:var(--ash); line-height:1.8; }
   .panel-foot a { color:var(--graphite); text-decoration:none; border-bottom:1px solid var(--stone); }
   .panel-foot a:hover { color:var(--vermilion); border-color:var(--vermilion); }
@@ -302,6 +313,14 @@
     .city-search { font-size:16px; padding:11px 12px; }
     .city-list.open { max-height:50vh; }
   }
+  /* Embed mode (?embed=1): map-only iframe view for blogs, press and heritage sites */
+  .embed .panel, .embed .walk-fab, .embed .daily-fab, .embed .legend, .embed .daily { display:none !important; }
+  .embed-bar { display:none; }
+  .embed .embed-bar { display:flex; position:absolute; left:10px; right:10px; bottom:22px; z-index:1000; flex-wrap:wrap; align-items:center; gap:8px; padding:8px 10px; background:var(--paper-2); border:1px solid var(--stone); box-shadow:0 10px 30px -18px rgba(31,29,25,0.4); }
+  .embed .embed-bar .era-chips { margin-top:0; flex:1 1 auto; }
+  .embed-open { font-family:var(--serif); font-size:13px; color:var(--vermilion); text-decoration:none; white-space:nowrap; }
+  .embed-open:hover { text-decoration:underline; }
+  .embed .zoom-ctl { left:10px; top:10px; }
   .zoom-ctl { position:absolute; left:20px; top:20px; z-index:900; display:flex; flex-direction:column; border:1px solid var(--stone); background:var(--paper-2); }
   .zoom-ctl button { width:38px; height:38px; border:none; background:transparent; cursor:pointer; font-family:var(--mono); font-size:18px; color:var(--graphite); border-bottom:1px solid var(--mist); -webkit-tap-highlight-color:transparent; }
   .zoom-ctl button:last-child { border-bottom:none; }
@@ -574,6 +593,10 @@
   <div class="legend-body" id="legend-body"></div>
 </aside>
 
+<div class="embed-bar" id="embed-bar">
+  <a class="embed-open" id="embed-open" href="./" target="_blank" rel="noopener">—</a>
+</div>
+
 <aside class="panel grain" id="panel">
   <div class="sheet-handle" id="sheet-handle" role="button" aria-label="Paneel wisselen">
     <span class="grip"></span>
@@ -640,11 +663,31 @@
         <span data-i18n="video.btn">今昔動態影片</span>
         <span class="en">export</span>
       </button>
+      <button type="button" class="btn" id="btn-sharelink">
+        <span class="dot"></span>
+        <span data-i18n="share.btn">分享此畫面連結</span>
+        <span class="en">link</span>
+      </button>
+      <button type="button" class="btn" id="btn-cite">
+        <span class="dot"></span>
+        <span data-i18n="cite.btn">引用此畫面 (APA)</span>
+        <span class="en">cite</span>
+      </button>
+      <button type="button" class="btn" id="btn-embed">
+        <span class="dot"></span>
+        <span data-i18n="embed.btn">嵌入此地圖 (iframe)</span>
+        <span class="en">embed</span>
+      </button>
       <div class="opa-row">
         <span class="lbl" data-i18n="opacity">透明度</span>
         <input type="range" class="opa" id="opa-slider" min="0" max="100" value="85" step="1" />
         <span class="val" id="opa-val">85%</span>
       </div>
+      <a class="almanac" id="almanac" href="stories/kalender.html" hidden>
+        <span class="alm-k" id="alm-k"></span>
+        <span class="alm-t"><span class="alm-d" id="alm-d"></span><span id="alm-t"></span></span>
+      </a>
+      <button type="button" class="alm-share" id="alm-share" hidden data-i18n="alm.share">分享這一天</button>
     </div>
 
     <!-- PANE: layers -->
@@ -754,7 +797,10 @@
         <span data-i18n="foot.made">設計・製作</span> ·
         <a href="https://github.com/yunching0513" target="_blank" rel="noopener">吳昀慶 Yunching Wu</a> ·
         <a href="#" id="about-link" data-i18n="foot.about">關於</a> ·
-        <a href="credits.html" data-i18n="foot.credits">致謝</a>
+        <a href="credits.html" data-i18n="foot.credits">致謝</a> ·
+        <a href="landmark/index.html" data-i18n="foot.landmarks">建築地標</a> ·
+        <a href="city/index.html" data-i18n="foot.cities">城市導覽</a> ·
+        <a href="stories/index.html" data-i18n="foot.stories">地圖故事</a>
 
         <div class="foot-toggles">
           <button type="button" class="pill-toggle" id="theme-toggle" data-i18n="theme.light">紙色</button>
@@ -1131,10 +1177,12 @@
       'sec.time': 'Tijdreis', 'sec.time.en': 'tijdreis',
       'sec.locate': 'Locatie', 'sec.locate.en': 'locatie',
       'opacity': 'Dekking', 'compare.btn': 'Toen & nu', 'compare.then': 'TOEN', 'compare.now': 'NU',
-      'video.btn': 'Toen/nu-video', 'video.making': 'Video maken…', 'video.err': 'Kon video niet maken',
+      'cite.btn': 'Citeer deze weergave (APA)', 'cite.copied': 'Citatie gekopieerd ✓', 'cite.fmt': (n,y,u,d)=>'Wu, Y. (2026). Oude-Kaart Wandeling: '+n+', kaartjaar '+y+' [Webapplicatie, kaartweergave]. Kaartdata © Kadaster, CC-BY 4.0. https://doi.org/10.5281/zenodo.21924251 — '+u+' (geraadpleegd '+d+')', 'embed.btn': 'Kaart insluiten (iframe)', 'embed.copied': 'Insluitcode gekopieerd ✓', 'embed.open': (n,y)=>n+' · '+y+' — open volledige kaart ↗', 'share.btn': 'Deel deze kaartweergave', 'share.copied': 'Link gekopieerd ✓', 'share.title': 'Oude kaart — Old-Map Stroll', 'video.btn': 'Toen/nu-video', 'video.making': 'Video maken…', 'video.err': 'Kon video niet maken',
       'video.unsupported': 'Video-export wordt niet ondersteund in deze browser',
       'locate.btn': 'Vind mijn locatie', 'loc.fix': 'HUIDIGE POSITIE',
-      'foot.maps': 'Historie', 'foot.base': 'Basiskaart', 'foot.made': 'Ontwerp & bouw', 'foot.credits': 'Bronvermelding', 'foot.about': 'Over',
+      'foot.maps': 'Historie', 'foot.base': 'Basiskaart', 'foot.made': 'Ontwerp & bouw', 'foot.credits': 'Bronvermelding', 'foot.about': 'Over', 'foot.landmarks': 'Landmarks', 'foot.cities': 'Stedengidsen', 'foot.stories': 'Kaartverhalen',
+      'alm.today': 'Vandaag in de kaartgeschiedenis', 'alm.soon': 'Kaartkalender · over {n} dagen', 'alm.tomorrow': 'Morgen in de kaartgeschiedenis',
+      'alm.card': 'Kaartkalender', 'alm.share': 'Deel deze dag als kaartje', 'alm.saved': 'Afbeelding bewaard, tekst gekopieerd', 'alm.then': 'Links: Topotijdreis © Kadaster, CC-BY 4.0', 'alm.now': 'Rechts: BRT Achtergrondkaart © Kadaster/PDOK, CC-BY 4.0',
       'about.kicker': 'Nederland · door de tijd', 'about.title': 'Over dit platform', 'about.colofon': 'Colofon · methode & citatie',
       'sister.label': 'Oude kaarten van Taiwan', 'sister.full': 'Zusterproject: Oude kaarten van Taiwan',
       'theme.light': 'Papier', 'theme.dark': 'Inkt', 'loading': 'Laden…', 'sheet.hint': 'Tik om te openen',
@@ -1184,10 +1232,12 @@
       'sec.time': 'Time travel', 'sec.time.en': 'time travel',
       'sec.locate': 'Locate', 'sec.locate.en': 'locate',
       'opacity': 'Opacity', 'compare.btn': 'Then & now', 'compare.then': 'THEN', 'compare.now': 'NOW',
-      'video.btn': 'Then/now video', 'video.making': 'Making video…', 'video.err': 'Could not create video',
+      'cite.btn': 'Cite this view (APA)', 'cite.copied': 'Citation copied ✓', 'cite.fmt': (n,y,u,d)=>'Wu, Y. (2026). Old-Map Stroll: '+n+', map year '+y+' [Web application, map view]. Map data © Kadaster, CC-BY 4.0. https://doi.org/10.5281/zenodo.21924251 — '+u+' (accessed '+d+')', 'embed.btn': 'Embed this map (iframe)', 'embed.copied': 'Embed code copied ✓', 'embed.open': (n,y)=>n+' · '+y+' — open full map ↗', 'share.btn': 'Share this view', 'share.copied': 'Link copied ✓', 'share.title': 'Old map — Old-Map Stroll', 'video.btn': 'Then/now video', 'video.making': 'Making video…', 'video.err': 'Could not create video',
       'video.unsupported': 'Video export not supported in this browser',
       'locate.btn': 'Find my location', 'loc.fix': 'CURRENT FIX',
-      'foot.maps': 'History', 'foot.base': 'Base map', 'foot.made': 'Design & build', 'foot.credits': 'Credits', 'foot.about': 'About',
+      'foot.maps': 'History', 'foot.base': 'Base map', 'foot.made': 'Design & build', 'foot.credits': 'Credits', 'foot.about': 'About', 'foot.landmarks': 'Landmarks', 'foot.cities': 'City guides', 'foot.stories': 'Map stories',
+      'alm.today': 'On this day in map history', 'alm.soon': 'Map calendar · in {n} days', 'alm.tomorrow': 'Tomorrow in map history',
+      'alm.card': 'Map calendar', 'alm.share': 'Share this day as a card', 'alm.saved': 'Image saved, text copied', 'alm.then': 'Left: Topotijdreis © Kadaster, CC-BY 4.0', 'alm.now': 'Right: BRT Achtergrondkaart © Kadaster/PDOK, CC-BY 4.0',
       'about.kicker': 'Netherlands · through time', 'about.title': 'About this platform', 'about.colofon': 'Colophon · methodology & citation',
       'sister.label': 'Taiwan old maps', 'sister.full': 'Sister project: Taiwan historical maps',
       'theme.light': 'Paper', 'theme.dark': 'Ink', 'loading': 'Loading…', 'sheet.hint': 'Tap to open',
@@ -1237,10 +1287,12 @@
       'sec.time': '時光', 'sec.time.en': '時光旅行',
       'sec.locate': '定位', 'sec.locate.en': '定位',
       'opacity': '透明度', 'compare.btn': '今昔對照', 'compare.then': '昔', 'compare.now': '今',
-      'video.btn': '今昔動態影片', 'video.making': '製作影片中…', 'video.err': '無法製作影片',
+      'cite.btn': '引用此畫面 (APA)', 'cite.copied': '已複製引用格式 ✓', 'cite.fmt': (n,y,u,d)=>'Wu, Y. (2026). 荷蘭古地圖散策：'+n+'，地圖年份 '+y+' [網頁應用程式，地圖畫面]. 地圖資料 © Kadaster, CC-BY 4.0. https://doi.org/10.5281/zenodo.21924251 — '+u+'（擷取日期 '+d+'）', 'embed.btn': '嵌入此地圖 (iframe)', 'embed.copied': '已複製嵌入碼 ✓', 'embed.open': (n,y)=>n+' · '+y+' — 開啟完整地圖 ↗', 'share.btn': '分享此畫面連結', 'share.copied': '已複製連結 ✓', 'share.title': '荷蘭古地圖散策', 'video.btn': '今昔動態影片', 'video.making': '製作影片中…', 'video.err': '無法製作影片',
       'video.unsupported': '此瀏覽器不支援影片匯出',
       'locate.btn': '找我的位置', 'loc.fix': '目前定位',
-      'foot.maps': '歷史圖資', 'foot.base': '底圖', 'foot.made': '設計・製作', 'foot.credits': '致謝', 'foot.about': '關於',
+      'foot.maps': '歷史圖資', 'foot.base': '底圖', 'foot.made': '設計・製作', 'foot.credits': '致謝', 'foot.about': '關於', 'foot.landmarks': '建築地標', 'foot.cities': '城市導覽', 'foot.stories': '地圖故事',
+      'alm.today': '地圖史上的今天', 'alm.soon': '地圖日曆・{n} 天後', 'alm.tomorrow': '地圖史上的明天',
+      'alm.card': '地圖日曆', 'alm.share': '把這一天做成圖卡分享', 'alm.saved': '圖片已下載，文字已複製', 'alm.then': '左：Topotijdreis © Kadaster, CC-BY 4.0', 'alm.now': '右：BRT Achtergrondkaart © Kadaster/PDOK, CC-BY 4.0',
       'about.kicker': '荷蘭 · 穿越時光', 'about.title': '關於這個平台', 'about.colofon': '學術資訊・方法與引用',
       'sister.label': '台灣舊地圖', 'sister.full': '姊妹專案：台灣舊地圖',
       'theme.light': '紙色', 'theme.dark': '墨色', 'loading': '載入中…', 'sheet.hint': '點此展開',
@@ -1316,6 +1368,7 @@
     renderLegend();
     renderAbout();
     updateDailyFab();
+    renderAlmanac();
     renderTraceList();
     renderStamps();
     updateRecordBtn();
@@ -1324,6 +1377,8 @@
   }
 
   const params = new URLSearchParams(location.search);
+  const EMBED = params.get('embed') === '1';
+  if (EMBED) document.documentElement.classList.add('embed');
   let storedCity = null, storedYear = null;
   try { storedCity = localStorage.getItem('nlOldMaps.city'); storedYear = localStorage.getItem('nlOldMaps.year'); } catch (e) {}
 
@@ -1345,6 +1400,13 @@
   const CITY_ZOOM = 15;
   const map = L.map('map', { zoomControl: false, attributionControl: true, maxZoom: 19, minZoom: 7 })
     .setView(state.city.center, CITY_ZOOM);
+  // Deep-link: ?lat=&lng=&z= restore the exact shared viewport (city/year handled above).
+  (function () {
+    const la = parseFloat(params.get('lat')), ln = parseFloat(params.get('lng')), z = parseInt(params.get('z'), 10);
+    if (isFinite(la) && isFinite(ln) && la > 50 && la < 54 && ln > 3 && ln < 8) {
+      map.setView([la, ln], (z >= 7 && z <= 19) ? z : CITY_ZOOM);
+    }
+  })();
 
   map.createPane('basePane');   map.getPane('basePane').style.zIndex = 200;
   map.createPane('histPane');   map.getPane('histPane').style.zIndex = 350;
@@ -1529,6 +1591,7 @@
     divider.classList.toggle('show', state.compare);
     if (state.compare) { comparePct = 50; divider.style.left = '50%'; }
     applyCompareClip();
+    syncURL();
   }
   function dragDivider(clientX) {
     const pct = Math.max(4, Math.min(96, (clientX / window.innerWidth) * 100));
@@ -2547,7 +2610,70 @@
     const u = new URL(location.href);
     u.searchParams.set('city', state.city.id);
     u.searchParams.set('year', state.year);
-    history.replaceState(null, '', u);
+    const c = map.getCenter();
+    u.searchParams.set('lat', c.lat.toFixed(5));
+    u.searchParams.set('lng', c.lng.toFixed(5));
+    u.searchParams.set('z', map.getZoom());
+    if (state.compare) u.searchParams.set('compare', '1'); else u.searchParams.delete('compare');
+    try { history.replaceState(null, '', u); } catch (e) {}
+    if (EMBED) updateEmbedBar();
+  }
+  function fullViewURL() {
+    const u = new URL(location.href);
+    u.searchParams.delete('embed');
+    return u.toString();
+  }
+  function updateEmbedBar() {
+    const a = document.getElementById('embed-open');
+    const nm = (lang === 'zh' ? state.city.zh : state.city.en) || state.city.id;
+    a.href = fullViewURL();
+    a.textContent = t('embed.open')(nm, state.year);
+  }
+  if (EMBED) document.getElementById('embed-bar').insertBefore(document.getElementById('era-chips'), document.getElementById('embed-open'));
+  async function embedView() {
+    syncURL();
+    const full = fullViewURL();
+    const u = new URL(full); u.searchParams.set('embed', '1');
+    const nm = (lang === 'zh' ? state.city.zh : state.city.en) || state.city.id;
+    const title = 'Old-Map Stroll — ' + nm + ' ' + state.year;
+    const code = '<iframe src="' + u.toString().replace(/&/g, '&amp;') + '" width="100%" height="480" style="border:0" loading="lazy" allowfullscreen title="' + title + '"></iframe>\n' +
+      '<p style="font-size:12px"><a href="' + full.replace(/&/g, '&amp;') + '">' + title + '</a> · Wu, Y. (2026), https://doi.org/10.5281/zenodo.21924251 · Kaartdata © Kadaster, CC-BY 4.0</p>';
+    try { await navigator.clipboard.writeText(code); } catch (e) {
+      const ta = document.createElement('textarea'); ta.value = code; document.body.appendChild(ta);
+      ta.select(); try { document.execCommand('copy'); } catch (e2) {} ta.remove();
+    }
+    const lbl = document.getElementById('btn-embed').querySelector('[data-i18n]');
+    lbl.textContent = t('embed.copied');
+    setTimeout(() => { lbl.textContent = t('embed.btn'); }, 1800);
+  }
+  map.on('moveend', syncURL);
+  async function shareView() {
+    syncURL();
+    const url = location.href, title = t('share.title');
+    const btn = document.getElementById('btn-sharelink');
+    try {
+      if (navigator.share) { await navigator.share({ title: title, url: url }); return; }
+    } catch (e) { if (e && e.name === 'AbortError') return; }
+    try { await navigator.clipboard.writeText(url); } catch (e) {
+      const ta = document.createElement('textarea'); ta.value = url; document.body.appendChild(ta);
+      ta.select(); try { document.execCommand('copy'); } catch (e2) {} ta.remove();
+    }
+    const lbl = btn.querySelector('[data-i18n]'), old = lbl.textContent;
+    lbl.textContent = t('share.copied');
+    setTimeout(() => { lbl.textContent = t('share.btn'); }, 1800);
+  }
+
+  async function citeView() {
+    syncURL();
+    const nm = (lang === 'zh' ? state.city.zh : state.city.en) || state.city.id;
+    const txt = t('cite.fmt')(nm, state.year, location.href, new Date().toISOString().slice(0, 10));
+    try { await navigator.clipboard.writeText(txt); } catch (e) {
+      const ta = document.createElement('textarea'); ta.value = txt; document.body.appendChild(ta);
+      ta.select(); try { document.execCommand('copy'); } catch (e2) {} ta.remove();
+    }
+    const lbl = document.getElementById('btn-cite').querySelector('[data-i18n]');
+    lbl.textContent = t('cite.copied');
+    setTimeout(() => { lbl.textContent = t('cite.btn'); }, 1800);
   }
 
   const panel = document.getElementById('panel');
@@ -2629,6 +2755,10 @@
 
   document.getElementById('btn-compare').addEventListener('click', toggleCompare);
   document.getElementById('btn-video').addEventListener('click', exportThenNowVideo);
+  document.getElementById('btn-sharelink').addEventListener('click', shareView);
+  document.getElementById('btn-cite').addEventListener('click', citeView);
+  document.getElementById('btn-embed').addEventListener('click', embedView);
+  if (params.get('compare') === '1' && !state.compare) toggleCompare();
   document.getElementById('btn-locate').addEventListener('click', toggleLocate);
 
   document.querySelectorAll('#lang-switch button').forEach(b =>
@@ -2730,6 +2860,11 @@
           landmarkMarkers.set(i.id, createLandmarkMarker(i));
         });
         renderLandmarkCards();
+        const wantLandmark = params.get('landmark');
+        if (wantLandmark) {
+          const item = LANDMARKS.find(i => i.id === wantLandmark);
+          if (item) { setTab('cards'); openLightbox(item); }
+        }
       })
       .catch(() => {});
   }
@@ -2880,9 +3015,9 @@
           ctx.fillStyle = '#807C73';
           ctx.font = "400 20px 'Noto Sans TC',system-ui,sans-serif";
           const licLabel = isArchShare
-            ? (item.license || 'CC-BY-SA')
+            ? photoCredit(item)
             : ('公眾領域 · Public Domain · via Wikimedia Commons');
-          ctx.fillText(licLabel, PAD, y);
+          ctx.fillText(licLabel, PAD, y, maxTextW);
           y += LINE_SM;
 
           // URL / watermark (silver mono, mirrors bottom of lightbox)
@@ -2904,10 +3039,13 @@
     try {
       const blob = await buildShareCard(item);
       const file = new File([blob], item.id + '.jpg', { type: 'image/jpeg' });
-      const text = locName(item.title) + ' — ' + locName(item.artist) + ' (' + item.year + ')\n'
-        + item.credit + ' · Public Domain, via Wikimedia Commons\n荷蘭古地圖散策 https://yunching0513.github.io/Netherlands-historical-map/';
+      const isArch = !!item.architect, title = locName(isArch ? item.name : item.title);
+      const text = title + ' — ' + locName(isArch ? item.architect : item.artist) + ' (' + item.year + ')\n'
+        + (isArch ? photoCredit(item) + '\n' + item.sourceUrl : item.credit + ' · Public Domain, via Wikimedia Commons')
+        + '\n荷蘭古地圖散策 https://yunching0513.github.io/Netherlands-historical-map/'
+        + (isArch ? '?landmark=' + item.id : '');
       if (navigator.canShare && navigator.canShare({ files: [file] })) {
-        await navigator.share({ files: [file], title: locName(item.title), text: text });
+        await navigator.share({ files: [file], title: title, text: text });
       } else {
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a'); a.href = url; a.download = item.id + '.jpg';
@@ -2938,6 +3076,10 @@
     }
   }
 
+  // Photo credit for landmark photos: "Photo: <maker> · <licence>" (CC-BY/-SA require the maker's name).
+  function photoCredit(item) {
+    return 'Photo: ' + String(item.credit || '').replace(/^Wikimedia Commons \/ /, '') + ' · ' + item.license + ' · via Wikimedia Commons';
+  }
   function openLightbox(item) {
     currentCard = item;
     const isArch = !!item.architect;
@@ -2963,7 +3105,7 @@
     descEl.textContent = dtext || '';
     descEl.hidden = !dtext;
     document.getElementById('lc-credit').textContent = isArch
-      ? (item.license || 'CC-BY-SA') + ' · via Wikimedia Commons'
+      ? photoCredit(item)
       : t('card.pd');
     const src = document.getElementById('lc-source');
     src.href = item.sourceUrl;
@@ -3133,6 +3275,124 @@
     fab.setAttribute('aria-label', t('daily.today'));
     fab.classList.toggle('fresh', !drawnToday());
   }
+  // "On this day in map history": stories/almanac.json (generated by tools/build_story_pages.py).
+  var ALMANAC = null;
+  const ALM_MONTHS = {
+    nl: ['jan.', 'feb.', 'mrt.', 'apr.', 'mei', 'jun.', 'jul.', 'aug.', 'sep.', 'okt.', 'nov.', 'dec.'],
+    en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+  };
+  function almanacPick(items, now) {
+    // Today's entry if any, else the next one ahead (wrapping into next year). Returns {e, days}.
+    const y = now.getFullYear(), today = new Date(y, now.getMonth(), now.getDate());
+    let best = null;
+    for (const e of items) {
+      const [a, b] = e.on.split('/'), [m1, d1] = a.split('-').map(Number), [m2, d2] = (b || a).split('-').map(Number);
+      const start = new Date(y, m1 - 1, d1), end = new Date(y, m2 - 1, d2);
+      let days;
+      if (today >= start && today <= end) days = 0;
+      else { const s = start < today ? new Date(y + 1, m1 - 1, d1) : start; days = Math.round((s - today) / 864e5); }
+      if (!best || days < best.days) best = { e, days };
+    }
+    return best;
+  }
+  function almanacDate(e) {
+    const [a, b] = e.on.split('/'), [m, d1] = a.split('-').map(Number), d2 = b ? Number(b.split('-')[1]) : d1;
+    const days = d1 === d2 ? String(d1) : d1 + '–' + d2;
+    const yr = e.when ? ' ' + e.when : '';
+    if (lang === 'zh') return (e.when ? e.when + '年' : '') + m + '月' + days + '日';
+    return days + ' ' + ALM_MONTHS[lang === 'nl' ? 'nl' : 'en'][m - 1] + yr;
+  }
+  function renderAlmanac() {
+    const box = document.getElementById('almanac');
+    if (!box || EMBED || !ALMANAC || !ALMANAC.length) return;
+    const pick = almanacPick(ALMANAC, new Date());
+    if (!pick) return;
+    const e = pick.e;
+    document.getElementById('alm-k').textContent = pick.days === 0 ? t('alm.today')
+      : pick.days === 1 ? t('alm.tomorrow') : t('alm.soon').replace('{n}', pick.days);
+    document.getElementById('alm-d').textContent = almanacDate(e);
+    document.getElementById('alm-t').textContent = '— ' + ((e.title && (e.title[lang] || e.title.nl)) || '');
+    box.href = 'stories/' + e.href;
+    box.hidden = false;
+    almShown = pick;
+    document.getElementById('alm-share').hidden = !e.img;
+  }
+  // Share card for the shown anniversary: the map part of the story's then/now image
+  // (assets/og/story/, baked by tools/build_story_og.py) with date + title in the UI language.
+  var almShown = null;
+  async function buildAlmanacCard(pick) {
+    const e = pick.e, W = 1080, H = 1080, PAD = 56, MAP_Y = 270;
+    const img = await new Promise((resolve, reject) => {
+      const im = new Image();
+      im.onload = () => resolve(im); im.onerror = () => reject(new Error('img')); im.src = e.img;
+    });
+    if (document.fonts && document.fonts.ready) { try { await document.fonts.ready; } catch (err) {} }
+    const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+    const ctx = cv.getContext('2d');
+    ctx.fillStyle = '#EAE8E2'; ctx.fillRect(0, 0, W, H);
+    ctx.textBaseline = 'alphabetic';
+    ctx.fillStyle = '#9E4B2E'; ctx.font = "500 26px 'JetBrains Mono','Noto Sans TC',monospace";
+    ctx.fillText((pick.days === 0 ? t('alm.today') : t('alm.card')).toUpperCase(), PAD, 100, W - PAD * 2);
+    ctx.fillStyle = '#1F1D19'; ctx.font = "600 92px 'EB Garamond','Noto Serif TC',Georgia,serif";
+    ctx.fillText(almanacDate(e), PAD, 210, W - PAD * 2);
+    // The baked image is 1200x630; its bottom 168 px hold a Dutch title bar, which is replaced here.
+    const srcH = Math.round(img.naturalHeight * 462 / 630), mapH = Math.round(W * srcH / img.naturalWidth);
+    ctx.drawImage(img, 0, 0, img.naturalWidth, srcH, 0, MAP_Y, W, mapH);
+    ctx.fillStyle = '#C15F3C'; ctx.fillRect(0, MAP_Y + mapH, W, 6);
+    const title = (e.title && (e.title[lang] || e.title.nl)) || '';
+    let size = 52, lines;
+    do {
+      ctx.font = '600 ' + size + "px 'Noto Serif TC','Songti TC',Georgia,serif";
+      lines = wrapLines(ctx, title, W - PAD * 2);
+    } while (lines.length > 3 && (size -= 4) > 28);
+    ctx.fillStyle = '#1F1D19';
+    let y = MAP_Y + mapH + 86;
+    lines.forEach(line => { ctx.fillText(line, PAD, y); y += Math.round(size * 1.25); });
+    ctx.fillStyle = '#6B675E'; ctx.font = "400 20px 'Noto Sans TC',system-ui,sans-serif";
+    ctx.fillText(t('alm.then'), PAD, H - 116, W - PAD * 2);
+    ctx.fillText(t('alm.now'), PAD, H - 86, W - PAD * 2);
+    ctx.font = "400 18px 'JetBrains Mono',monospace";
+    ctx.fillText('yunching0513.github.io/Netherlands-historical-map', PAD, H - 44, W - PAD * 2);
+    return new Promise((resolve, reject) => {
+      cv.toBlob(b => b ? resolve(b) : reject(new Error('blob')), 'image/jpeg', 0.92);
+    });
+  }
+  async function shareAlmanac() {
+    const pick = almShown; if (!pick || !pick.e.img) return;
+    const e = pick.e, btn = document.getElementById('alm-share');
+    btn.disabled = true; btn.textContent = t('card.saving');
+    let done = '';
+    try {
+      const file = new File([await buildAlmanacCard(pick)], 'kaartkalender-' + e.id + '.jpg', { type: 'image/jpeg' });
+      const title = (e.title && (e.title[lang] || e.title.nl)) || '';
+      const text = almanacDate(e) + ' — ' + title + '\n' + new URL('stories/' + e.href, location.href).href;
+      let shared = false;
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        try { await navigator.share({ files: [file], title: title, text: text }); shared = true; }
+        catch (err) { if (err && err.name === 'AbortError') shared = true; }
+      }
+      if (!shared) {
+        const url = URL.createObjectURL(file), a = document.createElement('a');
+        a.href = url; a.download = file.name;
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 5000);
+        try { await navigator.clipboard.writeText(text); done = t('alm.saved'); } catch (err) {}
+      }
+    } catch (err) { done = t('card.saveerr'); }
+    btn.disabled = false;
+    if (done) { btn.textContent = done; setTimeout(() => { btn.textContent = t('alm.share'); }, 2200); }
+    else btn.textContent = t('alm.share');
+  }
+  function initAlmanac() {
+    if (EMBED || !window.fetch) return;
+    fetch('stories/almanac.json').then(r => r.ok ? r.json() : null).then(j => {
+      if (!j || !Array.isArray(j.items)) return;
+      ALMANAC = j.items.filter(e => e && typeof e.on === 'string' && typeof e.href === 'string' && /^[a-z0-9-]+\.html$/.test(e.href));
+      document.getElementById('alm-share').addEventListener('click', shareAlmanac);
+      renderAlmanac();
+    }).catch(() => {});
+  }
+
   function initDaily() {
     if (!CARDS.length) return;
     document.getElementById('daily-fab').addEventListener('click', openDaily);
@@ -3143,7 +3403,7 @@
     document.getElementById('daily-open').addEventListener('click', () => { closeDaily(); if (dailyCard) openLightbox(dailyCard); });
     updateDailyFab();
     let seen = null; try { seen = localStorage.getItem('nlOldMaps.dailySeen'); } catch (e) {}
-    if (seen !== todayStr()) setTimeout(openDaily, 650);
+    if (seen !== todayStr() && !EMBED) setTimeout(openDaily, 650);
   }
 
   (function initCards() {
@@ -3347,6 +3607,7 @@
   updateMeta();
   loadPostcards();
   loadLandmarks();
+  initAlmanac();
   // Vooraf gebakken offline-tegels ophalen; daarna de historische laag
   // verversen zodat zichtbare tegels het lokale archief gaan gebruiken.
   loadPmtilesManifest().then(() => {

@@ -1,0 +1,1847 @@
+{
+  "_schema": "Map stories: short trilingual then/now narratives. Each 'view' is a deep link into index.html (city, year, lat, lng, z, compare). 'when' = key year of the story (int; 'when_approx': true renders as 'c.'), used for the chronological timeline (stories/tijdlijn.html) and city-page ordering. Facts limited to well-established dates; map imagery is Kadaster Topotijdreis (CC-BY 4.0). Rendered to stories/<id>.html by tools/build_story_pages.py. 'on' = calendar date of the event in the key year ('MM-DD', or 'MM-DD/MM-DD' for a span), only where the date is well established; drives stories/kalender.html, stories/almanac.json and the app's 'on this day' strip.",
+  "items": [
+    {
+      "id": "rotterdam-1940",
+      "city": "rotterdam",
+      "when": 1940,
+      "on": "05-14",
+      "landmarks": [
+        "rotterdam-witte-huis"
+      ],
+      "title": {
+        "nl": "Rotterdam vóór en na het bombardement van 14 mei 1940",
+        "en": "Rotterdam before and after the bombing of 14 May 1940",
+        "zh": "1940年5月14日轟炸前後的鹿特丹"
+      },
+      "lede": {
+        "nl": "Op 14 mei 1940 werd de historische binnenstad van Rotterdam door een Duits bombardement en de branden die volgden grotendeels verwoest. Leg de kaart van rond 1900 over de huidige stad en het dichte middeleeuwse stratenpatroon rond de Laurenskerk verschijnt waar nu brede naoorlogse straten lopen.",
+        "en": "On 14 May 1940 a German air raid and the fires that followed destroyed most of Rotterdam's historic city centre. Lay the c. 1900 map over today's city and the dense medieval street pattern around the Laurenskerk reappears beneath the wide post-war streets.",
+        "zh": "1940年5月14日，德軍轟炸及隨後的大火摧毀了鹿特丹大部分的歷史市中心。把約1900年的地圖疊在今天的城市上，聖勞倫斯教堂周圍密集的中世紀街廓，便浮現在戰後寬闊的街道底下。"
+      },
+      "body": {
+        "nl": "De wederopbouw volgde het Basisplan (1946), dat de stad niet reconstrueerde maar opnieuw ontwierp, met onder meer de Lijnbaan (1953) van Van den Broek en Bakema als autovrije winkelstraat. Enkele gebouwen overleefden, zoals het Witte Huis (1898) en de zwaar beschadigde Laurenskerk, die na de oorlog werd hersteld. De kaart van rond 1950 toont het tussenstadium: een grotendeels leeg centrum.",
+        "en": "Reconstruction followed the Basisplan (1946), which did not rebuild the old city but redesigned it, including the Lijnbaan (1953) by Van den Broek and Bakema as a car-free shopping street. A few buildings survived, such as the Witte Huis (1898) and the badly damaged Laurenskerk, restored after the war. The c. 1950 map shows the in-between moment: a largely cleared centre.",
+        "zh": "戰後重建依循1946年的「基本計畫」(Basisplan)：不是復原舊城，而是重新設計，其中包括范登布魯克與巴克馬設計、1953年啟用的無車購物街林拜恩(Lijnbaan)。少數建築倖存，例如1898年的白屋(Witte Huis)，以及嚴重受損、戰後修復的聖勞倫斯教堂。約1950年的地圖則記錄了中間狀態：一個大半被清空的市中心。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1900 vs. nu (vergelijk)",
+            "en": "c. 1900 vs today (compare)",
+            "zh": "約1900年 vs 今日（對照）"
+          },
+          "year": 1900,
+          "lat": 51.9214,
+          "lng": 4.486,
+          "z": 16,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1950: het lege centrum",
+            "en": "c. 1950: the cleared centre",
+            "zh": "約1950年：清空的市中心"
+          },
+          "year": 1950,
+          "lat": 51.9214,
+          "lng": 4.486,
+          "z": 16,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "amsterdam-plan-zuid",
+      "city": "amsterdam",
+      "when": 1917,
+      "landmarks": [
+        "amsterdam-de-dageraad"
+      ],
+      "title": {
+        "nl": "Plan Zuid: hoe Berlage weilanden in stad veranderde",
+        "en": "Plan Zuid: how Berlage turned meadows into city",
+        "zh": "南區計畫：貝爾拉赫如何把草地變成城市"
+      },
+      "lede": {
+        "nl": "Op de kaart van rond 1900 ligt ten zuiden van de Amstel-bocht vooral polderland. Met H.P. Berlages Plan Zuid, in 1917 door de gemeenteraad vastgesteld, werd dit gebied in de jaren twintig en dertig volgebouwd met monumentale woonblokken.",
+        "en": "On the c. 1900 map, the area south of the city is still mostly polder land. H.P. Berlage's Plan Zuid, adopted by the city council in 1917, filled it in the 1920s and 1930s with monumental housing blocks.",
+        "zh": "在約1900年的地圖上，阿姆斯特丹南邊大多仍是圩田。貝爾拉赫(H.P. Berlage)的「南區計畫」於1917年經市議會通過，1920至30年代間，這片土地被一座座紀念性的集合住宅街廓填滿。"
+      },
+      "body": {
+        "nl": "Veel van die blokken werden ontworpen in de stijl van de Amsterdamse School, zoals De Dageraad van Michel de Klerk en Piet Kramer. Schakel tussen 1900, 1925 en vandaag om te zien hoe het stratenplan in een generatie ontstond.",
+        "en": "Many of those blocks were designed in the Amsterdam School style, such as De Dageraad by Michel de Klerk and Piet Kramer. Switch between 1900, 1925 and today to watch the street plan appear within one generation.",
+        "zh": "其中許多街廓採阿姆斯特丹學派風格，例如德·克萊克(Michel de Klerk)與克拉默(Piet Kramer)設計的「黎明」(De Dageraad)住宅。在1900、1925與今日之間切換，可以看見整片街道格局在一個世代內成形。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1900 vs. nu (vergelijk)",
+            "en": "c. 1900 vs today (compare)",
+            "zh": "約1900年 vs 今日（對照）"
+          },
+          "year": 1900,
+          "lat": 52.351,
+          "lng": 4.893,
+          "z": 15,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1925: in aanbouw",
+            "en": "c. 1925: under construction",
+            "zh": "約1925年：興建中"
+          },
+          "year": 1925,
+          "lat": 52.351,
+          "lng": 4.893,
+          "z": 15,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "middelburg-1940",
+      "city": "middelburg",
+      "when": 1940,
+      "on": "05-17",
+      "landmarks": [
+        "middelburg-stadhuis"
+      ],
+      "title": {
+        "nl": "Middelburg: de brand van 17 mei 1940 en de wederopbouw",
+        "en": "Middelburg: the fire of 17 May 1940 and the rebuilding",
+        "zh": "米德爾堡：1940年5月17日的大火與重建"
+      },
+      "lede": {
+        "nl": "Op 17 mei 1940 brandde na beschietingen en bombardementen een groot deel van de binnenstad van Middelburg af, waaronder het gotische stadhuis aan de Markt en de abdijtoren Lange Jan.",
+        "en": "On 17 May 1940, after shelling and bombing, a large part of Middelburg's inner city burned down, including the Gothic town hall on the Markt and the abbey tower Lange Jan.",
+        "zh": "1940年5月17日，在砲擊與轟炸之後，米德爾堡內城大片焚毀，包括市集廣場上的哥德式市政廳與修道院塔樓「長揚」(Lange Jan)。"
+      },
+      "body": {
+        "nl": "Anders dan in Rotterdam werd hier grotendeels in historiserende vorm herbouwd: het stratenpatroon bleef, en het stadhuis en de abdij werden gerestaureerd. Vergelijk de kaart van rond 1900 met die van rond 1950 en met vandaag: het grondplan is opvallend gelijk gebleven.",
+        "en": "Unlike Rotterdam, Middelburg was largely rebuilt in historicising form: the street pattern was kept, and the town hall and abbey were restored. Compare the c. 1900 map with c. 1950 and with today: the ground plan has stayed remarkably the same.",
+        "zh": "與鹿特丹不同，米德爾堡大多以仿歷史的方式重建：街道格局被保留，市政廳與修道院也獲修復。比較約1900年、約1950年與今天的地圖，會發現城市平面幾乎沒變。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1900 vs. nu (vergelijk)",
+            "en": "c. 1900 vs today (compare)",
+            "zh": "約1900年 vs 今日（對照）"
+          },
+          "year": 1900,
+          "lat": 51.499,
+          "lng": 3.6111,
+          "z": 16,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1950",
+            "en": "c. 1950",
+            "zh": "約1950年"
+          },
+          "year": 1950,
+          "lat": 51.499,
+          "lng": 3.6111,
+          "z": 16,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "nijmegen-1944",
+      "city": "nijmegen",
+      "when": 1944,
+      "on": "02-22",
+      "landmarks": [
+        "nijmegen-sint-stevenskerk"
+      ],
+      "title": {
+        "nl": "Nijmegen 1944: het bombardement van 22 februari en de Waalbrug",
+        "en": "Nijmegen 1944: the bombing of 22 February and the Waal bridge",
+        "zh": "1944年的奈梅亨：2月22日的轟炸與瓦爾河大橋"
+      },
+      "lede": {
+        "nl": "Op 22 februari 1944 bombardeerden Amerikaanse vliegtuigen per vergissing het centrum van Nijmegen; honderden burgers kwamen om en een groot deel van de binnenstad rond de Grote Markt werd verwoest.",
+        "en": "On 22 February 1944 American aircraft bombed the centre of Nijmegen by mistake; hundreds of civilians were killed and much of the inner city around the Grote Markt was destroyed.",
+        "zh": "1944年2月22日，美軍飛機誤炸奈梅亨市中心，數百名平民罹難，大市集廣場(Grote Markt)一帶的內城大半被毀。"
+      },
+      "body": {
+        "nl": "In september 1944 stond de stad opnieuw in het middelpunt, toen geallieerde troepen tijdens Operatie Market Garden de Waalbrug (geopend in 1936) intact veroverden. De kaart van rond 1900 toont de stad nog zonder vaste verkeersbrug over de Waal; die van rond 1950 de brug en de beschadigde binnenstad.",
+        "en": "In September 1944 the city was again at the centre of events, when Allied troops captured the Waal bridge (opened 1936) intact during Operation Market Garden. The c. 1900 map shows the city still without a fixed road bridge over the Waal; the c. 1950 map shows the bridge and the damaged centre.",
+        "zh": "1944年9月，奈梅亨再度成為焦點：盟軍在「市場花園行動」中完整奪下1936年啟用的瓦爾河大橋。約1900年的地圖上，城市還沒有跨越瓦爾河的固定公路橋；約1950年的地圖則同時呈現大橋與受損的內城。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1900 vs. nu (vergelijk)",
+            "en": "c. 1900 vs today (compare)",
+            "zh": "約1900年 vs 今日（對照）"
+          },
+          "year": 1900,
+          "lat": 51.847,
+          "lng": 5.864,
+          "z": 15,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1950: brug en binnenstad",
+            "en": "c. 1950: bridge and centre",
+            "zh": "約1950年：大橋與內城"
+          },
+          "year": 1950,
+          "lat": 51.847,
+          "lng": 5.864,
+          "z": 15,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "utrecht-catharijnesingel",
+      "city": "utrecht",
+      "when": 1970,
+      "when_approx": true,
+      "landmarks": [],
+      "title": {
+        "nl": "Utrecht: de Catharijnesingel — gedempt voor de auto, terug als water",
+        "en": "Utrecht: the Catharijnesingel — filled in for cars, returned as water",
+        "zh": "烏特勒支：卡塔琳娜運河——為汽車填平，又重新成為水道"
+      },
+      "lede": {
+        "nl": "Op de kaarten van rond 1850 en 1900 loopt de stadsbuitengracht als een doorlopende ring om de Utrechtse binnenstad. Begin jaren zeventig werd het westelijke deel, de Catharijnesingel, gedempt voor een autoweg bij het nieuwe Hoog Catharijne.",
+        "en": "On the c. 1850 and 1900 maps, the outer moat runs as a continuous ring around Utrecht's inner city. In the early 1970s its western stretch, the Catharijnesingel, was filled in for a motorway beside the new Hoog Catharijne complex.",
+        "zh": "在約1850與1900年的地圖上，外護城河像一道完整的環圈繞著烏特勒支內城。1970年代初，西段的卡塔琳娜運河(Catharijnesingel)被填平，改建為新購物中心Hoog Catharijne旁的快速道路。"
+      },
+      "body": {
+        "nl": "In 2020 kwam het water terug en was de singelring weer rond. Vergelijk rond 1900, rond 1975 en vandaag: drie momenten van hetzelfde tracé, als gracht, als weg en weer als gracht.",
+        "en": "In 2020 the water returned and the ring was complete again. Compare c. 1900, c. 1975 and today: three moments of the same line, as a moat, as a road and as a moat again.",
+        "zh": "2020年，河水重新回來，運河環再度完整。比較約1900年、約1975年與今天：同一條路線的三個時刻——護城河、道路、再度成為護城河。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1900 vs. nu (vergelijk)",
+            "en": "c. 1900 vs today (compare)",
+            "zh": "約1900年 vs 今日（對照）"
+          },
+          "year": 1900,
+          "lat": 52.0895,
+          "lng": 5.112,
+          "z": 16,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1975: de autoweg",
+            "en": "c. 1975: the motorway",
+            "zh": "約1975年：快速道路"
+          },
+          "year": 1975,
+          "lat": 52.0895,
+          "lng": 5.112,
+          "z": 16,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "amsterdam-centraal",
+      "city": "amsterdam",
+      "when": 1889,
+      "landmarks": [],
+      "title": {
+        "nl": "Centraal Station: hoe Amsterdam zijn open IJ-front verloor",
+        "en": "Centraal Station: how Amsterdam lost its open IJ waterfront",
+        "zh": "中央車站：阿姆斯特丹如何失去開闊的IJ灣水岸"
+      },
+      "lede": {
+        "nl": "Op de kaart van rond 1875 grenst de binnenstad van Amsterdam nog direct aan het open water van het IJ. Rond 1900 ligt daar het Centraal Station, gebouwd op drie kunstmatige eilanden in het IJ en in 1889 geopend.",
+        "en": "On the c. 1875 map, Amsterdam's old centre still opens directly onto the water of the IJ. By c. 1900 Centraal Station stands there, built on three artificial islands in the IJ and opened in 1889.",
+        "zh": "在約1875年的地圖上，阿姆斯特丹舊城仍直接面向IJ灣的開闊水面。到了約1900年，那裡已矗立著中央車站——它建在IJ灣中的三座人工島上，於1889年啟用。"
+      },
+      "body": {
+        "nl": "Het station werd ontworpen door P.J.H. Cuypers, die ook het Rijksmuseum ontwierp; de stationsoverkapping kwam van A.L. van Gendt. De keuze voor deze plek was destijds omstreden, omdat het gebouw de stad van haar haven en het IJ afsneed. Vergelijk 1875 met vandaag en zie hoe de oude waterkant achter een spoordijk verdween.",
+        "en": "The station was designed by P.J.H. Cuypers, architect of the Rijksmuseum; the train shed was by A.L. van Gendt. The location was controversial at the time because the building cut the city off from its harbour and the IJ. Compare 1875 with today and watch the old waterfront disappear behind a railway embankment.",
+        "zh": "車站由設計國家博物館的建築師奎伯斯(P.J.H. Cuypers)設計，月台大棚則出自范亨特(A.L. van Gendt)之手。選址在當時頗具爭議，因為這座建築把城市與港口和IJ灣隔開。對照1875年與今日，可以看到舊水岸如何消失在鐵路堤後方。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1875 vs. nu (vergelijk)",
+            "en": "c. 1875 vs today (compare)",
+            "zh": "約1875年 vs 今日（對照）"
+          },
+          "year": 1875,
+          "lat": 52.3791,
+          "lng": 4.9003,
+          "z": 16,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1900: het station staat er",
+            "en": "c. 1900: the station is in place",
+            "zh": "約1900年：車站落成"
+          },
+          "year": 1900,
+          "lat": 52.3791,
+          "lng": 4.9003,
+          "z": 16,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "denhaag-vredespaleis",
+      "city": "denhaag",
+      "when": 1913,
+      "landmarks": [
+        "denhaag-vredespaleis"
+      ],
+      "title": {
+        "nl": "Het Vredespaleis: van landgoed Zorgvliet tot wereldhof",
+        "en": "The Peace Palace: from the Zorgvliet estate to a world court",
+        "zh": "和平宮：從佐格夫利特莊園到國際法庭"
+      },
+      "lede": {
+        "nl": "Op de kaart van rond 1900 is de plek van het Vredespaleis nog groen terrein aan de rand van landgoed Zorgvliet. Rond 1925 staat er het paleis dat in 1913 werd geopend als zetel van het Permanent Hof van Arbitrage.",
+        "en": "On the c. 1900 map, the site of the Peace Palace is still green ground on the edge of the Zorgvliet estate. By c. 1925 the palace stands there, opened in 1913 as the seat of the Permanent Court of Arbitration.",
+        "zh": "在約1900年的地圖上，和平宮的位置仍是佐格夫利特(Zorgvliet)莊園邊緣的綠地。到了約1925年，那裡已立起1913年啟用、作為常設仲裁法院所在地的宮殿。"
+      },
+      "body": {
+        "nl": "Het hof kwam voort uit de Haagse Vredesconferentie van 1899. Andrew Carnegie financierde het gebouw; de Franse architect Louis Cordonnier won de ontwerpwedstrijd van 1905. Sinds 1946 is het paleis ook de zetel van het Internationaal Gerechtshof van de Verenigde Naties. Vergelijk 1900 met vandaag om te zien hoe Den Haag rond het paleis groeide.",
+        "en": "The court grew out of the Hague Peace Conference of 1899. Andrew Carnegie funded the building; the French architect Louis Cordonnier won the 1905 design competition. Since 1946 the palace has also housed the United Nations' International Court of Justice. Compare 1900 with today to see how The Hague grew up around it.",
+        "zh": "常設仲裁法院源自1899年的海牙和平會議。建築由卡內基(Andrew Carnegie)出資，法國建築師科多尼耶(Louis Cordonnier)贏得1905年的設計競圖。自1946年起，這裡也是聯合國國際法院的所在地。對照1900年與今日，看海牙如何圍繞著和平宮發展。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1900 vs. nu (vergelijk)",
+            "en": "c. 1900 vs today (compare)",
+            "zh": "約1900年 vs 今日（對照）"
+          },
+          "year": 1900,
+          "lat": 52.0866,
+          "lng": 4.2955,
+          "z": 16,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1925: het paleis staat er",
+            "en": "c. 1925: the palace is built",
+            "zh": "約1925年：宮殿落成"
+          },
+          "year": 1925,
+          "lat": 52.0866,
+          "lng": 4.2955,
+          "z": 16,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "eindhoven-groot-eindhoven",
+      "city": "eindhoven",
+      "when": 1920,
+      "on": "01-01",
+      "landmarks": [
+        "eindhoven-witte-dame"
+      ],
+      "title": {
+        "nl": "Groot-Eindhoven: hoe Philips een dorpenkrans tot stad maakte",
+        "en": "Greater Eindhoven: how Philips turned a ring of villages into a city",
+        "zh": "大埃因霍溫：飛利浦如何把一圈村莊變成城市"
+      },
+      "lede": {
+        "nl": "Rond 1900 is Eindhoven op de kaart een klein stadje, omringd door de afzonderlijke dorpen Woensel, Stratum, Strijp, Gestel en Tongelre. Op 1 januari 1920 werden die vijf gemeenten met Eindhoven samengevoegd tot Groot-Eindhoven.",
+        "en": "Around 1900 the map shows Eindhoven as a small town ringed by the separate villages of Woensel, Stratum, Strijp, Gestel and Tongelre. On 1 January 1920 those five municipalities were merged with Eindhoven into Greater Eindhoven.",
+        "zh": "約1900年的地圖上，埃因霍溫只是個小鎮，四周環繞著獨立的村莊沃恩瑟爾、斯特拉圖姆、斯特賴普、赫斯特爾與通厄爾雷。1920年1月1日，這五個自治市與埃因霍溫合併為「大埃因霍溫」。"
+      },
+      "body": {
+        "nl": "De drijvende kracht was de groei van Philips, in 1891 in Eindhoven opgericht als gloeilampenfabriek. Fabrieken en arbeiderswijken zoals Philipsdorp vulden de ruimte tussen de dorpen. Een herkenbaar overblijfsel is De Witte Dame (1928–1931), een voormalige Philipsfabriek die nu onder meer de Design Academy huisvest. Vergelijk 1900 en 1950 om de dorpen aan elkaar te zien groeien.",
+        "en": "The driving force was the growth of Philips, founded in Eindhoven in 1891 as a light-bulb factory. Factories and workers' districts such as Philipsdorp filled the space between the villages. A recognisable survivor is De Witte Dame (1928–1931), a former Philips factory that now houses the Design Academy among others. Compare 1900 and 1950 to watch the villages grow together.",
+        "zh": "背後的推力是飛利浦的擴張：該公司1891年在埃因霍溫以燈泡工廠起家。工廠與飛利浦村(Philipsdorp)等工人住宅區逐漸填滿村莊之間的空地。可辨認的遺存之一是白衣女士(De Witte Dame，1928–1931)，這座飛利浦舊廠房如今是埃因霍溫設計學院等機構的所在。對照1900年與1950年，看村莊如何長成一座城市。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1900 vs. nu (vergelijk)",
+            "en": "c. 1900 vs today (compare)",
+            "zh": "約1900年 vs 今日（對照）"
+          },
+          "year": 1900,
+          "lat": 51.4416,
+          "lng": 5.4697,
+          "z": 14,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1950: één aaneengegroeide stad",
+            "en": "c. 1950: one grown-together city",
+            "zh": "約1950年：連成一片的城市"
+          },
+          "year": 1950,
+          "lat": 51.4416,
+          "lng": 5.4697,
+          "z": 14,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "groningen-vestingwet",
+      "city": "groningen",
+      "when": 1874,
+      "landmarks": [
+        "groningen-der-aa-kerk"
+      ],
+      "title": {
+        "nl": "Groningen na de Vestingwet van 1874: van wallen naar plantsoen",
+        "en": "Groningen after the 1874 Fortifications Act: from ramparts to parks",
+        "zh": "1874年《要塞法》後的格羅寧根：從城牆到公園"
+      },
+      "lede": {
+        "nl": "Op de kaart van rond 1850 ligt Groningen nog binnen een gordel van vestingwallen en grachten. Na de Vestingwet van 1874 verloor de stad haar status als vesting en werden de wallen in de decennia daarna grotendeels afgegraven.",
+        "en": "On the c. 1850 map, Groningen still sits inside a belt of ramparts and moats. After the Fortifications Act of 1874 the city lost its fortress status, and in the following decades most of the ramparts were levelled.",
+        "zh": "在約1850年的地圖上，格羅寧根仍被一圈城牆與護城河包圍。1874年《要塞法》(Vestingwet)通過後，城市失去要塞地位，此後數十年間城牆大多被剷平。"
+      },
+      "body": {
+        "nl": "Op de vrijgekomen grond verrezen nieuwe woonwijken, en een deel van de noordelijke vestingwerken werd omgevormd tot het Noorderplantsoen. Het middeleeuwse centrum rond de Der Aa-kerk en de Martinitoren bleef intact. Vergelijk 1850 met vandaag om de oude vestinglijn terug te vinden in het stratenpatroon.",
+        "en": "New residential districts rose on the freed land, and part of the northern fortifications became the Noorderplantsoen park. The medieval centre around the Der Aa-kerk and the Martinitoren stayed intact. Compare 1850 with today to trace the old fortress line in the street pattern.",
+        "zh": "騰出的土地上蓋起新的住宅區，北側的部分防禦工事則改造成北方公園(Noorderplantsoen)。亞教堂與馬丁尼塔周圍的中世紀市中心完整保留下來。對照1850年與今日，可在街道紋理中找回舊城牆的輪廓。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1850 vs. nu (vergelijk)",
+            "en": "c. 1850 vs today (compare)",
+            "zh": "約1850年 vs 今日（對照）"
+          },
+          "year": 1850,
+          "lat": 53.2194,
+          "lng": 6.5665,
+          "z": 15,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1900: de wallen verdwijnen",
+            "en": "c. 1900: the ramparts disappear",
+            "zh": "約1900年：城牆消失中"
+          },
+          "year": 1900,
+          "lat": 53.2194,
+          "lng": 6.5665,
+          "z": 15,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "haarlem-haarlemmermeer",
+      "city": "haarlem",
+      "when": 1849,
+      "landmarks": [],
+      "title": {
+        "nl": "De Haarlemmermeer drooggelegd (1849–1852): van waterwolf tot polder",
+        "en": "Draining the Haarlemmermeer (1849–1852): from 'water wolf' to polder",
+        "zh": "哈倫湖抽乾（1849–1852）：從「水狼」到圩田"
+      },
+      "lede": {
+        "nl": "Op de oudste kaartlagen ligt tussen Haarlem, Leiden en Amsterdam nog een groot binnenmeer: de Haarlemmermeer, die door afslag steeds verder groeide. Tussen 1849 en 1852 werd het meer met drie stoomgemalen leeggepompt.",
+        "en": "On the oldest map layers a large inland lake still lies between Haarlem, Leiden and Amsterdam: the Haarlemmermeer, which kept growing as its shores eroded. Between 1849 and 1852 the lake was pumped dry by three steam pumping stations.",
+        "zh": "在最早的地圖圖層上，哈倫、萊登與阿姆斯特丹之間仍是一大片內陸湖——哈倫湖(Haarlemmermeer)，湖岸不斷崩蝕、湖面持續擴大。1849至1852年間，三座蒸汽抽水站把整座湖抽乾。"
+      },
+      "body": {
+        "nl": "Na zware stormen in 1836, waarbij het water tot aan Amsterdam en Leiden kwam, besloot men tot drooglegging. De gemalen Leeghwater, Cruquius en Lynden pompten het meer leeg; De Cruquius is nu een museum met de oorspronkelijke stoommachine. Op de nieuwe bodem ontstond een rechthoekig polderlandschap van wegen en tochten, en later ook luchthaven Schiphol. Vergelijk 1815 met vandaag om de oude oevers terug te zien in de Ringvaart rond de polder.",
+        "en": "After severe storms in 1836 drove the water up to Amsterdam and Leiden, the decision to drain it was taken. The Leeghwater, Cruquius and Lynden pumping stations emptied the lake; De Cruquius is now a museum housing its original steam engine. On the new land a rectilinear polder grid of roads and drainage ditches was laid out, and later Schiphol airport. Compare 1815 with today to see the old shoreline preserved in the Ringvaart canal around the polder.",
+        "zh": "1836年的暴風雨讓湖水一路逼近阿姆斯特丹與萊登城下，政府因此決定抽乾此湖。利格瓦特(Leeghwater)、克魯基烏斯(Cruquius)與林登(Lynden)三座抽水站把湖水抽乾；克魯基烏斯站如今是保存原始蒸汽機的博物館。新生地上規劃出棋盤狀的道路與排水渠，後來史基浦機場也落腳於此。對照1815年與今日，可看到環繞圩田的環形運河(Ringvaart)保留了舊湖岸線。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1815 vs. nu (vergelijk)",
+            "en": "c. 1815 vs today (compare)",
+            "zh": "約1815年 vs 今日（對照）"
+          },
+          "year": 1815,
+          "lat": 52.33,
+          "lng": 4.68,
+          "z": 11,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1875: de nieuwe polder",
+            "en": "c. 1875: the new polder",
+            "zh": "約1875年：新生的圩田"
+          },
+          "year": 1875,
+          "lat": 52.33,
+          "lng": 4.68,
+          "z": 11,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "denhaag-scheveningen",
+      "city": "denhaag",
+      "when": 1885,
+      "landmarks": [],
+      "title": {
+        "nl": "Scheveningen: van vissersdorp tot badplaats met Kurhaus (1885)",
+        "en": "Scheveningen: from fishing village to seaside resort with the Kurhaus (1885)",
+        "zh": "斯海弗寧恩：從漁村到擁有庫爾豪斯(1885)的海濱度假地"
+      },
+      "lede": {
+        "nl": "Scheveningen was eeuwenlang een vissersdorp aan zee, met Den Haag verbonden door de rechte Scheveningseweg die Constantijn Huygens in 1665 liet aanleggen. In de negentiende eeuw groeide het uit tot een internationale badplaats.",
+        "en": "For centuries Scheveningen was a fishing village on the coast, linked to The Hague by the straight Scheveningseweg that Constantijn Huygens had laid out in 1665. In the nineteenth century it grew into an international seaside resort.",
+        "zh": "斯海弗寧恩數百年來是海邊的漁村，經由康斯坦丁．惠更斯於1665年規劃的筆直道路 Scheveningseweg 與海牙相連。十九世紀，它發展成國際知名的海濱度假勝地。"
+      },
+      "body": {
+        "nl": "Het grand hotel Kurhaus opende in 1885, brandde in 1886 grotendeels af en werd snel herbouwd. Langs de boulevard verrezen hotels en villa's, en tramlijnen bonden de badplaats aan de stad. Vergelijk de kaart van rond 1900 met vandaag om te zien hoe het oude dorp en de badplaats aan elkaar en aan Den Haag zijn gegroeid.",
+        "en": "The Kurhaus grand hotel opened in 1885, was largely destroyed by fire in 1886 and was quickly rebuilt. Hotels and villas lined the boulevard, and tram lines tied the resort to the city. Compare the c. 1900 map with today to see how the old village and the resort grew into each other and into The Hague.",
+        "zh": "庫爾豪斯(Kurhaus)大飯店於1885年開幕，1886年大半毀於火災，隨即重建。海濱大道旁旅館與別墅林立，電車路線把度假區與城市串連起來。對照約1900年的地圖與今日，可看出舊漁村、度假區與海牙如何逐漸連成一片。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1900 vs. nu (vergelijk)",
+            "en": "c. 1900 vs today (compare)",
+            "zh": "約1900年 vs 今日（對照）"
+          },
+          "year": 1900,
+          "lat": 52.108,
+          "lng": 4.282,
+          "z": 14,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1850: het vissersdorp",
+            "en": "c. 1850: the fishing village",
+            "zh": "約1850年：漁村時期"
+          },
+          "year": 1850,
+          "lat": 52.105,
+          "lng": 4.29,
+          "z": 14,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "maastricht-vesting",
+      "city": "maastricht",
+      "when": 1867,
+      "landmarks": [
+        "maastricht-sint-servaasbasiliek"
+      ],
+      "title": {
+        "nl": "Maastricht na 1867: een vestingstad legt haar wallen af",
+        "en": "Maastricht after 1867: a fortress city sheds its walls",
+        "zh": "1867年後的馬斯垂克：要塞城市卸下城牆"
+      },
+      "lede": {
+        "nl": "Rond 1850 is Maastricht op de kaart nog een zwaar versterkte vestingstad aan de Maas, omringd door wallen, bastions en buitenwerken. In 1867 verloor de stad haar vestingstatus en kon ze buiten de wallen groeien.",
+        "en": "Around 1850 the map still shows Maastricht as a heavily fortified city on the Maas, ringed by walls, bastions and outworks. In 1867 the city lost its fortress status and could grow beyond its walls.",
+        "zh": "約1850年的地圖上，馬斯垂克仍是默茲河畔重兵設防的要塞城市，被城牆、稜堡與外圍工事層層包圍。1867年城市失去要塞地位，終於能向城牆外擴張。"
+      },
+      "body": {
+        "nl": "Een groot deel van de buitenwerken werd daarna geslecht, maar delen van de middeleeuwse stadsmuur bleven bewaard, zoals in het Jekerkwartier met de Helpoort, de oudste nog bestaande stadspoort van Nederland. Het oude centrum rond de Sint-Servaasbasiliek bleef de kern. Vergelijk 1850 met vandaag om de verdwenen vestinggordel terug te vinden in parken en straten.",
+        "en": "Much of the outworks was levelled afterwards, but stretches of the medieval town wall survived, such as in the Jekerkwartier with the Helpoort, the oldest surviving town gate in the Netherlands. The old centre around the Basilica of Saint Servatius remained the core. Compare 1850 with today to find the vanished fortress belt in today's parks and streets.",
+        "zh": "此後外圍工事大多被夷平，但部分中世紀城牆得以保存，例如耶克區(Jekerkwartier)的地獄門(Helpoort)——荷蘭現存最古老的城門。聖瑟法斯大教堂周圍的舊城區依然是城市核心。對照1850年與今日，可在公園與街道中找回消失的要塞帶。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1850 vs. nu (vergelijk)",
+            "en": "c. 1850 vs today (compare)",
+            "zh": "約1850年 vs 今日（對照）"
+          },
+          "year": 1850,
+          "lat": 50.849,
+          "lng": 5.69,
+          "z": 14,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1900: groei buiten de wallen",
+            "en": "c. 1900: growth beyond the walls",
+            "zh": "約1900年：向城牆外擴張"
+          },
+          "year": 1900,
+          "lat": 50.849,
+          "lng": 5.69,
+          "z": 14,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "delft-tu-wijk",
+      "city": "delft",
+      "when": 1950,
+      "when_approx": true,
+      "landmarks": [
+        "delft-nieuwe-kerk"
+      ],
+      "title": {
+        "nl": "Delft en de TU-wijk: een campus in de weilanden (1950–1970)",
+        "en": "Delft and its university district: a campus in the meadows (1950–1970)",
+        "zh": "台夫特與台夫特理工大學校區：草地上長出的校園（1950–1970）"
+      },
+      "lede": {
+        "nl": "De Delftse ingenieursopleiding begon in 1842 als Koninklijke Akademie in de binnenstad. Na de Tweede Wereldoorlog groeide de Technische Hogeschool zo snel dat ten zuidoosten van de oude stad een nieuwe campus werd aangelegd.",
+        "en": "Delft's engineering school began in 1842 as the Royal Academy in the old town. After the Second World War the Technische Hogeschool grew so fast that a new campus was laid out south-east of the historic city.",
+        "zh": "台夫特的工程教育始於1842年，當時是位於舊城區的皇家學院。二戰後理工學院(Technische Hogeschool)迅速擴張，於是在舊城東南方另闢新校區。"
+      },
+      "body": {
+        "nl": "Rond de Mekelweg verrezen faculteitsgebouwen en in 1966 de Aula van Van den Broek en Bakema, een icoon van het naoorlogse modernisme. In 1986 werd de Technische Hogeschool de Technische Universiteit Delft. Vergelijk 1950 met vandaag: waar nu de campus ligt, toont de oude kaart nog vooral polderland.",
+        "en": "Faculty buildings rose along the Mekelweg, and in 1966 the Aula by Van den Broek and Bakema, an icon of post-war modernism. In 1986 the Technische Hogeschool became Delft University of Technology. Compare 1950 with today: where the campus now stands, the old map still shows mostly polder land.",
+        "zh": "梅克爾路(Mekelweg)沿線陸續蓋起各學院大樓，1966年更落成由范登布魯克與巴克馬設計的大禮堂(Aula)，成為戰後現代主義的代表作。1986年理工學院正式更名為台夫特理工大學。對照1950年與今日：今日校園所在處，舊地圖上大多仍是圩田。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1950 vs. nu (vergelijk)",
+            "en": "c. 1950 vs today (compare)",
+            "zh": "約1950年 vs 今日（對照）"
+          },
+          "year": 1950,
+          "lat": 52.0,
+          "lng": 4.372,
+          "z": 15,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1975: de nieuwe campus",
+            "en": "c. 1975: the new campus",
+            "zh": "約1975年：新校園成形"
+          },
+          "year": 1975,
+          "lat": 52.0,
+          "lng": 4.372,
+          "z": 15,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "arnhem-1944",
+      "city": "arnhem",
+      "when": 1944,
+      "on": "09-17",
+      "landmarks": [
+        "arnhem-sint-eusebiuskerk"
+      ],
+      "title": {
+        "nl": "Arnhem 1944: de brug te ver",
+        "en": "Arnhem 1944: the bridge too far",
+        "zh": "阿納姆1944：遙遠的橋"
+      },
+      "lede": {
+        "nl": "Op 17 september 1944 begon Operatie Market Garden: geallieerde luchtlandingstroepen moesten de bruggen tussen Eindhoven en Arnhem veroveren. Bij Arnhem hield een kleine Britse eenheid enkele dagen het noordelijke bruggenhoofd van de Rijnbrug vast, maar de brug bleef in Duitse handen.",
+        "en": "On 17 September 1944 Operation Market Garden began: Allied airborne troops were to seize the bridges between Eindhoven and Arnhem. At Arnhem a small British force held the northern end of the Rhine bridge for several days, but the bridge stayed in German hands.",
+        "zh": "1944年9月17日，市場花園行動展開：盟軍空降部隊奉命奪取從恩荷芬到阿納姆之間的一連串橋梁。在阿納姆，一支英軍小部隊堅守萊茵河大橋北端數日，但大橋終究仍落在德軍手中。"
+      },
+      "body": {
+        "nl": "Na de slag werd Arnhem door de bezetter ontruimd en raakte de binnenstad zwaar beschadigd, ook de Sint-Eusebiuskerk. De verwoeste brug werd na de oorlog herbouwd en in 1977 omgedoopt tot John Frostbrug, naar de Britse bataljonscommandant. Vergelijk de kaart van rond 1925 met vandaag: de vooroorlogse stad rond de Eusebiuskerk en de Rijnoever tegenover het naoorlogse stratenpatroon.",
+        "en": "After the battle the occupiers evacuated Arnhem and the town centre was badly damaged, the Sint-Eusebiuskerk included. The destroyed bridge was rebuilt after the war and in 1977 renamed John Frostbrug, after the British battalion commander. Compare the map of c. 1925 with today: the pre-war town around the Eusebiuskerk and the Rhine bank against the post-war street pattern.",
+        "zh": "戰役結束後，佔領軍強制疏散阿納姆居民，市中心嚴重受損，聖尤西比烏斯教堂也未能倖免。被毀的大橋於戰後重建，並在1977年以英軍營長之名更名為「約翰·弗羅斯特橋」。對照約1925年的地圖與今日：可看出尤西比烏斯教堂與萊茵河岸一帶的戰前市街，與戰後重建的街道格局之差異。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1925 vs. nu (vergelijk)",
+            "en": "c. 1925 vs today (compare)",
+            "zh": "約1925年 vs 今日（對照）"
+          },
+          "year": 1925,
+          "lat": 51.9775,
+          "lng": 5.9105,
+          "z": 16,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1950: na de oorlog",
+            "en": "c. 1950: after the war",
+            "zh": "約1950年：戰後"
+          },
+          "year": 1950,
+          "lat": 51.9775,
+          "lng": 5.9105,
+          "z": 15,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "leiden-buskruitramp",
+      "city": "leiden",
+      "when": 1807,
+      "on": "01-12",
+      "landmarks": [
+        "leiden-pieterskerk"
+      ],
+      "title": {
+        "nl": "Leiden en de buskruitramp van 1807: van ruïne tot park",
+        "en": "Leiden's gunpowder disaster of 1807: from ruin to park",
+        "zh": "萊登1807年火藥爆炸：從廢墟到公園"
+      },
+      "lede": {
+        "nl": "Op 12 januari 1807 ontplofte midden in Leiden een schip met buskruit dat aan het Rapenburg/Steenschuur lag. Ruim 150 mensen kwamen om en een hele buurt werd weggevaagd.",
+        "en": "On 12 January 1807 a ship loaded with gunpowder, moored on the Rapenburg/Steenschuur in the heart of Leiden, exploded. More than 150 people were killed and an entire neighbourhood was wiped out.",
+        "zh": "1807年1月12日，一艘停靠在萊登市中心拉彭堡運河(Steenschuur段)、滿載火藥的船隻爆炸，150多人罹難，整個街區被夷為平地。"
+      },
+      "body": {
+        "nl": "De vrijgekomen ruimte werd lange tijd niet herbouwd en heette in de volksmond 'de Ruïne'. Aan het eind van de 19e eeuw werd het een park, genoemd naar Pieter Adriaansz. van der Werff, de burgemeester tijdens het beleg van 1574. Op de kaart van 1815 is de open plek in het dichte stadsweefsel nog goed te zien; vergelijk met het huidige Van der Werfpark.",
+        "en": "The cleared site was left unbuilt for a long time and was known locally as 'the Ruin'. At the end of the 19th century it became a park named after Pieter Adriaansz. van der Werff, the burgomaster during the siege of 1574. On the 1815 map the open space in the dense town fabric is still clearly visible; compare it with today's Van der Werfpark.",
+        "zh": "爆炸後的空地長年未再重建，當地人稱之為「廢墟」(de Ruïne)。19世紀末這裡改建為公園，以1574年萊登圍城時的市長范德韋爾夫(Pieter Adriaansz. van der Werff)命名。在1815年的地圖上，仍能清楚看見緊密市街中的這塊空地；可與今日的范德韋爾夫公園對照。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1815 vs. nu (vergelijk)",
+            "en": "1815 vs today (compare)",
+            "zh": "1815年 vs 今日（對照）"
+          },
+          "year": 1815,
+          "lat": 52.1556,
+          "lng": 4.4878,
+          "z": 17,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1900: het park",
+            "en": "c. 1900: the park",
+            "zh": "約1900年：公園落成"
+          },
+          "year": 1900,
+          "lat": 52.1556,
+          "lng": 4.4878,
+          "z": 16,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "hilversum-dudok",
+      "city": "hilversum",
+      "when": 1915,
+      "landmarks": [
+        "hilversum-dudok-raadhuis",
+        "hilversum-zonnestraal"
+      ],
+      "title": {
+        "nl": "Hilversum: van dorp tot tuinstad van Dudok (1915–1931)",
+        "en": "Hilversum: from village to Dudok's garden town (1915–1931)",
+        "zh": "希爾弗瑟姆：從村莊到杜多克的花園城市（1915–1931）"
+      },
+      "lede": {
+        "nl": "In 1915 werd Willem Marinus Dudok directeur Publieke Werken van Hilversum. In de jaren daarna gaf hij de snel groeiende forensengemeente in het Gooi haar vorm: woonwijken met groen, scholen, badhuizen en ten slotte het raadhuis.",
+        "en": "In 1915 Willem Marinus Dudok became director of public works in Hilversum. Over the following years he shaped the fast-growing commuter town in the Gooi: green residential districts, schools, bathhouses and finally the town hall.",
+        "zh": "1915年，杜多克(Willem Marinus Dudok)出任希爾弗瑟姆公共工程局局長。此後數年間，他為這座在戈伊地區(Gooi)快速成長的通勤城鎮塑造樣貌：綠意盎然的住宅區、學校、澡堂，最後是市政廳。"
+      },
+      "body": {
+        "nl": "Het raadhuis (1928–1931), met zijn baksteenvolumes en hoge toren, werd internationaal een voorbeeld van modern bouwen. Aan de rand van Hilversum ontwierp Jan Duiker sanatorium Zonnestraal (1926–1928). Vergelijk de kaart van rond 1900 met die van rond 1950: het dorp rond de Brink groeit uit tot een stad van tuinwijken die het heidelandschap opvult.",
+        "en": "The town hall (1928–1931), with its brick volumes and tall tower, became an international model of modern architecture. On the edge of Hilversum, Jan Duiker designed the Zonnestraal sanatorium (1926–1928). Compare the map of c. 1900 with that of c. 1950: the village around the Brink grows into a town of garden districts that fills the heathland.",
+        "zh": "市政廳(1928–1931)以磚造量體與高塔聞名，成為國際上現代建築的典範。希爾弗瑟姆市郊另有杜克(Jan Duiker)設計的陽光療養院(Zonnestraal, 1926–1928)。對照約1900年與約1950年的地圖：以布林克廣場(Brink)為中心的村莊，逐漸長成填滿石楠荒地的花園住宅城市。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1900 vs. nu (vergelijk)",
+            "en": "c. 1900 vs today (compare)",
+            "zh": "約1900年 vs 今日（對照）"
+          },
+          "year": 1900,
+          "lat": 52.2265,
+          "lng": 5.1725,
+          "z": 14,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1950: de tuinstad",
+            "en": "c. 1950: the garden town",
+            "zh": "約1950年：花園城市"
+          },
+          "year": 1950,
+          "lat": 52.2265,
+          "lng": 5.1725,
+          "z": 14,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "amersfoort-rd-nulpunt",
+      "city": "amersfoort",
+      "when": 1787,
+      "landmarks": [
+        "amersfoort-onze-lieve-vrouwetoren"
+      ],
+      "title": {
+        "nl": "Amersfoort, het nulpunt van de Nederlandse kaart",
+        "en": "Amersfoort, the zero point of the Dutch map",
+        "zh": "阿默斯福特：荷蘭地圖的座標原點"
+      },
+      "lede": {
+        "nl": "De Onze Lieve Vrouwetoren in Amersfoort is het centrale punt van de Rijksdriehoeksmeting (RD), het coördinatenstelsel waarin Nederlandse topografische kaarten — ook de Kadasterkaarten op deze site — zijn getekend.",
+        "en": "The Onze Lieve Vrouwetoren in Amersfoort is the central point of the Rijksdriehoeksmeting (RD), the coordinate system in which Dutch topographic maps — including the Kadaster maps on this site — are drawn.",
+        "zh": "阿默斯福特的聖母塔是荷蘭國家三角測量座標系統(Rijksdriehoeksmeting, RD)的中心點；荷蘭的地形圖——包括本站使用的地籍局地圖——都是在這套座標系統中繪製的。"
+      },
+      "body": {
+        "nl": "Bij de landelijke driehoeksmeting van eind 19e / begin 20e eeuw werd de toren gekozen als centraal punt. Om alleen positieve getallen te krijgen kreeg hij de coördinaten x = 155 000 m, y = 463 000 m, zodat heel Nederland in het positieve kwadrant valt. De kerk naast de toren was in 1787 door een buskruitexplosie verwoest en in 1806 gesloopt; de toren bleef staan en werd een meetpunt. Deze site rekent de RD-kaarttegels om naar de webkaart (EPSG:3857) — vergelijk hier de binnenstad rond de toren in 1850 met nu.",
+        "en": "In the national triangulation of the late 19th / early 20th century the tower was chosen as the central point. To keep all numbers positive it was given the coordinates x = 155,000 m, y = 463,000 m, so that the whole country falls in the positive quadrant. The church beside the tower had been destroyed by a gunpowder explosion in 1787 and demolished in 1806; the tower survived and became a survey point. This site reprojects the RD map tiles onto the web map (EPSG:3857) — compare the old town around the tower in 1850 with today.",
+        "zh": "在19世紀末至20世紀初的全國三角測量中，這座塔被選為中心點。為了讓所有數字都是正值，它被賦予 x = 155,000 公尺、y = 463,000 公尺的座標，使整個荷蘭都落在正象限內。塔旁的教堂於1787年因火藥爆炸損毀、1806年拆除，只有塔樓留存，並成為測量基準點。本站將RD座標的地圖圖磚重新投影到網路地圖(EPSG:3857)——在此對照1850年與今日塔樓周邊的老城。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1850 vs. nu (vergelijk)",
+            "en": "1850 vs today (compare)",
+            "zh": "1850年 vs 今日（對照）"
+          },
+          "year": 1850,
+          "lat": 52.1552,
+          "lng": 5.3872,
+          "z": 16,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1900: de binnenstad",
+            "en": "1900: the old town",
+            "zh": "1900年：老城"
+          },
+          "year": 1900,
+          "lat": 52.1565,
+          "lng": 5.388,
+          "z": 15,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "dordrecht-eiland",
+      "city": "dordrecht",
+      "when": 1421,
+      "on": "11-18/11-19",
+      "landmarks": [
+        "dordrecht-grote-kerk"
+      ],
+      "title": {
+        "nl": "Dordrecht, stad op een eiland: de Sint-Elisabethsvloed en de Biesbosch",
+        "en": "Dordrecht, a city on an island: the St Elizabeth's flood and the Biesbosch",
+        "zh": "多德雷赫特，島上之城：聖伊莉莎白洪水與比斯博斯"
+      },
+      "lede": {
+        "nl": "In november 1421 overstroomde de Sint-Elisabethsvloed de Grote of Zuid-Hollandse Waard. Dordrecht kwam op een eiland te liggen, en ten oosten van de stad ontstond het zoetwatergetijdengebied de Biesbosch.",
+        "en": "In November 1421 the St Elizabeth's flood inundated the Grote or Zuid-Hollandse Waard. Dordrecht ended up on an island, and east of the town the freshwater tidal wetland of the Biesbosch was formed.",
+        "zh": "1421年11月，聖伊莉莎白洪水淹沒了南荷蘭大圩田(Grote Waard)。多德雷赫特從此位於島上，城市東側則形成了淡水潮汐濕地比斯博斯(Biesbosch)。"
+      },
+      "body": {
+        "nl": "Op de kaart van 1850 is de Biesbosch nog een doolhof van kreken, platen en grienden (wilgenbossen voor hakhout). In de eeuwen na de vloed werd een deel weer ingepolderd. Sinds de afsluiting van het Haringvliet in 1970 als onderdeel van de Deltawerken is het getij er grotendeels verdwenen; sinds 1994 is het gebied Nationaal Park De Biesbosch. Zoom in op de oude haven rond de Grote Kerk om te zien hoe de stad zich aan het water vastklampt.",
+        "en": "On the 1850 map the Biesbosch is still a maze of creeks, sandbanks and 'grienden' (willow coppice). In the centuries after the flood parts were reclaimed again as polders. Since the Haringvliet was closed in 1970 as part of the Delta Works, the tide has largely disappeared; since 1994 the area has been De Biesbosch National Park. Zoom in on the old harbour around the Grote Kerk to see how the town clings to the water.",
+        "zh": "在1850年的地圖上，比斯博斯仍是由潮溝、沙洲與柳樹矮林(grienden)交織的迷宮。洪水後的數百年間，部分土地又被圍墾成圩田。1970年三角洲工程封閉哈靈水道(Haringvliet)後，這裡的潮汐大多消失；自1994年起，此地成為比斯博斯國家公園。放大到大教堂周邊的舊港，可以看到城市如何緊貼水岸而生。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1850 vs. nu: de Biesbosch (vergelijk)",
+            "en": "1850 vs today: the Biesbosch (compare)",
+            "zh": "1850年 vs 今日：比斯博斯（對照）"
+          },
+          "year": 1850,
+          "lat": 51.775,
+          "lng": 4.76,
+          "z": 12,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1900: oude haven en Grote Kerk",
+            "en": "1900: old harbour and Grote Kerk",
+            "zh": "1900年：舊港與大教堂"
+          },
+          "year": 1900,
+          "lat": 51.814,
+          "lng": 4.662,
+          "z": 16,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "gouda-binnen-de-singels",
+      "city": "gouda",
+      "when": 1272,
+      "landmarks": [
+        "gouda-sint-janskerk"
+      ],
+      "title": {
+        "nl": "Gouda binnen de singels: Gouwe, Markt en Waag",
+        "en": "Gouda within its moats: the Gouwe, the Markt and the Waag",
+        "zh": "護城河內的豪達：豪威河、市集廣場與過磅房"
+      },
+      "lede": {
+        "nl": "Gouda ontstond waar de Gouwe uitmondt in de Hollandse IJssel en kreeg in 1272 stadsrechten. Tot ver in de 19e eeuw bleef de stad binnen haar singels.",
+        "en": "Gouda grew up where the Gouwe flows into the Hollandse IJssel and received city rights in 1272. Until well into the 19th century the town stayed inside its moats.",
+        "zh": "豪達誕生於豪威河(Gouwe)注入荷蘭艾瑟爾河之處，1272年獲得城市權。直到19世紀後期，城市都未越出護城河的範圍。"
+      },
+      "body": {
+        "nl": "In het hart ligt de driehoekige Markt met het gotische stadhuis (midden 15e eeuw) en de Waag uit 1668 van Pieter Post, waar de kaas werd gewogen. Op de kaart van 1850 zie je het compacte grachtenpatroon met de Sint-Janskerk aan de rand van de Markt; de uitbreidingen buiten de singels volgen pas later. Vergelijk met nu om te zien hoe de historische kern vrijwel onveranderd in een veel grotere stad ligt.",
+        "en": "At its heart lies the triangular Markt with the Gothic town hall (mid-15th century) and Pieter Post's Waag (weigh house) of 1668, where the cheese was weighed. On the 1850 map you can see the compact canal pattern with the Sint-Janskerk near the Markt; the expansions beyond the moats come later. Compare with today to see how the historic core sits almost unchanged inside a much larger town.",
+        "zh": "市中心是三角形的市集廣場，矗立著15世紀中葉的哥德式市政廳，以及1668年由彼得·波斯特(Pieter Post)設計、用來秤量起司的過磅房(Waag)。在1850年的地圖上，可以看到緊湊的運河格局與市集旁的聖約翰教堂；護城河外的擴張要到後來才出現。與今日對照，便能看到歷史核心幾乎原封不動地嵌在一座大得多的城市之中。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1850 vs. nu (vergelijk)",
+            "en": "1850 vs today (compare)",
+            "zh": "1850年 vs 今日（對照）"
+          },
+          "year": 1850,
+          "lat": 52.0115,
+          "lng": 4.7105,
+          "z": 16,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1950: buiten de singels",
+            "en": "1950: beyond the moats",
+            "zh": "1950年：越出護城河"
+          },
+          "year": 1950,
+          "lat": 52.013,
+          "lng": 4.715,
+          "z": 14,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "zwolle-stadsgracht",
+      "city": "zwolle",
+      "when": 1407,
+      "landmarks": [
+        "zwolle-sassenpoort"
+      ],
+      "title": {
+        "nl": "Zwolle: de Hanzestad en haar stergracht",
+        "en": "Zwolle: the Hanseatic town and its star-shaped moat",
+        "zh": "茲沃勒：漢薩城市與星形護城河"
+      },
+      "lede": {
+        "nl": "De stadsgracht van Zwolle volgt nog altijd de vorm van de vroegmoderne bastions: een stervormige ring die op elke kaart van 1850 tot nu herkenbaar is.",
+        "en": "Zwolle's town moat still follows the outline of its early-modern bastions: a star-shaped ring recognisable on every map from 1850 to today.",
+        "zh": "茲沃勒的護城河至今仍依循近代早期稜堡的輪廓：一道星形水環，從1850年到今日的每張地圖上都清晰可辨。"
+      },
+      "body": {
+        "nl": "Zwolle werd rijk als Hanzestad (volwaardig lid vanaf 1407); de Sassenpoort is een van de herinneringen aan die tijd. In de 19e eeuw verloren de vestingwerken hun militaire functie en werden de wallen grotendeels omgevormd tot parken en plantsoenen, terwijl de gracht bleef. Op de kaart van 1850 ligt de stad nog vrijwel binnen de ster; vergelijk met nu en zie hoe de groene ring de binnenstad omsluit.",
+        "en": "Zwolle grew rich as a Hanseatic town (a full member from 1407); the Sassenpoort is one of the reminders of that era. In the 19th century the fortifications lost their military role and the ramparts were largely turned into parks and gardens, while the moat remained. On the 1850 map the town still lies almost entirely within the star; compare with today and see how the green ring encloses the old centre.",
+        "zh": "茲沃勒作為漢薩城市而致富(1407年起成為正式成員)，薩森門正是那個時代的見證。19世紀時城防失去軍事功能，城牆大多改建為公園與綠地，護城河則被保留下來。在1850年的地圖上，城市幾乎全在星形範圍內；與今日對照，看看這道綠環如何包圍老城。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1850 vs. nu (vergelijk)",
+            "en": "1850 vs today (compare)",
+            "zh": "1850年 vs 今日（對照）"
+          },
+          "year": 1850,
+          "lat": 52.5125,
+          "lng": 6.093,
+          "z": 15,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1925: de stad groeit",
+            "en": "1925: the town grows",
+            "zh": "1925年：城市擴張"
+          },
+          "year": 1925,
+          "lat": 52.5125,
+          "lng": 6.095,
+          "z": 14,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "deventer-ijsselfront",
+      "city": "deventer",
+      "when": 768,
+      "when_approx": true,
+      "landmarks": [
+        "deventer-lebuinuskerk"
+      ],
+      "title": {
+        "nl": "Deventer aan de IJssel: een van de oudste steden van Nederland",
+        "en": "Deventer on the IJssel: one of the oldest towns in the Netherlands",
+        "zh": "艾瑟爾河畔的代芬特爾：荷蘭最古老的城市之一"
+      },
+      "lede": {
+        "nl": "Rond 768 stak de missionaris Lebuinus de IJssel over en bouwde hier een houten kerk. Daaruit groeide een handelsstad die later lid werd van de Hanze.",
+        "en": "Around 768 the missionary Lebuinus crossed the IJssel and built a wooden church here. From it grew a trading town that later joined the Hanseatic League.",
+        "zh": "約768年，傳教士萊布伊努斯渡過艾瑟爾河，在此建立一座木造教堂。由此發展出一座商業城市，後來加入了漢薩同盟。"
+      },
+      "body": {
+        "nl": "De binnenstad ligt op de hoge oostoever van de IJssel; vanaf de overkant, bij De Worp, zie je het silhouet met de Lebuïnuskerk. De middeleeuwse structuur is opvallend gaaf: het Bergkwartier rond de Bergkerk werd vanaf de jaren 1960 grootschalig gerestaureerd in plaats van gesloopt. Op de kaart van 1850 is de stad nog compact; vergelijk met nu om te zien dat de groei vooral naar het oosten ging en de rivierzijde open bleef.",
+        "en": "The old town sits on the high east bank of the IJssel; from the opposite bank, at De Worp, you see the skyline with the Lebuïnuskerk. The medieval layout is remarkably intact: the Bergkwartier around the Bergkerk was restored on a large scale from the 1960s instead of being demolished. On the 1850 map the town is still compact; compare with today to see that growth went mainly east while the river side stayed open.",
+        "zh": "老城位於艾瑟爾河較高的東岸；從對岸的德沃普(De Worp)望去，可以看見以萊布伊努斯教堂為中心的天際線。中世紀格局保存得相當完整：貝格教堂周邊的貝格街區(Bergkwartier)自1960年代起大規模修復，而非拆除。在1850年的地圖上城市仍很緊湊；與今日對照，可見城市主要向東擴張，河岸一側則保持開闊。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1850 vs. nu (vergelijk)",
+            "en": "1850 vs today (compare)",
+            "zh": "1850年 vs 今日（對照）"
+          },
+          "year": 1850,
+          "lat": 52.2525,
+          "lng": 6.156,
+          "z": 16,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1950: groei naar het oosten",
+            "en": "1950: growth to the east",
+            "zh": "1950年：向東擴張"
+          },
+          "year": 1950,
+          "lat": 52.2535,
+          "lng": 6.17,
+          "z": 14,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "denbosch-vesting-binnendieze",
+      "city": "denbosch",
+      "when": 1629,
+      "landmarks": [
+        "denbosch-sint-jan"
+      ],
+      "title": {
+        "nl": "'s-Hertogenbosch: vesting, Bossche Broek en Binnendieze",
+        "en": "'s-Hertogenbosch: fortress, Bossche Broek and Binnendieze",
+        "zh": "斯海爾托亨博斯：要塞、博斯低地與內迪澤河"
+      },
+      "lede": {
+        "nl": "Eeuwenlang beschermde water de stad: de laaggelegen Bossche Broek kon onder water worden gezet. Pas in 1629 nam Frederik Hendrik de stad na een lang beleg in.",
+        "en": "For centuries water protected the town: the low-lying Bossche Broek could be flooded. Only in 1629 did Frederick Henry take the city after a long siege.",
+        "zh": "數百年來，水是這座城市的屏障：地勢低窪的博斯低地(Bossche Broek)可以引水淹沒。直到1629年，腓特烈·亨德里克才在長期圍城後攻下這座城市。"
+      },
+      "body": {
+        "nl": "Doordat de stad lang vesting bleef, is de Bossche Broek ten zuiden van de binnenstad tot vandaag onbebouwd — op de kaarten van 1850 en nu ligt het groene gebied vrijwel even groot naast de wallen. Binnen de stad loopt de Binnendieze, een middeleeuws stelsel van waterlopen dat deels onder huizen door stroomt; een deel werd in de 20e eeuw overkluisd of gedempt en later weer gerestaureerd. De Sint-Jan torent boven alles uit.",
+        "en": "Because the town long remained a fortress, the Bossche Broek south of the centre is still unbuilt today — on the 1850 map and today the green area lies beside the ramparts at almost the same size. Inside the town runs the Binnendieze, a medieval network of watercourses that partly flows underneath houses; parts were covered or filled in during the 20th century and later restored. St John's Cathedral rises above it all.",
+        "zh": "由於城市長期維持要塞地位，城南的博斯低地至今仍未開發——在1850年與今日的地圖上，這片綠地幾乎以相同大小緊鄰城牆。城內則有內迪澤河(Binnendieze)，一套部分從房屋底下穿流而過的中世紀水道系統；20世紀時部分被加蓋或填平，後來又重新修復。聖若望主教座堂高聳於一切之上。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1850 vs. nu: Bossche Broek (vergelijk)",
+            "en": "1850 vs today: Bossche Broek (compare)",
+            "zh": "1850年 vs 今日：博斯低地（對照）"
+          },
+          "year": 1850,
+          "lat": 51.682,
+          "lng": 5.305,
+          "z": 14,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1900: binnenstad en Sint-Jan",
+            "en": "1900: old town and St John's",
+            "zh": "1900年：老城與聖若望座堂"
+          },
+          "year": 1900,
+          "lat": 51.689,
+          "lng": 5.306,
+          "z": 16,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "leeuwarden-terpen-singels",
+      "city": "leeuwarden",
+      "when": 1435,
+      "landmarks": [
+        "leeuwarden-oldehove"
+      ],
+      "title": {
+        "nl": "Leeuwarden: van terpen aan de Middelzee tot stad binnen de singels",
+        "en": "Leeuwarden: from mounds on the Middelzee to a town within its moats",
+        "zh": "呂伐登：從中海畔的土丘到護城河內的城市"
+      },
+      "lede": {
+        "nl": "Leeuwarden groeide uit enkele terpen aan de inmiddels verlande Middelzee en kreeg in 1435 stadsrechten. De stervormige singel rond de binnenstad is op elke kaart terug te vinden.",
+        "en": "Leeuwarden grew out of several dwelling mounds (terpen) on the now silted-up Middelzee and received city rights in 1435. The star-shaped moat around the centre can be found on every map.",
+        "zh": "呂伐登由已淤積的中海(Middelzee)畔數座居住土丘(terp)發展而來，1435年獲得城市權。環繞市中心的星形護城河，在每一張地圖上都找得到。"
+      },
+      "body": {
+        "nl": "De Oldehove staat op de oudste terp; de scheve toren werd in 1532/33 onvoltooid achtergelaten. De Middelzee was toen al grotendeels dichtgeslibd en ingepolderd. Op de kaart van 1850 ligt de stad nog binnen de singels; in de 20e eeuw groeide ze in alle richtingen. In 2018 was Leeuwarden, samen met Valletta, Culturele Hoofdstad van Europa. Vergelijk 1850 met nu en zoek de Oldehove in het noordwesten van de binnenstad.",
+        "en": "The Oldehove stands on the oldest mound; the leaning tower was left unfinished in 1532/33. By then the Middelzee had largely silted up and been reclaimed. On the 1850 map the town still lies within its moats; in the 20th century it grew in every direction. In 2018 Leeuwarden was, together with Valletta, European Capital of Culture. Compare 1850 with today and find the Oldehove in the north-west of the centre.",
+        "zh": "奧德霍夫塔(Oldehove)立於最古老的土丘上；這座斜塔於1532/33年停工、從未完成。那時中海大多已淤積並圍墾成陸。在1850年的地圖上城市仍在護城河內；20世紀時則向四面八方擴張。2018年，呂伐登與瓦勒他(Valletta)並列歐洲文化之都。對照1850年與今日，在市中心西北角找找奧德霍夫塔。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1850 vs. nu (vergelijk)",
+            "en": "1850 vs today (compare)",
+            "zh": "1850年 vs 今日（對照）"
+          },
+          "year": 1850,
+          "lat": 53.2015,
+          "lng": 5.794,
+          "z": 15,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1950: groei buiten de singels",
+            "en": "1950: growth beyond the moats",
+            "zh": "1950年：越出護城河"
+          },
+          "year": 1950,
+          "lat": 53.2,
+          "lng": 5.798,
+          "z": 13,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "utrecht-dom-1674",
+      "city": "utrecht",
+      "when": 1674,
+      "on": "08-01",
+      "landmarks": [],
+      "title": {
+        "nl": "Utrecht 1674: de storm die de Dom doormidden brak",
+        "en": "Utrecht 1674: the storm that broke the Dom in two",
+        "zh": "烏特勒支1674：把主教座堂一分為二的風暴"
+      },
+      "lede": {
+        "nl": "Op 1 augustus 1674 stortte tijdens een zware storm het schip van de Utrechtse Domkerk in. Sindsdien staan de Domtoren en het koor los van elkaar, met het Domplein ertussen.",
+        "en": "On 1 August 1674 a violent storm brought down the nave of Utrecht's Dom church. Ever since, the Dom tower and the choir have stood apart, with the Domplein in between.",
+        "zh": "1674年8月1日，一場猛烈風暴吹垮了烏特勒支主教座堂(Domkerk)的中殿。從此主教座堂鐘塔與詩班席分立兩端，中間成了主教座堂廣場(Domplein)。"
+      },
+      "body": {
+        "nl": "De Domtoren (1321–1382, ruim 112 meter) is de hoogste kerktoren van Nederland. Het ingestorte schip werd nooit herbouwd: het puin bleef ruim anderhalve eeuw liggen en werd pas in 1826 opgeruimd, waarna het Domplein ontstond. In de bestrating is de plattegrond van het verdwenen schip aangegeven. Op de kaart van 1850 ligt het plein er al; vergelijk met nu en zie hoe toren en kerk als twee losse gebouwen in het stratenpatroon staan.",
+        "en": "The Dom tower (1321–1382, just over 112 metres) is the tallest church tower in the Netherlands. The collapsed nave was never rebuilt: the rubble lay for over a century and a half and was only cleared in 1826, creating the Domplein. The outline of the vanished nave is marked in the paving. The square is already there on the 1850 map; compare with today and see how tower and church sit in the street pattern as two separate buildings.",
+        "zh": "主教座堂鐘塔(1321–1382年，高約112公尺)是荷蘭最高的教堂塔。倒塌的中殿從未重建：瓦礫堆放了一個半世紀以上，直到1826年才清除，主教座堂廣場由此誕生。廣場鋪面上標示著消失中殿的平面輪廓。1850年的地圖上廣場已經存在；與今日對照，可以看到鐘塔與教堂在街道紋理中是兩棟分開的建築。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1850 vs. nu (vergelijk)",
+            "en": "1850 vs today (compare)",
+            "zh": "1850年 vs 今日（對照）"
+          },
+          "year": 1850,
+          "lat": 52.0907,
+          "lng": 5.1217,
+          "z": 17,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1815: de binnenstad binnen de singel",
+            "en": "1815: the centre within the moat",
+            "zh": "1815年：護城河內的舊城"
+          },
+          "year": 1815,
+          "lat": 52.0905,
+          "lng": 5.12,
+          "z": 15,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "rotterdam-kop-van-zuid",
+      "city": "rotterdam",
+      "when": 1901,
+      "landmarks": [
+        "rotterdam-witte-huis"
+      ],
+      "title": {
+        "nl": "Rotterdam: van emigratiehaven tot Kop van Zuid",
+        "en": "Rotterdam: from emigrant port to Kop van Zuid",
+        "zh": "鹿特丹：從移民港到南岬區(Kop van Zuid)"
+      },
+      "lede": {
+        "nl": "Op de Wilhelminapier vertrokken de schepen van de Holland-Amerika Lijn naar New York. Na het vertrek van haven en rederij werd de zuidoever vanaf de jaren 1990 een nieuw stadsdeel, met de Erasmusbrug (1996) als verbinding.",
+        "en": "From the Wilhelminapier the Holland America Line's ships sailed for New York. Once the port and the shipping line had moved on, the south bank became a new city district from the 1990s, linked by the Erasmus Bridge (1996).",
+        "zh": "荷美航運(Holland-Amerika Lijn)的船隻從威廉明娜碼頭(Wilhelminapier)啟航前往紐約。港口與航運公司遷離後，南岸自1990年代起成為新的城區，以伊拉斯謨斯橋(1996年)與市中心相連。"
+      },
+      "body": {
+        "nl": "Het hoofdkantoor van de Holland-Amerika Lijn op de kop van de pier dateert van 1901; honderdduizenden landverhuizers vertrokken hier naar Amerika. Toen de passagiersvaart verdween en de havenactiviteit westwaarts trok, raakten de pieren in onbruik. Het oude kantoor werd in 1993 Hotel New York; in 1996 opende de Erasmusbrug van Ben van Berkel, waarna de Kop van Zuid met kantoren, woontorens en cultuur verrees. Vergelijk 1925 — pieren vol loodsen en spoor — met nu, en kijk over de Maas naar het Witte Huis aan de Oude Haven.",
+        "en": "The Holland America Line headquarters at the tip of the pier dates from 1901; hundreds of thousands of emigrants left here for America. When passenger shipping faded and port activity moved west, the piers fell out of use. The old office became Hotel New York in 1993; in 1996 Ben van Berkel's Erasmus Bridge opened, after which Kop van Zuid rose with offices, residential towers and culture. Compare 1925 — piers full of sheds and rail — with today, and look across the Maas to the Witte Huis on the Oude Haven.",
+        "zh": "碼頭尖端的荷美航運總部建於1901年；數十萬移民從這裡出發前往美洲。客運航線式微、港口活動西移之後，碼頭逐漸荒廢。舊辦公樓在1993年改為紐約飯店(Hotel New York)；1996年班・范貝克(Ben van Berkel)設計的伊拉斯謨斯橋通車，南岬區隨之長出辦公樓、住宅塔樓與文化設施。對照1925年——滿是倉庫與鐵軌的碼頭——與今日，再隔著馬斯河望向老港(Oude Haven)旁的白屋(Witte Huis)。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1925 vs. nu (vergelijk)",
+            "en": "1925 vs today (compare)",
+            "zh": "1925年 vs 今日（對照）"
+          },
+          "year": 1925,
+          "lat": 51.9065,
+          "lng": 4.4865,
+          "z": 15,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1975: de pieren in verval",
+            "en": "1975: the piers in decline",
+            "zh": "1975年：沒落中的碼頭"
+          },
+          "year": 1975,
+          "lat": 51.906,
+          "lng": 4.49,
+          "z": 14,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "amsterdam-grachtengordel",
+      "city": "amsterdam",
+      "when": 1613,
+      "landmarks": [
+        "amsterdam-tuschinski"
+      ],
+      "title": {
+        "nl": "Amsterdam: de grachtengordel van 1613",
+        "en": "Amsterdam: the canal ring of 1613",
+        "zh": "阿姆斯特丹：1613年的運河帶"
+      },
+      "lede": {
+        "nl": "In 1613 begon Amsterdam aan zijn grote stadsuitleg: Herengracht, Keizersgracht en Prinsengracht in halve cirkels rond de middeleeuwse stad. Twee eeuwen later lag de stad nog altijd binnen de Singelgracht — dat is precies wat de kaart van 1815 laat zien.",
+        "en": "In 1613 Amsterdam began its great extension: the Herengracht, Keizersgracht and Prinsengracht in half-rings around the medieval town. Two centuries later the city still lay within the Singelgracht — exactly what the 1815 map shows.",
+        "zh": "1613年，阿姆斯特丹展開大規模擴城：紳士運河(Herengracht)、皇帝運河(Keizersgracht)與王子運河(Prinsengracht)以半環形包圍中世紀老城。兩個世紀後，城市仍完全位於辛厄爾外環運河(Singelgracht)之內——1815年的地圖正好呈現這個狀態。"
+      },
+      "body": {
+        "nl": "De uitleg verliep in twee fasen: eerst het westelijke deel vanaf de Brouwersgracht, vanaf de jaren 1660 de verlenging naar de Amstel en verder oostwaarts. Tegelijk werd de Jordaan aangelegd voor werkplaatsen en woningen van ambachtslieden. Buiten de Singelgracht lagen tot ver in de negentiende eeuw vooral weilanden en molens; pas daarna groeiden De Pijp en Oud-West. Sinds 2010 staat de zeventiende-eeuwse grachtengordel binnen de Singelgracht op de Werelderfgoedlijst van UNESCO. Vergelijk 1815 met nu, en zie in 1900 hoe de stad over haar oude grens heen springt.",
+        "en": "The extension came in two phases: first the western part from the Brouwersgracht, then from the 1660s the continuation to the Amstel and further east. At the same time the Jordaan was laid out for workshops and artisans' housing. Outside the Singelgracht lay mostly meadows and windmills until well into the nineteenth century; only then did De Pijp and Oud-West grow. Since 2010 the seventeenth-century canal ring inside the Singelgracht has been a UNESCO World Heritage Site. Compare 1815 with today, and see in 1900 how the city leaps over its old boundary.",
+        "zh": "擴城分兩期進行：先是從布勞沃斯運河(Brouwersgracht)起的西段，1660年代起再延伸至阿姆斯特爾河(Amstel)並繼續向東。同一時期也規劃了約旦區(Jordaan)，作為工坊與工匠住宅區。辛厄爾外環運河之外，直到十九世紀中後期仍以牧草地和風車為主；之後才長出德派普(De Pijp)與舊西區(Oud-West)。2010年起，辛厄爾外環運河以內的十七世紀運河帶列入聯合國教科文組織世界遺產。對照1815年與今日，再看1900年城市如何越過舊有邊界。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1815 vs. nu (vergelijk)",
+            "en": "1815 vs today (compare)",
+            "zh": "1815年 vs 今日（對照）"
+          },
+          "year": 1815,
+          "lat": 52.3695,
+          "lng": 4.887,
+          "z": 15,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1900: de stad buiten de Singelgracht",
+            "en": "1900: the city beyond the Singelgracht",
+            "zh": "1900年：越出辛厄爾外環運河"
+          },
+          "year": 1900,
+          "lat": 52.365,
+          "lng": 4.89,
+          "z": 14,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "denhaag-binnenhof",
+      "city": "denhaag",
+      "when": 1280,
+      "when_approx": true,
+      "landmarks": [
+        "denhaag-mauritshuis"
+      ],
+      "title": {
+        "nl": "Den Haag: het Binnenhof aan de Hofvijver",
+        "en": "The Hague: the Binnenhof on the Hofvijver",
+        "zh": "海牙：宮廷池畔的內庭(Binnenhof)"
+      },
+      "lede": {
+        "nl": "Den Haag groeide rond het hof van de graven van Holland, niet rond een stadsmuur. Het Binnenhof met de dertiende-eeuwse Ridderzaal werd het politieke centrum van het land — terwijl de plaats zelf pas in 1806 stadsrechten kreeg.",
+        "en": "The Hague grew around the court of the Counts of Holland, not around a town wall. The Binnenhof with its thirteenth-century Ridderzaal became the country's political centre — while the place itself only received city rights in 1806.",
+        "zh": "海牙是圍繞荷蘭伯爵的宮廷發展起來的，而不是圍繞城牆。擁有十三世紀騎士廳(Ridderzaal)的內庭成為全國政治中心——而這個地方本身直到1806年才取得城市權。"
+      },
+      "body": {
+        "nl": "De graven van Holland bouwden hier in de dertiende eeuw een residentie; de Ridderzaal dateert uit de tijd van graaf Floris V. Sinds het einde van de zestiende eeuw vergaderen de Staten-Generaal op het Binnenhof. Omdat Den Haag lang een 'dorp' zonder stadsmuur bleef, kon het vrij uitgroeien; op de kaart van 1815 ligt het hof met de Hofvijver en het Mauritshuis als een compact hart in een open stadsplattegrond. Lodewijk Napoleon verleende in 1806 stadsrechten. Sinds 2021 wordt het complex grondig gerenoveerd en zit het parlement tijdelijk elders. Vergelijk 1815 met nu en zie in 1900 hoe de stad rond het hof is gegroeid.",
+        "en": "The Counts of Holland built a residence here in the thirteenth century; the Ridderzaal dates from the time of Count Floris V. Since the late sixteenth century the States General have met at the Binnenhof. Because The Hague long remained a 'village' without a town wall, it could grow freely; on the 1815 map the court with the Hofvijver and the Mauritshuis lies as a compact heart within an open street plan. Louis Napoleon granted city rights in 1806. Since 2021 the complex has been undergoing a major renovation and parliament sits elsewhere for the time being. Compare 1815 with today and see in 1900 how the city has grown around the court.",
+        "zh": "荷蘭伯爵於十三世紀在此建造居所；騎士廳建於弗洛里斯五世(Floris V)伯爵時期。自十六世紀末起，國會(Staten-Generaal)便在內庭開會。由於海牙長期是沒有城牆的「村莊」，得以自由擴張；在1815年的地圖上，宮廷連同宮廷池(Hofvijver)與莫瑞泰斯皇家美術館(Mauritshuis)構成一個緊湊的核心，周圍是開放的街道格局。路易・拿破崙(Lodewijk Napoleon)於1806年授予城市權。自2021年起整個建築群進行大規模修繕，國會暫時遷往他處辦公。對照1815年與今日，再看1900年城市如何圍繞宮廷成長。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1815 vs. nu (vergelijk)",
+            "en": "1815 vs today (compare)",
+            "zh": "1815年 vs 今日（對照）"
+          },
+          "year": 1815,
+          "lat": 52.0798,
+          "lng": 4.3128,
+          "z": 17,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1900: de stad rond het hof",
+            "en": "1900: the city around the court",
+            "zh": "1900年：圍繞宮廷的城市"
+          },
+          "year": 1900,
+          "lat": 52.08,
+          "lng": 4.31,
+          "z": 15,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "groningen-grote-markt-1945",
+      "city": "groningen",
+      "when": 1945,
+      "on": "04-13/04-16",
+      "landmarks": [
+        "groningen-der-aa-kerk"
+      ],
+      "title": {
+        "nl": "Groningen: de Grote Markt na april 1945",
+        "en": "Groningen: the Grote Markt after April 1945",
+        "zh": "格羅寧根：1945年4月之後的大市集廣場"
+      },
+      "lede": {
+        "nl": "Bij de bevrijding van Groningen, van 13 tot 16 april 1945, gingen grote delen van de noord- en oostwand van de Grote Markt in vlammen op. De Martinitoren bleef staan; de markt werd na de oorlog opnieuw — en ruimer — opgebouwd.",
+        "en": "During the liberation of Groningen, from 13 to 16 April 1945, large parts of the north and east sides of the Grote Markt went up in flames. The Martinitoren survived; after the war the square was rebuilt — and enlarged.",
+        "zh": "1945年4月13日至16日格羅寧根解放戰役期間，大市集廣場(Grote Markt)北側與東側的大片建築陷入火海。馬丁尼塔(Martinitoren)倖存；戰後廣場重建，且比以前更寬闊。"
+      },
+      "body": {
+        "nl": "Canadese troepen bevrijdden de stad na enkele dagen straatgevechten. De branden verwoestten de historische gevels rond de markt; in de wederopbouw werd het plein vergroot en kregen de wanden nieuwe, sobere gebouwen. Decennia later kwam de oostzijde opnieuw in beweging, met onder meer het Forum (2019). Vergelijk 1925 — de dicht bebouwde marktwanden — met nu, en zie op de kaart van 1950 de open ruimte van de wederopbouw. Op loopafstand staat de Der Aa-kerk.",
+        "en": "Canadian troops liberated the city after several days of street fighting. The fires destroyed the historic façades around the square; in the reconstruction the square was enlarged and its sides received new, sober buildings. Decades later the east side changed again, with the Forum (2019) among others. Compare 1925 — the densely built market sides — with today, and see the open space of reconstruction on the 1950 map. The Der Aa-kerk is a short walk away.",
+        "zh": "加拿大部隊經過數日巷戰後解放了這座城市。大火摧毀了廣場周邊的歷史立面；重建時廣場被擴大，四周換上樸素的新建築。數十年後東側再度改造，包括2019年啟用的Forum。對照1925年——建築密集的廣場周邊——與今日，再看1950年地圖上重建時期的開闊空間。亞教堂(Der Aa-kerk)就在步行可達之處。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1925 vs. nu (vergelijk)",
+            "en": "1925 vs today (compare)",
+            "zh": "1925年 vs 今日（對照）"
+          },
+          "year": 1925,
+          "lat": 53.2192,
+          "lng": 6.5677,
+          "z": 17,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1950: de wederopbouw",
+            "en": "1950: reconstruction",
+            "zh": "1950年：戰後重建"
+          },
+          "year": 1950,
+          "lat": 53.2192,
+          "lng": 6.5677,
+          "z": 16,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "maastricht-ceramique",
+      "city": "maastricht",
+      "when": 1995,
+      "landmarks": [
+        "maastricht-sint-servaasbasiliek"
+      ],
+      "title": {
+        "nl": "Maastricht: van aardewerkfabriek tot Céramique",
+        "en": "Maastricht: from pottery works to Céramique",
+        "zh": "馬斯垂克：從陶瓷工廠到Céramique新區"
+      },
+      "lede": {
+        "nl": "Op de oostoever van de Maas, in Wyck, stond ruim een eeuw lang de aardewerkfabriek Société Céramique. Toen de fabriek vertrok, werd het terrein vanaf eind jaren 1980 een nieuw stadsdeel — met het Bonnefantenmuseum van Aldo Rossi (1995) als baken.",
+        "en": "On the east bank of the Maas, in Wyck, the Société Céramique pottery works stood for more than a century. When the factory left, the site became a new district from the late 1980s — with Aldo Rossi's Bonnefanten Museum (1995) as its landmark.",
+        "zh": "在馬斯河東岸的韋克(Wyck)區，Société Céramique陶瓷工廠矗立了一個多世紀。工廠遷離後，這片土地自1980年代末起成為新的城區——以阿爾多・羅西(Aldo Rossi)設計的博內凡登美術館(Bonnefantenmuseum, 1995年)為地標。"
+      },
+      "body": {
+        "nl": "Maastricht was in de negentiende eeuw een vroege industriestad: aardewerk, glas en papier werden langs de Maas gemaakt. Het Céramique-terrein werd na de sluiting van de fabriek herontwikkeld naar een masterplan van Jo Coenen, met woningen, de openbare bibliotheek en het museum aan de rivier. Aan de overkant verbindt de dertiende-eeuwse Sint-Servaasbrug Wyck met de oude binnenstad rond de Sint-Servaasbasiliek. Vergelijk 1900 — fabriekshallen aan de oever — met nu, en zie in 1975 het terrein vlak voor de omvorming.",
+        "en": "In the nineteenth century Maastricht was an early industrial town: pottery, glass and paper were made along the Maas. After the factory closed, the Céramique site was redeveloped to a master plan by Jo Coenen, with housing, the public library and the museum on the river. Across the water the thirteenth-century Sint-Servaasbrug links Wyck to the old centre around the Basilica of Saint Servatius. Compare 1900 — factory halls on the bank — with today, and see the site in 1975 just before its transformation.",
+        "zh": "十九世紀的馬斯垂克是早期的工業城市：沿著馬斯河生產陶瓷、玻璃與紙張。工廠關閉後，Céramique基地依照喬・科能(Jo Coenen)的總體規劃重新開發，沿河配置住宅、公共圖書館與美術館。河對岸，十三世紀的聖瑟法斯橋(Sint-Servaasbrug)連接韋克區與聖瑟法斯聖殿周圍的老城。對照1900年——河岸上的廠房——與今日，再看1975年改造前夕的基地。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "1900 vs. nu (vergelijk)",
+            "en": "1900 vs today (compare)",
+            "zh": "1900年 vs 今日（對照）"
+          },
+          "year": 1900,
+          "lat": 50.8455,
+          "lng": 5.7005,
+          "z": 16,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "1975: vlak voor de omvorming",
+            "en": "1975: just before the transformation",
+            "zh": "1975年：改造前夕"
+          },
+          "year": 1975,
+          "lat": 50.846,
+          "lng": 5.699,
+          "z": 15,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "delft-vermeer-oostpoort",
+      "city": "delft",
+      "when": 1660,
+      "when_approx": true,
+      "landmarks": [
+        "delft-nieuwe-kerk"
+      ],
+      "title": {
+        "nl": "Delft: het Gezicht van Vermeer, de Oostpoort en het spoor",
+        "en": "Delft: Vermeer's view, the Oostpoort and the railway",
+        "zh": "台夫特：維梅爾的〈台夫特一景〉、東城門與鐵道"
+      },
+      "lede": {
+        "nl": "Rond 1660–1661 schilderde Johannes Vermeer zijn Gezicht op Delft: de stad gezien over de Kolk, met de Schiedamse en de Rotterdamse Poort en de zonbeschenen toren van de Nieuwe Kerk. Van de acht Delftse stadspoorten staat vandaag alleen de Oostpoort nog overeind.",
+        "en": "Around 1660–1661 Johannes Vermeer painted his View of Delft: the town seen across the Kolk harbour, with the Schiedam and Rotterdam gates and the sunlit tower of the Nieuwe Kerk. Of Delft's eight town gates, only the Oostpoort still stands today.",
+        "zh": "約1660–1661年，維梅爾畫下〈台夫特一景〉：隔著南端的科爾克(Kolk)港灣眺望城市，畫中有斯希丹門、鹿特丹門，以及陽光照亮的新教堂塔樓。台夫特原有八座城門，今天只剩東城門(Oostpoort)仍然矗立。"
+      },
+      "body": {
+        "nl": "De poorten in het schilderij zijn verdwenen: rond 1840 werden de Delftse stadspoorten afgebroken. Alleen de Oostpoort, met haar land- en waterpoort in een uithoek van de stad, bleef gespaard; haar torens waren in 1519 verhoogd. In 1847 kreeg Delft een station aan de spoorlijn tussen Den Haag en Rotterdam, vlak langs de zuidwestkant van de oude stad. Ruim anderhalve eeuw liep het spoor bovengronds en later over een viaduct; sinds 2015 rijden de treinen door een tunnel en is de Spoorzone opnieuw ingericht. Vergelijk 1850 met vandaag rond de Kolk en het station, en zoek daarna de Oostpoort aan de oostkant van de binnenstad.",
+        "en": "The gates in the painting have gone: around 1840 Delft's town gates were demolished. Only the Oostpoort, with its land gate and water gate in a corner of the town, was spared; its towers had been raised in 1519. In 1847 Delft got a station on the railway between The Hague and Rotterdam, right along the south-west side of the old town. For more than a century and a half the line ran at ground level and later on a viaduct; since 2015 the trains run through a tunnel and the Spoorzone has been redesigned. Compare 1850 with today around the Kolk and the station, then find the Oostpoort on the east side of the inner city.",
+        "zh": "畫中的城門如今都已消失：約1840年，台夫特的城門陸續拆除，只有位於城市一隅、由陸門與水門組成的東城門得以保留；它的塔樓曾在1519年加高。1847年，台夫特在海牙—鹿特丹鐵路上設站，緊貼舊城西南側。一個半世紀以來鐵道一直在地面、後來改走高架；2015年起列車改走地下隧道，鐵道沿線(Spoorzone)也重新規劃。對照1850年與今日的科爾克港灣與車站一帶，再到內城東側找找東城門。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1850 vs. nu: Kolk en station (vergelijk)",
+            "en": "c. 1850 vs today: Kolk and station (compare)",
+            "zh": "約1850年 vs 今日：科爾克港灣與車站（對照）"
+          },
+          "year": 1850,
+          "lat": 52.0065,
+          "lng": 4.3605,
+          "z": 15,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1900: de Oostpoort",
+            "en": "c. 1900: the Oostpoort",
+            "zh": "約1900年：東城門"
+          },
+          "year": 1900,
+          "lat": 52.0077,
+          "lng": 4.3672,
+          "z": 17,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "haarlem-spoorweg-1839",
+      "city": "haarlem",
+      "when": 1839,
+      "on": "09-20",
+      "landmarks": [
+        "haarlem-stadhuis"
+      ],
+      "title": {
+        "nl": "Haarlem 1839: de eerste spoorlijn van Nederland",
+        "en": "Haarlem 1839: the first railway in the Netherlands",
+        "zh": "哈倫1839：荷蘭第一條鐵路"
+      },
+      "lede": {
+        "nl": "Op 20 september 1839 reed de eerste trein van Nederland van Amsterdam naar Haarlem. De lijn kwam aan de noordkant van de oude stad binnen, op loopafstand van de Grote Markt met de Sint-Bavokerk en het stadhuis.",
+        "en": "On 20 September 1839 the first train in the Netherlands ran from Amsterdam to Haarlem. The line entered on the north side of the old town, a short walk from the Grote Markt with the Sint-Bavokerk and the town hall.",
+        "zh": "1839年9月20日，荷蘭第一列火車從阿姆斯特丹開到哈倫。鐵道從舊城北側進城，距離有聖巴弗教堂與市政廳的大市集廣場(Grote Markt)步行不遠。"
+      },
+      "body": {
+        "nl": "De lijn werd later doorgetrokken naar Leiden, Den Haag en Rotterdam — de Oude Lijn. Het huidige stationsgebouw van Haarlem, een rijksmonument in art-nouveaustijl, dateert van 1908. Op de kaart van rond 1850 zie je hoe het spoor de stad net buiten de singels raakt, terwijl de binnenstad nog binnen haar grachten ligt; rond 1900 is de stad al buiten de singels aan het groeien. Vergelijk met vandaag: het stratenpatroon rond de Grote Markt is nauwelijks veranderd, maar de stad is aan alle kanten om het spoor heen gegroeid.",
+        "en": "The line was later extended to Leiden, The Hague and Rotterdam — the Oude Lijn. Haarlem's present station building, a national monument in Art Nouveau style, dates from 1908. On the c. 1850 map you can see the railway touching the town just outside its moats while the inner city still lies within its canals; by c. 1900 the town is already growing beyond its moats. Compare with today: the street pattern around the Grote Markt has hardly changed, but the town has grown around the railway on every side.",
+        "zh": "這條鐵路後來延伸到萊登、海牙與鹿特丹，也就是所謂的「老線」(Oude Lijn)。現在的哈倫車站建於1908年，是新藝術風格的國家級古蹟。在約1850年的地圖上，可以看到鐵道剛好擦過城壕外緣，內城仍被運河環繞；到了約1900年，城市已開始越過城壕向外擴張。對照今日：大市集廣場周邊的街道紋理幾乎沒變，城市卻已從四面八方把鐵道包了進來。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1850 vs. nu: Grote Markt en spoor (vergelijk)",
+            "en": "c. 1850 vs today: Grote Markt and railway (compare)",
+            "zh": "約1850年 vs 今日：大市集廣場與鐵道（對照）"
+          },
+          "year": 1850,
+          "lat": 52.3845,
+          "lng": 4.637,
+          "z": 15,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1900: groei buiten de singels",
+            "en": "c. 1900: growth beyond the moats",
+            "zh": "約1900年：越過城壕的擴張"
+          },
+          "year": 1900,
+          "lat": 52.3874,
+          "lng": 4.6383,
+          "z": 15,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "nijmegen-spiegelwaal",
+      "city": "nijmegen",
+      "when": 2016,
+      "landmarks": [],
+      "title": {
+        "nl": "Nijmegen: ruimte voor de Waal bij Lent (2016)",
+        "en": "Nijmegen: room for the Waal at Lent (2016)",
+        "zh": "奈梅亨：在倫特還地於瓦爾河（2016）"
+      },
+      "lede": {
+        "nl": "Bij Nijmegen maakt de Waal een scherpe bocht en wordt de rivier smal — een flessenhals bij hoogwater. In het programma Ruimte voor de Rivier werd de dijk bij Lent ongeveer 350 meter landinwaarts verlegd en een nevengeul gegraven: de Spiegelwaal, klaar in 2016.",
+        "en": "At Nijmegen the Waal makes a sharp bend and the river narrows — a bottleneck at high water. Under the Room for the River programme the dike at Lent was moved about 350 metres inland and a side channel was dug: the Spiegelwaal, completed in 2016.",
+        "zh": "瓦爾河在奈梅亨急轉彎、河道收窄，洪水時成為瓶頸。在「還地於河」(Ruimte voor de Rivier)計畫下，倫特(Lent)一側的堤防向內陸後退約350公尺，並挖出一條副河道——2016年完工的「鏡瓦爾」(Spiegelwaal)。"
+      },
+      "body": {
+        "nl": "Tussen de oude rivier en de nieuwe geul ontstond het eiland Veur-Lent, met nieuwe bruggen en een stadspark aan het water. Op de kaart van rond 1950 ligt Lent nog als dorp aan de noordoever, tegenover de stad en de Waalbrug van 1936. Vanaf de jaren negentig groeide Nijmegen over de rivier heen met de nieuwbouwwijk Waalsprong; daardoor moest de extra ruimte voor het water hier worden gevonden in plaats van in leeg polderland. Vergelijk 1950 met vandaag en zoek de nieuwe geul ten noorden van de Waal, en bekijk de kaart van 2000 om te zien hoe smal de rivier hier vóór de werken was.",
+        "en": "Between the old river and the new channel the island of Veur-Lent was formed, with new bridges and a city park on the water. On the c. 1950 map Lent is still a village on the north bank, facing the city and the Waal Bridge of 1936. From the 1990s Nijmegen grew across the river with the new Waalsprong district, so the extra room for the water had to be found here rather than in empty polder land. Compare 1950 with today and find the new channel north of the Waal, then look at the 2000 map to see how narrow the river was here before the works.",
+        "zh": "在舊河道與新河道之間形成了「前倫特島」(Veur-Lent)，島上有新橋與水岸城市公園。約1950年的地圖上，倫特仍是北岸的小村，隔河面對城市與1936年落成的瓦爾大橋。1990年代起，奈梅亨以新市鎮「瓦爾躍進」(Waalsprong)跨河向北擴張，因此給河流的額外空間必須在城市裡找，而不是在空曠的圩田。對照1950年與今日，找找瓦爾河北側的新河道；再看2000年的地圖，便知道工程前這段河道有多窄。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1950 vs. nu: Lent en de Spiegelwaal (vergelijk)",
+            "en": "c. 1950 vs today: Lent and the Spiegelwaal (compare)",
+            "zh": "約1950年 vs 今日：倫特與鏡瓦爾（對照）"
+          },
+          "year": 1950,
+          "lat": 51.856,
+          "lng": 5.862,
+          "z": 14,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 2000: de smalle Waal vóór de werken",
+            "en": "c. 2000: the narrow Waal before the works",
+            "zh": "約2000年：工程前狹窄的瓦爾河"
+          },
+          "year": 2000,
+          "lat": 51.856,
+          "lng": 5.862,
+          "z": 14,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "leiden-ontzet-1574",
+      "city": "leiden",
+      "when": 1574,
+      "on": "10-03",
+      "landmarks": [
+        "leiden-pieterskerk"
+      ],
+      "title": {
+        "nl": "Leiden 1574: het ontzet over ondergelopen land",
+        "en": "Leiden 1574: relief across flooded land",
+        "zh": "萊登1574：越過淹水大地的解圍"
+      },
+      "lede": {
+        "nl": "Van oktober 1573 tot 3 oktober 1574 werd Leiden door Spaanse troepen belegerd, met een korte onderbreking in het voorjaar. Het ontzet kwam over het water: de dijken werden doorgestoken en een vloot van zo'n 320 schepen voer over het ondergelopen land naar de stad.",
+        "en": "From October 1573 to 3 October 1574 Leiden was besieged by Spanish troops, with a short break in spring. Relief came over water: the dikes were breached and a fleet of some 320 vessels sailed across the flooded land to the city.",
+        "zh": "1573年10月至1574年10月3日，萊登遭西班牙軍隊圍城，期間春天曾短暫解除。解圍是從水上來的：堤防被刻意掘開，約320艘船組成的船隊駛過淹水的土地抵達城市。"
+      },
+      "body": {
+        "nl": "Op 3 augustus 1574 gaf Willem van Oranje opdracht de dijken op zestien plaatsen door te steken; de vloot onder Louis de Boisot vertrok op 10 september uit Rotterdam. Pas toen storm en regen het water eind september hoger opstuwden, trokken de belegeraars zich terug; in de nacht van 2 op 3 oktober verlieten zij de laatste schans, de Lammenschans ten zuiden van de stad, en voeren de bevoorradingsschepen Leiden binnen. Als beloning kreeg de stad een universiteit, op 8 februari 1575 ingehuldigd in de Pieterskerk. Elk jaar op 3 oktober viert Leiden het Ontzet. De oudste kaart in de app is van rond 1815, maar de stad ligt dan nog grotendeels binnen dezelfde singels die zij in 1574 verdedigde; vergelijk met vandaag hoe Leiden daar overal buiten gegroeid is. De naam Lammenschans leeft voort in het station aan de zuidkant.",
+        "en": "On 3 August 1574 William of Orange ordered the dikes to be breached at sixteen points; the fleet under Louis de Boisot left Rotterdam on 10 September. Only when storm and rain pushed the water higher at the end of September did the besiegers withdraw; in the night of 2 to 3 October they abandoned the last fort, the Lammenschans south of the town, and the supply boats sailed into Leiden. As a reward the city was given a university, inaugurated in the Pieterskerk on 8 February 1575. Every year on 3 October Leiden celebrates the Relief. The oldest map in the app dates from c. 1815, but the town then still lies largely within the same singels it defended in 1574; compare with today to see how Leiden has grown beyond them on every side. The name Lammenschans lives on in the station on the south side.",
+        "zh": "1574年8月3日，奧蘭治的威廉下令在十六處掘開堤防；路易．德．博伊索(Louis de Boisot)率領的船隊於9月10日從鹿特丹出發。直到9月底風雨把水位推高，圍城軍才撤退；10月2日至3日夜裡，他們放棄了城南最後的據點拉門堡(Lammenschans)，補給船隨即駛入萊登。作為獎賞，萊登獲得一所大學，1575年2月8日在聖彼得教堂(Pieterskerk)舉行成立典禮。每年10月3日，萊登都會慶祝「萊登解圍日」。App裡最早的地圖約為1815年，但當時城市大致仍在1574年守住的那圈環城水道之內；對照今日，可以看到萊登已從四面八方越出城壕。拉門堡這個名字至今仍留在城南的火車站名上。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1815 vs. nu: de stad binnen de singels (vergelijk)",
+            "en": "c. 1815 vs today: the town within its singels (compare)",
+            "zh": "約1815年 vs 今日：環城水道內的城市（對照）"
+          },
+          "year": 1815,
+          "lat": 52.1585,
+          "lng": 4.4905,
+          "z": 15,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1850: het land ten zuiden van de stad, richting Lammenschans",
+            "en": "c. 1850: the land south of the town, towards the Lammenschans",
+            "zh": "約1850年：城南往拉門堡方向的土地"
+          },
+          "year": 1850,
+          "lat": 52.15,
+          "lng": 4.495,
+          "z": 15,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "utrecht-waterlinie",
+      "city": "utrecht",
+      "when": 1815,
+      "landmarks": [],
+      "title": {
+        "nl": "Utrecht en de Nieuwe Hollandse Waterlinie",
+        "en": "Utrecht and the New Dutch Waterline",
+        "zh": "烏特勒支與新荷蘭水防線"
+      },
+      "lede": {
+        "nl": "In 1815 besloot koning Willem I tot een nieuwe waterlinie, verder naar het oosten dan de oude — en dit keer met Utrecht erbinnen. In geval van oorlog zou het land voor de stad onder water worden gezet; een ring van forten bewaakte de plekken waar dat niet kon.",
+        "en": "In 1815 King William I decided on a new waterline, further east than the old one — and this time with Utrecht inside it. In wartime the land in front of the city would be flooded; a ring of forts guarded the places where that was impossible.",
+        "zh": "1815年，國王威廉一世決定興建一條新的水防線，位置比舊線更往東——這一次把烏特勒支包了進來。戰時城市前方的土地會被刻意淹沒；無法淹水的地方，則由一圈要塞把守。"
+      },
+      "body": {
+        "nl": "Ten zuidoosten van de stad lagen eerst lunetten op de Houtense Vlakte; later kwamen grotere forten verder naar buiten, zoals Fort bij Vechten en Fort bij Rijnauwen (1867–1869), met 32 hectare het grootste fort van de linie. De linie was rond 1870 voltooid en werd tot 1945 viermaal onder water gezet: in 1870, 1914–1918, 1939–1940 en 1944–1945. Op de kaart van rond 1850 zie je de lunetten als scherpe vijfhoekjes in het open land; vandaag ligt daar de wijk Lunetten, die naar hen genoemd is, en zijn de forten groene eilanden tussen snelwegen en woonwijken. Sinds 26 juli 2021 staat de Nieuwe Hollandse Waterlinie, samen met de Stelling van Amsterdam, als 'Hollandse Waterlinies' op de Werelderfgoedlijst van UNESCO.",
+        "en": "South-east of the city lay first the lunettes on the Houtense Vlakte; later larger forts were built further out, such as Fort bij Vechten and Fort bij Rijnauwen (1867–1869), at 32 hectares the largest fort of the line. The line was completed around 1870 and was flooded four times up to 1945: in 1870, 1914–1918, 1939–1940 and 1944–1945. On the c. 1850 map the lunettes show up as sharp little pentagons in open country; today the Lunetten district, named after them, stands there, and the forts are green islands between motorways and housing. Since 26 July 2021 the New Dutch Waterline, together with the Defence Line of Amsterdam, has been on UNESCO's World Heritage List as the 'Dutch Water Defence Lines'.",
+        "zh": "城市東南方最早是霍滕斯平原(Houtense Vlakte)上的前哨堡(lunetten)；後來在更外圍興建更大的要塞，例如費赫滕要塞(Fort bij Vechten)與萊瑙文要塞(Fort bij Rijnauwen，1867–1869年)，後者占地32公頃，是整條防線最大的要塞。防線約在1870年完成，到1945年為止共淹水四次：1870、1914–1918、1939–1940與1944–1945年。在約1850年的地圖上，可以看到前哨堡在空曠田野中呈尖銳的小五角形；今天那裡是以它們命名的Lunetten住宅區，而要塞成了高速公路與住宅區之間的綠色小島。2021年7月26日起，新荷蘭水防線與阿姆斯特丹防線一起以「荷蘭水防線」之名列入聯合國教科文組織世界遺產。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1850 vs. nu: lunetten en forten ten zuidoosten van Utrecht (vergelijk)",
+            "en": "c. 1850 vs today: lunettes and forts south-east of Utrecht (compare)",
+            "zh": "約1850年 vs 今日：烏特勒支東南的前哨堡與要塞（對照）"
+          },
+          "year": 1850,
+          "lat": 52.074,
+          "lng": 5.155,
+          "z": 14,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1900: Fort bij Rijnauwen",
+            "en": "c. 1900: Fort bij Rijnauwen",
+            "zh": "約1900年：萊瑙文要塞"
+          },
+          "year": 1900,
+          "lat": 52.075,
+          "lng": 5.1767,
+          "z": 16,
+          "compare": false
+        }
+      ]
+    },
+    {
+      "id": "eindhoven-strijp-s",
+      "city": "eindhoven",
+      "when": 1916,
+      "landmarks": [],
+      "title": {
+        "nl": "Eindhoven Strijp-S: van Philips-fabriek tot stadswijk",
+        "en": "Eindhoven Strijp-S: from Philips works to city district",
+        "zh": "恩荷芬Strijp-S：從飛利浦工廠到城市街區"
+      },
+      "lede": {
+        "nl": "In 1916 liet Anton Philips op het land van Strijp een eerste fabriek bouwen, een glasfabriek voor gloeilampen. Daaromheen groeide in enkele decennia een complete fabrieksstad; sinds 2002 wordt het terrein omgebouwd tot een woon- en werkwijk.",
+        "en": "In 1916 Anton Philips had a first factory built on the land of Strijp, a glassworks for light bulbs. Around it a complete factory town grew within a few decades; since 2002 the site has been turned into a district for living and working.",
+        "zh": "1916年，安東．飛利浦在Strijp的土地上蓋了第一座工廠，一座生產燈泡玻璃的玻璃廠。數十年間，四周長出了一整座工廠城；2002年起，這片廠區被改造成住商混合的城市街區。"
+      },
+      "body": {
+        "nl": "Het Natuurkundig Laboratorium (NatLab) volgde begin jaren 1920, de Hoge Rug-gebouwen voor radio's en later televisies rond 1927–1930, het Klokgebouw in 1928 voor de productie van philite (Philips' bakeliet) en het Ketelhuis in 1929. Op 6 december 1942 bombardeerde de RAF het complex, dat toen radio- en radaronderdelen maakte. In de jaren 1990 trok Philips zich geleidelijk uit Eindhoven terug; in 2002 werd het terrein verkocht aan een samenwerking van gemeente en VolkerWessels, en in 2012 kwamen de eerste vaste bewoners. Op de kaart van rond 1900 is Strijp nog een landelijke gemeente van akkers en verspreide boerderijen ten westen van Eindhoven; vergelijk met vandaag hoe de fabrieksblokken het stratenpatroon hebben vastgelegd waarin nu lofts, ateliers en de Dutch Design Week een plek vinden.",
+        "en": "The Physics Laboratory (NatLab) followed in the early 1920s, the Hoge Rug buildings for radios and later televisions around 1927–1930, the Klokgebouw in 1928 for producing philite (Philips' Bakelite) and the boiler house in 1929. On 6 December 1942 the RAF bombed the complex, which was then making radio and radar parts. In the 1990s Philips gradually withdrew from Eindhoven; in 2002 the site was sold to a partnership of the municipality and VolkerWessels, and in 2012 the first permanent residents moved in. On the c. 1900 map Strijp is still a rural municipality of fields and scattered farms west of Eindhoven; compare with today to see how the factory blocks fixed the street pattern that now holds lofts, studios and Dutch Design Week.",
+        "zh": "物理實驗室(NatLab)於1920年代初落成，生產收音機、戰後生產電視的Hoge Rug廠房建於約1927–1930年，1928年的鐘樓大樓(Klokgebouw)用來生產飛利浦的電木(philite)，鍋爐房則建於1929年。1942年12月6日，英國皇家空軍轟炸了當時生產無線電與雷達零件的廠區。1990年代飛利浦逐步撤出恩荷芬；2002年廠區賣給市政府與VolkerWessels合組的公司，2012年迎來第一批常住居民。在約1900年的地圖上，Strijp還是恩荷芬西邊由田地與零星農舍組成的鄉村自治市；對照今日，可以看到工廠街廓如何定下了街道紋理，如今容納閣樓住宅、工作室與荷蘭設計週。"
+      },
+      "views": [
+        {
+          "label": {
+            "nl": "Rond 1900 vs. nu: van akkers tot Strijp-S (vergelijk)",
+            "en": "c. 1900 vs today: from fields to Strijp-S (compare)",
+            "zh": "約1900年 vs 今日：從田地到Strijp-S（對照）"
+          },
+          "year": 1900,
+          "lat": 51.4483,
+          "lng": 5.4572,
+          "z": 16,
+          "compare": true
+        },
+        {
+          "label": {
+            "nl": "Rond 1950: het Philips-complex op zijn hoogtepunt",
+            "en": "c. 1950: the Philips complex at its height",
+            "zh": "約1950年：鼎盛時期的飛利浦廠區"
+          },
+          "year": 1950,
+          "lat": 51.4483,
+          "lng": 5.4572,
+          "z": 15,
+          "compare": false
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "id": "water",
+      "title": {
+        "nl": "Water en land",
+        "en": "Water and land",
+        "zh": "水與土地"
+      },
+      "intro": {
+        "nl": "Droogmakerijen, overstromingen, rivierfronten en gedempte grachten: hoe Nederlandse steden met water leefden, zichtbaar op twee eeuwen Kadaster-kaarten.",
+        "en": "Reclaimed lakes, floods, river fronts and filled-in canals: how Dutch cities lived with water, visible across two centuries of Kadaster maps.",
+        "zh": "圍墾湖泊、洪水、河岸與被填平的運河：荷蘭城市如何與水共處，在兩個世紀的Kadaster地圖上一覽無遺。"
+      },
+      "stories": [
+        "haarlem-haarlemmermeer",
+        "dordrecht-eiland",
+        "amsterdam-centraal",
+        "utrecht-catharijnesingel",
+        "rotterdam-kop-van-zuid",
+        "denhaag-scheveningen",
+        "deventer-ijsselfront",
+        "denbosch-vesting-binnendieze",
+        "leeuwarden-terpen-singels",
+        "amsterdam-grachtengordel",
+        "nijmegen-spiegelwaal",
+        "leiden-ontzet-1574",
+        "utrecht-waterlinie"
+      ]
+    },
+    {
+      "id": "oorlog",
+      "title": {
+        "nl": "1940–1945: oorlog en wederopbouw",
+        "en": "1940–1945: war and reconstruction",
+        "zh": "1940–1945：戰爭與重建"
+      },
+      "intro": {
+        "nl": "Bombardementen en gevechten veranderden stadscentra in enkele dagen. Vergelijk de kaarten van vóór de oorlog met de wederopgebouwde stad.",
+        "en": "Bombings and battles changed city centres within days. Compare the pre-war maps with the rebuilt city.",
+        "zh": "轟炸與戰役在幾天之內改變了市中心。對照戰前地圖與重建後的城市。"
+      },
+      "stories": [
+        "rotterdam-1940",
+        "middelburg-1940",
+        "nijmegen-1944",
+        "arnhem-1944",
+        "groningen-grote-markt-1945"
+      ]
+    },
+    {
+      "id": "vestingsteden",
+      "title": {
+        "nl": "Vestingsteden, wallen en singels",
+        "en": "Fortress towns, ramparts and moats",
+        "zh": "要塞城市、城牆與護城河"
+      },
+      "intro": {
+        "nl": "Veel stadsplattegronden dragen nog de vorm van hun verdwenen vestingwerken: wallen werden parken, grachten werden singels.",
+        "en": "Many town plans still carry the shape of their vanished fortifications: ramparts became parks, moats became singels.",
+        "zh": "許多城市平面仍保有已消失要塞的輪廓：城牆變成公園，壕溝變成環城水道。"
+      },
+      "stories": [
+        "groningen-vestingwet",
+        "maastricht-vesting",
+        "zwolle-stadsgracht",
+        "denbosch-vesting-binnendieze",
+        "gouda-binnen-de-singels",
+        "leeuwarden-terpen-singels",
+        "utrecht-catharijnesingel",
+        "delft-vermeer-oostpoort",
+        "leiden-ontzet-1574",
+        "utrecht-waterlinie"
+      ]
+    },
+    {
+      "id": "rampen",
+      "title": {
+        "nl": "Rampen en herbouw",
+        "en": "Disasters and rebuilding",
+        "zh": "災難與重建"
+      },
+      "intro": {
+        "nl": "Een storm, een kruitschip, een vloed, een bombardement: momenten die een stadsplattegrond voorgoed veranderden.",
+        "en": "A storm, a gunpowder ship, a flood, a bombing: moments that changed a town plan for good.",
+        "zh": "一場風暴、一艘火藥船、一次洪水、一次轟炸：永久改變城市平面的時刻。"
+      },
+      "stories": [
+        "utrecht-dom-1674",
+        "leiden-buskruitramp",
+        "dordrecht-eiland",
+        "rotterdam-1940",
+        "middelburg-1940",
+        "nijmegen-1944",
+        "arnhem-1944",
+        "groningen-grote-markt-1945"
+      ]
+    },
+    {
+      "id": "stadsplanning",
+      "title": {
+        "nl": "Meten, plannen en uitbreiden",
+        "en": "Measuring, planning and expanding",
+        "zh": "測量、規劃與擴張"
+      },
+      "intro": {
+        "nl": "Van het nulpunt van de Rijksdriehoeksmeting tot Plan Zuid en tuinsteden: hoe Nederland zijn steden opmat en ontwierp.",
+        "en": "From the zero point of the national triangulation to Plan Zuid and garden towns: how the Netherlands measured and designed its cities.",
+        "zh": "從國家三角測量的原點到南區計畫與花園城市：荷蘭如何測量並設計它的城市。"
+      },
+      "stories": [
+        "amersfoort-rd-nulpunt",
+        "amsterdam-plan-zuid",
+        "eindhoven-groot-eindhoven",
+        "hilversum-dudok",
+        "delft-tu-wijk",
+        "denhaag-vredespaleis",
+        "rotterdam-1940",
+        "rotterdam-kop-van-zuid",
+        "amsterdam-grachtengordel",
+        "maastricht-ceramique",
+        "delft-vermeer-oostpoort",
+        "haarlem-spoorweg-1839",
+        "eindhoven-strijp-s"
+      ]
+    }
+  ]
+}

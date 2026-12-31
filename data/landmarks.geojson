@@ -1,0 +1,809 @@
+{
+ "type": "FeatureCollection",
+ "name": "landmarks",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Yunching Wu, Oude-Kaart Wandeling / 荷蘭古地圖散策 (CC-BY 4.0)",
+ "doi": "https://doi.org/10.5281/zenodo.21924251",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.90254,
+     52.37728
+    ]
+   },
+   "properties": {
+    "id": "amsterdam-scheepvaarthuis",
+    "city": "amsterdam",
+    "built": "1913–1916",
+    "style": "amsterdam-school",
+    "name_nl": "Scheepvaarthuis",
+    "name_en": "Scheepvaarthuis",
+    "name_zh": "航運大廈",
+    "architect_nl": "Johan van der Mey",
+    "architect_en": "Johan van der Mey",
+    "address": "Prins Hendrikkade 108–114, Amsterdam",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Scheepvaarthuis",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Scheepvaarthuis",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/amsterdam-scheepvaarthuis.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.86988,
+     52.38548
+    ]
+   },
+   "properties": {
+    "id": "amsterdam-het-schip",
+    "city": "amsterdam",
+    "built": "1917–1920",
+    "style": "amsterdam-school",
+    "name_nl": "Het Schip",
+    "name_en": "Het Schip",
+    "name_zh": "大船",
+    "architect_nl": "Michel de Klerk",
+    "architect_en": "Michel de Klerk",
+    "address": "Spaarndammerplantsoen 140, Amsterdam",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Het_Schip",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Het_Schip",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/amsterdam-het-schip.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.89758,
+     52.35255
+    ]
+   },
+   "properties": {
+    "id": "amsterdam-de-dageraad",
+    "city": "amsterdam",
+    "built": "1919–1922",
+    "style": "amsterdam-school",
+    "name_nl": "De Dageraad",
+    "name_en": "De Dageraad",
+    "name_zh": "黎明公寓",
+    "architect_nl": "Piet Kramer & Michel de Klerk",
+    "architect_en": "Piet Kramer & Michel de Klerk",
+    "address": "P.L. Takstraat / Burgemeester Tellegenstraat, Amsterdam",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/De_Dageraad_(Amsterdam)",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/De_Dageraad",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/amsterdam-de-dageraad.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.89618,
+     52.37363
+    ]
+   },
+   "properties": {
+    "id": "amsterdam-beurs-van-berlage",
+    "city": "amsterdam",
+    "built": "1896–1903",
+    "style": "rationalism",
+    "name_nl": "Beurs van Berlage",
+    "name_en": "Beurs van Berlage",
+    "name_zh": "貝爾拉赫證券交易所",
+    "architect_nl": "H.P. Berlage",
+    "architect_en": "H.P. Berlage",
+    "address": "Damrak 243, Amsterdam",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Beurs_van_Berlage",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Beurs_van_Berlage",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/amsterdam-beurs-van-berlage.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.89803,
+     52.36645
+    ]
+   },
+   "properties": {
+    "id": "amsterdam-tuschinski",
+    "city": "amsterdam",
+    "built": "1918–1921",
+    "style": "amsterdam-school",
+    "name_nl": "Theater Tuschinski",
+    "name_en": "Tuschinski Theater",
+    "name_zh": "土辛斯基劇院",
+    "architect_nl": "H.L. de Jong",
+    "architect_en": "H.L. de Jong",
+    "address": "Reguliersbreestraat 26–28, Amsterdam",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Tuschinski",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Tuschinski_Theatre",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/amsterdam-tuschinski.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.87613,
+     52.38913
+    ]
+   },
+   "properties": {
+    "id": "amsterdam-eigen-haard-zaanstraat",
+    "city": "amsterdam",
+    "built": "1913–1915",
+    "style": "amsterdam-school",
+    "name_nl": "Eigen Haard, Zaanstraat Blok I",
+    "name_en": "Eigen Haard, Zaanstraat Block I",
+    "name_zh": "自有住宅第一街區",
+    "architect_nl": "Michel de Klerk",
+    "architect_en": "Michel de Klerk",
+    "address": "Zaanstraat 1–75, Amsterdam",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Michel_de_Klerk",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Michel_de_Klerk",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/amsterdam-eigen-haard-zaanstraat.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.14372,
+     52.08445
+    ]
+   },
+   "properties": {
+    "id": "utrecht-rietveld-schroderhuis",
+    "city": "utrecht",
+    "built": "1924",
+    "style": "de-stijl",
+    "name_nl": "Rietveld Schröderhuis",
+    "name_en": "Rietveld Schröder House",
+    "name_zh": "里特費爾德-施洛德住宅",
+    "architect_nl": "Gerrit Rietveld",
+    "architect_en": "Gerrit Rietveld",
+    "address": "Prins Hendriklaan 50, Utrecht",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Rietveld_Schröderhuis",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Rietveld_Schröder_House",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/utrecht-rietveld-schroderhuis.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.43428,
+     51.9296
+    ]
+   },
+   "properties": {
+    "id": "rotterdam-van-nelle-fabriek",
+    "city": "rotterdam",
+    "built": "1927–1931",
+    "style": "new-functionalism",
+    "name_nl": "Van Nelle Fabriek",
+    "name_en": "Van Nelle Factory",
+    "name_zh": "范內勒工廠",
+    "architect_nl": "Brinkman & Van der Vlugt",
+    "architect_en": "Brinkman & Van der Vlugt",
+    "address": "Van Nelleweg 1, Rotterdam",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Van_Nellefabriek",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Van_Nelle_Factory",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/rotterdam-van-nelle-fabriek.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.4847,
+     51.9227
+    ]
+   },
+   "properties": {
+    "id": "rotterdam-witte-huis",
+    "city": "rotterdam",
+    "built": "1897–1898",
+    "style": "neo-renaissance",
+    "name_nl": "Witte Huis",
+    "name_en": "Witte Huis",
+    "name_zh": "白屋",
+    "architect_nl": "Willem Molenbroek",
+    "architect_en": "Willem Molenbroek",
+    "address": "Geldersekade 1, Rotterdam",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Witte_Huis_(Rotterdam)",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Witte_Huis",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/rotterdam-witte-huis.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.63545,
+     52.38183
+    ]
+   },
+   "properties": {
+    "id": "haarlem-stadhuis",
+    "city": "haarlem",
+    "built": "1250–1630 (uitbreidingen)",
+    "style": "dutch-renaissance",
+    "name_nl": "Stadhuis van Haarlem",
+    "name_en": "Haarlem Stadhuis",
+    "name_zh": "哈倫市政廳",
+    "architect_nl": "(opeenvolgende uitbreidingen)",
+    "architect_en": "(successive additions)",
+    "address": "Grote Markt 2, Haarlem",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Stadhuis_van_Haarlem",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Haarlem_City_Hall",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/haarlem-stadhuis.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.50611,
+     51.89333
+    ]
+   },
+   "properties": {
+    "id": "rotterdam-kiefhoek",
+    "city": "rotterdam",
+    "built": "1925–1930",
+    "style": "new-functionalism",
+    "name_nl": "Kiefhoek",
+    "name_en": "Kiefhoek",
+    "name_zh": "基夫霍克住宅區",
+    "architect_nl": "J.J.P. Oud",
+    "architect_en": "J.J.P. Oud",
+    "address": "Hordijk, Rotterdam",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Kiefhoek",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Kiefhoek",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/rotterdam-kiefhoek.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.47222,
+     51.91556
+    ]
+   },
+   "properties": {
+    "id": "rotterdam-sonneveld-house",
+    "city": "rotterdam",
+    "built": "1933",
+    "style": "new-functionalism",
+    "name_nl": "Huis Sonneveld",
+    "name_en": "Sonneveld House",
+    "name_zh": "松內費爾德別墅",
+    "architect_nl": "Brinkman & Van der Vlugt",
+    "architect_en": "Brinkman & Van der Vlugt",
+    "address": "Jongkindstraat 12, Rotterdam",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Huis_Sonneveld",
+    "wikipedia_en": null,
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/rotterdam-sonneveld-house.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.16972,
+     52.22917
+    ]
+   },
+   "properties": {
+    "id": "hilversum-dudok-raadhuis",
+    "city": "hilversum",
+    "built": "1928–1931",
+    "style": "new-functionalism",
+    "name_nl": "Raadhuis van Hilversum",
+    "name_en": "Hilversum Town Hall",
+    "name_zh": "希爾弗瑟姆市政廳",
+    "architect_nl": "Willem Marinus Dudok",
+    "architect_en": "Willem Marinus Dudok",
+    "address": "Dudokpark 1, Hilversum",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Raadhuis_van_Hilversum",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Hilversum_Town_Hall",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/hilversum-dudok-raadhuis.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.153889,
+     52.200556
+    ]
+   },
+   "properties": {
+    "id": "hilversum-zonnestraal",
+    "city": "hilversum",
+    "built": "1926–1928",
+    "style": "new-functionalism",
+    "name_nl": "Sanatorium Zonnestraal",
+    "name_en": "Zonnestraal Sanatorium",
+    "name_zh": "宗內斯特拉爾療養院",
+    "architect_nl": "Jan Duiker",
+    "architect_en": "Jan Duiker",
+    "address": "Loosdrechtseweg 150, Hilversum",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Sanatorium_Zonnestraal",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Zonnestraal_(estate)",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/hilversum-zonnestraal.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.360194,
+     52.012139
+    ]
+   },
+   "properties": {
+    "id": "delft-nieuwe-kerk",
+    "city": "delft",
+    "built": "1396–1496",
+    "style": "gothic",
+    "name_nl": "Nieuwe Kerk (Delft)",
+    "name_en": "New Church, Delft",
+    "name_zh": "新教堂（台夫特）",
+    "architect_nl": "Jacob van der Borch (toren); Hendrick en Pieter de Keyser (praalgraf)",
+    "architect_en": "Jacob van der Borch (tower); Hendrick & Pieter de Keyser (mausoleum)",
+    "address": "Markt 80, Delft",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Nieuwe_Kerk_(Delft)",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Nieuwe_Kerk_(Delft)",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/delft-nieuwe-kerk.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.308333,
+     51.688056
+    ]
+   },
+   "properties": {
+    "id": "denbosch-sint-jan",
+    "city": "denbosch",
+    "built": "1220–1530",
+    "style": "brabantine-gothic",
+    "name_nl": "Sint-Janskathedraal ('s-Hertogenbosch)",
+    "name_en": "St. John's Cathedral, 's-Hertogenbosch",
+    "name_zh": "聖若望主教座堂（斯海爾托亨博斯）",
+    "architect_nl": "Alaert du Hamel (bouwmeester, gotische bouwfase); Lambert Hezenmans (restauratiearchitect)",
+    "architect_en": "Alaert du Hamel (Gothic-era master builder); Lambert Hezenmans (19th–20th c. restoration)",
+    "address": "Torenstraat 16, 's-Hertogenbosch",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Sint-Janskathedraal_('s-Hertogenbosch)",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/St._John%27s_Cathedral_('s-Hertogenbosch)",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/denbosch-sint-jan.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.487778,
+     52.1575
+    ]
+   },
+   "properties": {
+    "id": "leiden-pieterskerk",
+    "city": "leiden",
+    "built": "1390–1572",
+    "style": "gothic",
+    "name_nl": "Pieterskerk (Leiden)",
+    "name_en": "Pieterskerk, Leiden",
+    "name_zh": "聖彼得教堂（萊頓）",
+    "architect_nl": "Rutger van Kampen (vanaf 1391); opgevolgd door Aernt van de Dom en Evert Spoorwater (na 1465)",
+    "architect_en": "Rutger van Kampen (from 1391); succeeded by Aernt van de Dom and Evert Spoorwater (after 1465)",
+    "address": "Pieterskerkhof 1A, Leiden",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Pieterskerk_(Leiden)",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Pieterskerk,_Leiden",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/leiden-pieterskerk.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2955,
+     52.0866
+    ]
+   },
+   "properties": {
+    "id": "denhaag-vredespaleis",
+    "city": "denhaag",
+    "built": "1907–1913",
+    "style": "neo-renaissance",
+    "name_nl": "Vredespaleis",
+    "name_en": "Peace Palace",
+    "name_zh": "和平宮",
+    "architect_nl": "Louis M. Cordonnier; J.A.G. van der Steur (budgetaanpassing)",
+    "architect_en": "Louis M. Cordonnier; J.A.G. van der Steur (budget revisions)",
+    "address": "Carnegieplein 2, Den Haag",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Vredespaleis",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Peace_Palace",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/denhaag-vredespaleis.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.314306,
+     52.080389
+    ]
+   },
+   "properties": {
+    "id": "denhaag-mauritshuis",
+    "city": "denhaag",
+    "built": "1636–1641",
+    "style": "dutch-classicism",
+    "name_nl": "Mauritshuis",
+    "name_en": "Mauritshuis",
+    "name_zh": "莫瑞泰斯皇家美術館",
+    "architect_nl": "Jacob van Campen (Engelstalige bronnen noemen ook Pieter Post)",
+    "architect_en": "Jacob van Campen (English-language sources also credit Pieter Post)",
+    "address": "Plein 29, Den Haag",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Mauritshuis",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Mauritshuis",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/denhaag-mauritshuis.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.8625,
+     51.847778
+    ]
+   },
+   "properties": {
+    "id": "nijmegen-sint-stevenskerk",
+    "city": "nijmegen",
+    "built": "1254–1456",
+    "style": "gothic",
+    "name_nl": "Grote of Sint-Stevenskerk",
+    "name_en": "St. Stephen's Church, Nijmegen",
+    "name_zh": "聖史蒂芬教堂（奈梅亨）",
+    "architect_nl": "(opeenvolgende bouwmeesters; kooromgang naar ontwerp van Gisbert Schairt)",
+    "architect_en": "(successive master builders; ambulatory designed by Gisbert Schairt)",
+    "address": "Sint Stevenskerkhof 62, Nijmegen",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Grote_of_Sint-Stevenskerk",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Saint_Stephen%27s_Church,_Nijmegen",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/nijmegen-sint-stevenskerk.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.47444,
+     51.43889
+    ]
+   },
+   "properties": {
+    "id": "eindhoven-witte-dame",
+    "city": "eindhoven",
+    "built": "1928–1931",
+    "style": "new-functionalism",
+    "name_nl": "De Witte Dame",
+    "name_en": "De Witte Dame",
+    "name_zh": "白衣女士（飛利浦舊廠房）",
+    "architect_nl": "Dirk Roosenburg",
+    "architect_en": "Dirk Roosenburg",
+    "address": "Emmasingel 31, Eindhoven",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Witte_Dame_(gebouw)",
+    "wikipedia_en": null,
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/eindhoven-witte-dame.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.481944,
+     51.434722
+    ]
+   },
+   "properties": {
+    "id": "eindhoven-van-abbemuseum",
+    "city": "eindhoven",
+    "built": "1936 (uitbreiding 2003)",
+    "style": "delft-school",
+    "name_nl": "Van Abbemuseum",
+    "name_en": "Van Abbemuseum",
+    "name_zh": "凡阿貝美術館",
+    "architect_nl": "Alexander Kropholler (1936); Abel Cahen (uitbreiding 2003)",
+    "architect_en": "Alexander Kropholler (1936); Abel Cahen (2003 extension)",
+    "address": "Bilderdijklaan 10, Eindhoven",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Van_Abbemuseum",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Van_Abbemuseum",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/eindhoven-van-abbemuseum.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.711389,
+     52.010833
+    ]
+   },
+   "properties": {
+    "id": "gouda-sint-janskerk",
+    "city": "gouda",
+    "built": "1485–1552",
+    "style": "gothic",
+    "name_nl": "Grote of Sint-Janskerk",
+    "name_en": "Sint-Janskerk (St John's Church)",
+    "name_zh": "豪達聖約翰教堂",
+    "architect_nl": "Bouwmeesters niet overgeleverd",
+    "architect_en": "Master builders unrecorded",
+    "address": "Achter de Kerk 15, Gouda",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Grote_of_Sint-Janskerk_(Gouda)",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Sint_Janskerk",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/gouda-sint-janskerk.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.66,
+     51.814167
+    ]
+   },
+   "properties": {
+    "id": "dordrecht-grote-kerk",
+    "city": "dordrecht",
+    "built": "1285–1470",
+    "style": "brabantine-gothic",
+    "name_nl": "Grote of Onze-Lieve-Vrouwekerk",
+    "name_en": "Grote Kerk (Church of Our Lady), Dordrecht",
+    "name_zh": "多德雷赫特大教堂（聖母教堂）",
+    "architect_nl": "Everaert Spoorwater (leidde de herbouw na de brand van 1457)",
+    "architect_en": "Everaert Spoorwater (led the rebuild after the 1457 fire)",
+    "address": "Lange Geldersekade 2, Dordrecht",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Grote_of_Onze-Lieve-Vrouwekerk_(Dordrecht)",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Grote_Kerk,_Dordrecht",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/dordrecht-grote-kerk.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.562272,
+     53.216503
+    ]
+   },
+   "properties": {
+    "id": "groningen-der-aa-kerk",
+    "city": "groningen",
+    "built": "1425–1492",
+    "style": "brick-gothic",
+    "name_nl": "Der Aa-kerk (Akerk)",
+    "name_en": "Der Aa-kerk (A-Church)",
+    "name_zh": "格羅寧根亞教堂",
+    "architect_nl": "Toren (1718) door stadsbouwmeester Allert Meijer",
+    "architect_en": "Tower (1718) by city architect Allert Meijer",
+    "address": "Akerkhof, Groningen",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Akerk",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Der_Aa-kerk",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/groningen-der-aa-kerk.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.789708,
+     53.202958
+    ]
+   },
+   "properties": {
+    "id": "leeuwarden-oldehove",
+    "city": "leeuwarden",
+    "built": "1529–1532",
+    "style": "gothic",
+    "name_nl": "Oldehove",
+    "name_en": "Oldehove (leaning tower)",
+    "name_zh": "歐德霍夫斜塔",
+    "architect_nl": "Jacob van Aken, na diens overlijden opgevolgd door Cornelis Frederiksz",
+    "architect_en": "Jacob van Aken, succeeded after his death by Cornelis Frederiksz",
+    "address": "Oldehoofsterkerkhof, Leeuwarden",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Oldehove_(Leeuwarden)",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Oldehove_(tower)",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/leeuwarden-oldehove.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6872,
+     50.848817
+    ]
+   },
+   "properties": {
+    "id": "maastricht-sint-servaasbasiliek",
+    "city": "maastricht",
+    "built": "1039–1200",
+    "style": "romanesque",
+    "name_nl": "Sint-Servaasbasiliek",
+    "name_en": "Basilica of Saint Servatius",
+    "name_zh": "聖瑟法斯聖殿",
+    "architect_nl": "Middeleeuwse bouwmeesters onbekend; 19e-eeuwse restauratie geleid door Pierre Cuypers (1866–1900)",
+    "architect_en": "Original medieval builders unrecorded; 19th-century restoration led by Pierre Cuypers (1866–1900)",
+    "address": "Keizer Karelplein 3, Maastricht",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Sint-Servaasbasiliek_(Maastricht)",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Basilica_of_Saint_Servatius",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/maastricht-sint-servaasbasiliek.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3872,
+     52.15517
+    ]
+   },
+   "properties": {
+    "id": "amersfoort-onze-lieve-vrouwetoren",
+    "city": "amersfoort",
+    "built": "1444–1470",
+    "style": "gothic",
+    "name_nl": "Onze Lieve Vrouwetoren",
+    "name_en": "Tower of Our Lady (Onze Lieve Vrouwetoren)",
+    "name_zh": "聖母塔",
+    "architect_nl": "Oorspronkelijke bouwmeester onbekend",
+    "architect_en": "Original architect unrecorded",
+    "address": "Krankeledenstraat 26, Amersfoort",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Onze_Lieve_Vrouwetoren_(Amersfoort)",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Onze_Lieve_Vrouwetoren",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/amersfoort-onze-lieve-vrouwetoren.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.095278,
+     52.509722
+    ]
+   },
+   "properties": {
+    "id": "zwolle-sassenpoort",
+    "city": "zwolle",
+    "built": "c. 1406",
+    "style": "gothic",
+    "name_nl": "Sassenpoort",
+    "name_en": "Sassenpoort",
+    "name_zh": "薩森門",
+    "architect_nl": "Architect onbekend",
+    "architect_en": "Architect unknown",
+    "address": "Sassenstraat, Zwolle",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Sassenpoort",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Sassenpoort",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/zwolle-sassenpoort.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.154722,
+     52.251667
+    ]
+   },
+   "properties": {
+    "id": "deventer-lebuinuskerk",
+    "city": "deventer",
+    "built": "1450–1525",
+    "style": "gothic",
+    "name_nl": "Grote of Lebuïnuskerk",
+    "name_en": "Grote or Lebuïnuskerk (St Lebuinus' Church)",
+    "name_zh": "聖萊布伊努斯大教堂",
+    "architect_nl": "Bouwmeesters onbekend, over meerdere bouwfasen door de eeuwen heen",
+    "architect_en": "Builders unrecorded across multiple building campaigns spanning centuries",
+    "address": "Grote Kerkhof 42, Deventer",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Grote_of_Lebuinuskerk",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Lebuïnuskerk,_Deventer",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/deventer-lebuinuskerk.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.91,
+     51.978889
+    ]
+   },
+   "properties": {
+    "id": "arnhem-sint-eusebiuskerk",
+    "city": "arnhem",
+    "built": "1452–1560",
+    "style": "gothic",
+    "name_nl": "Sint-Eusebiuskerk",
+    "name_en": "St Eusebius' Church (Eusebiuskerk)",
+    "name_zh": "聖尤西比烏斯教堂",
+    "architect_nl": "Oorspronkelijke architect onbekend; belangrijkste bouwheer Karel van Egmond, hertog van Gelre",
+    "architect_en": "Original architect unrecorded; chief patron Karel van Egmond, Duke of Guelders",
+    "address": "Kerkplein 1, Arnhem",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Sint-Eusebiuskerk",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/St_Eusebius'_Church,_Arnhem",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/arnhem-sint-eusebiuskerk.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.611111,
+     51.499
+    ]
+   },
+   "properties": {
+    "id": "middelburg-stadhuis",
+    "city": "middelburg",
+    "built": "1452–1520",
+    "style": "brabantine-gothic",
+    "name_nl": "Stadhuis van Middelburg",
+    "name_en": "Middelburg Town Hall",
+    "name_zh": "米德爾堡市政廳",
+    "architect_nl": "De bouwmeestersfamilie Keldermans uit Mechelen, over meerdere generaties: Andries I, Matthijs I, Jan III, Anthonis I, Rombout II",
+    "architect_en": "The Keldermans family of master builders from Mechelen, across generations: Andries I, Matthijs I, Jan III, Anthonis I, Rombout II",
+    "address": "Markt 1, Middelburg",
+    "wikipedia_nl": "https://nl.wikipedia.org/wiki/Stadhuis_van_Middelburg",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Middelburg_Town_Hall",
+    "url": "https://yunching0513.github.io/Netherlands-historical-map/landmark/middelburg-stadhuis.html"
+   }
+  }
+ ]
+}

@@ -5,7 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Colofon · Methode &amp; bronnen · 學術資訊 — Oude-Kaart Wandeling</title>
 <meta name="description" content="Colofon: methode (RD→Web Mercator herprojectie, PMTiles), databronnen &amp; licenties, citatie (BibTeX), contact — voor onderzoekers en erfgoedinstellingen." />
-<link rel="canonical" href="https://yunching0513.github.io/Netherlands-historical-map/about.html" />
+<link rel="canonical" href="https://yunching0513.github.io/Netherlands-historical-map/about.html"
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Colofon · Methode &amp; bronnen — Oude-Kaart Wandeling" />
+<meta property="og:description" content="Colofon: methode (RD→Web Mercator herprojectie, PMTiles), databronnen &amp; licenties, citatie (BibTeX), contact — voor onderzoekers en erfgoedinstellingen." />
+<meta property="og:url" content="https://yunching0513.github.io/Netherlands-historical-map/about.html" />
+<meta property="og:image" content="https://yunching0513.github.io/Netherlands-historical-map/assets/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://yunching0513.github.io/Netherlands-historical-map/assets/og-image.jpg" />
+ />
 <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
 <style>
   body { font-family: 'Noto Sans TC', system-ui, sans-serif; max-width: 760px; margin: 0 auto;
@@ -21,10 +31,52 @@
         font-family: 'JetBrains Mono', monospace; line-height: 1.6; border-radius: 2px; }
   .lead { color: #807C73; }
   .note { color: #807C73; font-size: 13px; border-left: 3px solid #BBB8AE; padding-left: 12px; margin-top: 28px; }
+  td a, td code { overflow-wrap: anywhere; }
   table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 13.5px; }
   th, td { text-align: left; padding: 6px 10px 6px 0; border-bottom: 1px solid #DAD7CC; vertical-align: top; }
   th { color: #565347; font-weight: 500; }
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Dataset",
+ "name": "Old-Map Stroll — Netherlands historical topographic maps as PMTiles (1815–2021)",
+ "alternateName": "Oude-Kaart Wandeling / 荷蘭古地圖散策",
+ "description": "55 offline PMTiles archives of historical Dutch topographic maps (Kadaster TOPraster / Topotijdreis, years 1815, 1850, 1900, 1925, 1950, 1975, 2021) reprojected from RD (EPSG:28992) to Web Mercator for 21 Dutch cities, plus 32 geo-referenced architecture landmarks and art postcards with verified open licences.",
+ "url": "https://yunching0513.github.io/Netherlands-historical-map/about.html",
+ "identifier": "https://doi.org/10.5281/zenodo.21924251",
+ "sameAs": [
+  "https://doi.org/10.5281/zenodo.21924251",
+  "https://github.com/yunching0513/Netherlands-historical-map"
+ ],
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "creator": {
+  "@type": "Person",
+  "name": "Yunching Wu"
+ },
+ "isBasedOn": "https://www.topotijdreis.nl/",
+ "citation": "© Kadaster, CC-BY 4.0 (Topotijdreis / TOPraster)",
+ "spatialCoverage": {
+  "@type": "Place",
+  "name": "The Netherlands"
+ },
+ "temporalCoverage": "1815/2021",
+ "inLanguage": [
+  "nl",
+  "en",
+  "zh"
+ ],
+ "keywords": [
+  "historical maps",
+  "Netherlands",
+  "Topotijdreis",
+  "PMTiles",
+  "Leaflet",
+  "digital humanities",
+  "oude kaarten"
+ ]
+}
+</script>
 </head>
 <body>
   <h1>Colofon &amp; methode · 學術資訊 · Colophon</h1>
@@ -51,14 +103,21 @@
   <h3>Databronnen &amp; licenties</h3>
   <table>
     <tr><th>Bron</th><th>Gebruik</th><th>Licentie</th></tr>
-    <tr><td>Kadaster — Topotijdreis (via Esri Nederland, ArcGIS Online)</td><td>Historische topografische kaartseries, 1815–heden</td><td>CC BY 4.0</td></tr>
-    <tr><td>PDOK — BRT Achtergrondkaart (Kadaster)</td><td>Actuele basiskaart (straat/grijs)</td><td>CC BY 4.0</td></tr>
+    <tr><td><a href="https://www.topotijdreis.nl" target="_blank" rel="noopener">Kadaster — Topotijdreis</a> (via Esri Nederland, ArcGIS Online)</td><td>Historische topografische kaartseries, 1815–heden</td><td><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></td></tr>
+    <tr><td><a href="https://www.pdok.nl/introductie/-/article/basisregistratie-topografie-brt-topnl" target="_blank" rel="noopener">PDOK — BRT Achtergrondkaart</a> (Kadaster)</td><td>Actuele basiskaart (straat/grijs)</td><td><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></td></tr>
     <tr><td>PDOK — Beeldmateriaal Nederland</td><td>Actuele luchtfoto</td><td>Open data</td></tr>
-    <tr><td>Wikimedia Commons (via <code>action=query&amp;prop=imageinfo</code>)</td><td>Kunst-ansichtkaarten &amp; architectuur-landmarks</td><td>Alleen Public Domain / CC0 / CC-BY(-SA); per afbeelding geverifieerd via <code>extmetadata.LicenseShortName</code></td></tr>
+    <tr><td><a href="https://commons.wikimedia.org/wiki/Commons:Licensing" target="_blank" rel="noopener">Wikimedia Commons</a> (via <code>action=query&amp;prop=imageinfo</code>)</td><td>Kunst-ansichtkaarten &amp; architectuur-landmarks</td><td>Alleen Public Domain / CC0 / CC-BY(-SA); per afbeelding geverifieerd via <code>extmetadata.LicenseShortName</code></td></tr>
     <tr><td>Leaflet, proj4js, PMTiles.js</td><td>Kaartmotor, coördinaattransformatie, offline-tegels</td><td>Open source (zie repo)</td></tr>
   </table>
   <p>Bij elke ansichtkaart en elk landmark staan kunstenaar/architect, jaartal, instelling, licentie en een
-  directe link naar de Commons-bestandspagina. Volledige bronvermelding: <a href="credits.html">credits.html</a>.</p>
+  directe link naar de Commons-bestandspagina. Volledige bronvermelding: <a href="credits.html">credits.html</a>.
+  Elk van de 32 architectuur-landmarks heeft bovendien een eigen statische, doorzoekbare pagina
+  (<a href="landmark/index.html">landmark/</a>) met JSON-LD-metadata, bedoeld als citeerbare,
+  permanente URL per gebouw. Ook elk van de 21 steden heeft een eigen statische stadsgids
+  (<a href="city/index.html">city/</a>) die de historische kaartdekking, landmarks en
+  ansichtkaarten van die stad samenbrengt op één citeerbare URL.</p>
+  <p>De kaartverhalen en landmarks zijn ook als <strong>open data</strong> beschikbaar (GeoJSON en CSV, CC BY 4.0,
+  met schema.org <code>Dataset</code>-metadata): zie <a href="data/index.html">data/</a>.</p>
 
   <h3>Citeren</h3>
   <p>Dit project is gearchiveerd op Zenodo en heeft een permanente DOI:
@@ -108,14 +167,19 @@
   <h3>Data sources &amp; licences</h3>
   <table>
     <tr><th>Source</th><th>Use</th><th>Licence</th></tr>
-    <tr><td>Kadaster — Topotijdreis (hosted by Esri Nederland, ArcGIS Online)</td><td>Historical topographic map series, 1815–present</td><td>CC BY 4.0</td></tr>
-    <tr><td>PDOK — BRT Achtergrondkaart (Kadaster)</td><td>Current base map (street/grey)</td><td>CC BY 4.0</td></tr>
+    <tr><td><a href="https://www.topotijdreis.nl" target="_blank" rel="noopener">Kadaster — Topotijdreis</a> (hosted by Esri Nederland, ArcGIS Online)</td><td>Historical topographic map series, 1815–present</td><td><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></td></tr>
+    <tr><td><a href="https://www.pdok.nl/introductie/-/article/basisregistratie-topografie-brt-topnl" target="_blank" rel="noopener">PDOK — BRT Achtergrondkaart</a> (Kadaster)</td><td>Current base map (street/grey)</td><td><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></td></tr>
     <tr><td>PDOK — Beeldmateriaal Nederland</td><td>Current aerial imagery</td><td>Open data</td></tr>
-    <tr><td>Wikimedia Commons (via <code>action=query&amp;prop=imageinfo</code>)</td><td>Art postcards &amp; architecture landmarks</td><td>Public Domain / CC0 / CC-BY(-SA) only; each image verified via <code>extmetadata.LicenseShortName</code></td></tr>
+    <tr><td><a href="https://commons.wikimedia.org/wiki/Commons:Licensing" target="_blank" rel="noopener">Wikimedia Commons</a> (via <code>action=query&amp;prop=imageinfo</code>)</td><td>Art postcards &amp; architecture landmarks</td><td>Public Domain / CC0 / CC-BY(-SA) only; each image verified via <code>extmetadata.LicenseShortName</code></td></tr>
     <tr><td>Leaflet, proj4js, PMTiles.js</td><td>Map engine, coordinate transform, offline tiles</td><td>Open source (see repo)</td></tr>
   </table>
   <p>Every postcard and landmark lists artist/architect, date, institution, licence and a direct link to
-  the Commons file page. Full attribution: <a href="credits.html">credits.html</a>.</p>
+  the Commons file page. Full attribution: <a href="credits.html">credits.html</a>. Each of the 32
+  architecture landmarks also has its own static, crawlable page
+  (<a href="landmark/index.html">landmark/</a>) with JSON-LD metadata, meant as a stable, citable
+  URL per building. Each of the 21 cities likewise has its own static city guide
+  (<a href="city/index.html">city/</a>) aggregating that city's historical map coverage, landmarks
+  and postcards on one citable URL.</p>
 
   <h3>Citation</h3>
   <p>This project is archived on Zenodo with a permanent DOI:
@@ -163,14 +227,17 @@
   <h3>資料來源與授權</h3>
   <table>
     <tr><th>來源</th><th>用途</th><th>授權</th></tr>
-    <tr><td>Kadaster — Topotijdreis（由 Esri Nederland 於 ArcGIS Online 託管）</td><td>1815 年至今的歷史地形圖系列</td><td>CC BY 4.0</td></tr>
-    <tr><td>PDOK — BRT Achtergrondkaart（Kadaster）</td><td>現況底圖（街道／灰階）</td><td>CC BY 4.0</td></tr>
+    <tr><td><a href="https://www.topotijdreis.nl" target="_blank" rel="noopener">Kadaster — Topotijdreis</a>（由 Esri Nederland 於 ArcGIS Online 託管）</td><td>1815 年至今的歷史地形圖系列</td><td><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></td></tr>
+    <tr><td><a href="https://www.pdok.nl/introductie/-/article/basisregistratie-topografie-brt-topnl" target="_blank" rel="noopener">PDOK — BRT Achtergrondkaart</a>（Kadaster）</td><td>現況底圖（街道／灰階）</td><td><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></td></tr>
     <tr><td>PDOK — Beeldmateriaal Nederland</td><td>現況空照圖</td><td>開放資料</td></tr>
-    <tr><td>Wikimedia Commons（透過 <code>action=query&amp;prop=imageinfo</code>）</td><td>名畫明信片與建築地標</td><td>僅收公眾領域／CC0／CC-BY(-SA)，每張圖經 <code>extmetadata.LicenseShortName</code> 驗證</td></tr>
+    <tr><td><a href="https://commons.wikimedia.org/wiki/Commons:Licensing" target="_blank" rel="noopener">Wikimedia Commons</a>（透過 <code>action=query&amp;prop=imageinfo</code>）</td><td>名畫明信片與建築地標</td><td>僅收公眾領域／CC0／CC-BY(-SA)，每張圖經 <code>extmetadata.LicenseShortName</code> 驗證</td></tr>
     <tr><td>Leaflet、proj4js、PMTiles.js</td><td>地圖引擎、座標轉換、離線圖磚</td><td>開源軟體（詳見原始碼）</td></tr>
   </table>
   <p>每張明信片與地標都標明畫家／建築師、年代、館藏機構、授權，以及 Commons 檔案頁連結。完整致謝：
-  <a href="credits.html">credits.html</a>。</p>
+  <a href="credits.html">credits.html</a>。32 個建築地標各自也有一個獨立的靜態頁面
+  （<a href="landmark/index.html">landmark/</a>），附 JSON-LD 結構化資料，作為每棟建築可長期引用的網址。
+  21 座城市也各自有一個獨立的靜態城市導覽頁
+  （<a href="city/index.html">city/</a>），彙整該城市的歷史地圖涵蓋範圍、建築地標與明信片，作為每座城市可長期引用的網址。</p>
 
   <h3>引用方式</h3>
   <p>本專案已存檔於 Zenodo，具永久 DOI：
@@ -210,6 +277,6 @@
     <a href="https://github.com/protomaps/PMTiles" target="_blank" rel="noopener">PMTiles</a>
   </p>
 
-  <p style="margin-top:40px"><a href="./">← Terug naar de kaart · 回到地圖</a> &nbsp;·&nbsp; <a href="credits.html">Credits</a> &nbsp;·&nbsp; <a href="privacy.html">Privacy</a></p>
+  <p style="margin-top:40px"><a href="./">← Terug naar de kaart · 回到地圖</a> &nbsp;·&nbsp; <a href="city/index.html">Cities</a> &nbsp;·&nbsp; <a href="landmark/index.html">Landmarks</a> &nbsp;·&nbsp; <a href="stories/index.html">Map stories</a> (<a href="stories/thema-water.html">water</a>, <a href="stories/thema-oorlog.html">1940–45</a>, <a href="stories/thema-vestingsteden.html">vestingsteden</a>, <a href="stories/thema-rampen.html">rampen</a>, <a href="stories/thema-stadsplanning.html">planning</a>, <a href="stories/tijdlijn.html">timeline</a>, <a href="stories/kalender.html">calendar</a>) &nbsp;·&nbsp; <a href="data/index.html">Open data</a> &nbsp;·&nbsp; <a href="press.html">Press</a> &nbsp;·&nbsp; <a href="credits.html">Credits</a> &nbsp;·&nbsp; <a href="privacy.html">Privacy</a></p>
 </body>
 </html>

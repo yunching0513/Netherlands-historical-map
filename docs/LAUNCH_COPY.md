@@ -1,5 +1,9 @@
 # Launch copy pack — ready to paste
 
+> ⚠️ **Not live yet (checked 2026-12-31):** links below to `stories/`, `press.html`, `data/`,
+> `city/` and `landmark/` pages return 404 until the branch is merged into `main` (ROADMAP B-50).
+> The app link and `about.html` work. Check with `python3 tools/check_site.py --live`.
+
 > Loop writes; owner posts (and adjusts tone/handle mentions to taste before sending).
 > Live app: https://yunching0513.github.io/Netherlands-historical-map/
 > Suggested screenshot/GIF: the compare-slider on Amsterdam Dam square, 1900 vs today,
@@ -69,8 +73,9 @@ topographic surveys (Kadaster's open TOPraster series, 1815 → present), and �
 physically there — it tracks your GPS so the old map moves with you as you walk.
 
 Also has: public-domain art postcards that "appear" when you're near the real-world
-spot they were painted, Amsterdam School architecture walks with photos, and offline
-GPS walk recording with a shareable route card at the end.
+spot they were painted, architecture-walk landmarks across all 21 cities (Amsterdam
+School icons, Gothic cathedrals, De Stijl, Hanseatic town halls) with photos, and
+offline GPS walk recording with a shareable route card at the end.
 
 Data: Kadaster Topotijdreis/TOPraster (CC-BY 4.0), Wikimedia Commons for imagery, all
 attributed on the about/colofon page. Method: RD (EPSG:28992) tiles reprojected
@@ -122,8 +127,9 @@ https://yunching0513.github.io/Netherlands-historical-map/
 Walk around Amsterdam and drag a slider to see the historical Kadaster maps (going back
 to 1815) fade in over the current streets, synced to your real GPS position. Also has
 old art postcards that pop up when you're near where they were painted, and a
-self-guided Amsterdam School architecture walk (Het Schip, De Dageraad, Scheepvaarthuis,
-etc.) with photos and short histories.
+self-guided architecture walk covering all 21 cities — Amsterdam School icons (Het
+Schip, De Dageraad, Scheepvaarthuis) plus Gothic cathedrals, Hanseatic town halls and
+Rietveld's De Stijl house elsewhere — with photos and short histories.
 
 Free, no account, works offline once loaded (good for the metro). Data is Kadaster
 Topotijdreis (open license, credited in-app). If you try the architecture walk and
@@ -153,8 +159,9 @@ Technical bits that might interest this crowd:
   Kadaster has digitized.
 - A couple of "extra" layers on top of the core map: public-domain art postcards
   (Rijksmuseum etc.) geolocated to where the scene was painted, so they surface as you
-  physically approach the spot; and a self-guided Amsterdam School architecture walk with
-  photos sourced/licensed from Wikimedia Commons.
+  physically approach the spot; and a self-guided architecture walk (32 landmarks across
+  all 21 cities, Amsterdam School to Gothic to De Stijl) with photos sourced/licensed
+  from Wikimedia Commons — each landmark also gets its own static page for search/citation.
 - GPS walk recording with noise filtering (drops readings with >80m accuracy or <3m
   step), local storage of past walks, GeoJSON export, and a composited share-card image.
 - No account, no tracking beyond a cookieless pageview counter (GoatCounter). Trilingual
@@ -209,8 +216,9 @@ per-city into offline PMTiles archives.
 
 **3/**
 Extra layers: public-domain art postcards that "develop" as you walk toward the real
-spot they were painted, and a self-guided Amsterdam School architecture walk with
-photos + short histories, sourced/licensed via Wikimedia Commons.
+spot they were painted, and a self-guided architecture walk spanning all 21 cities
+(Amsterdam School, Gothic cathedrals, De Stijl) with photos + short histories,
+sourced/licensed via Wikimedia Commons.
 
 **4/**
 No account, no ads, cookieless analytics only. Free and open — methodology + full
@@ -238,3 +246,121 @@ legt, GPS-gesynchroniseerd, werkt offline. 21 steden, CC-BY data netjes vermeld,
 open source.
 
 https://yunching0513.github.io/Netherlands-historical-map/
+
+---
+
+## Theme-page variant — r/thenetherlands (NL, post the *story*, not the app)
+
+> Why: a launch post about "an app" is self-promotion; a post about *how nine Dutch cities lived
+> with water*, with the map as evidence, is content. The theme page carries its own share card
+> (then/now image per story, B-40) and every story deep-links into the exact map view.
+> Link: https://yunching0513.github.io/Netherlands-historical-map/stories/thema-water.html
+
+**Title (NL):** Hoe tien Nederlandse steden met water leefden — 200 jaar Kadaster-kaarten naast elkaar (Haarlemmermeer, Biesbosch, Catharijnesingel, grachtengordel…)
+
+**Body (NL):**
+
+Ik heb tien korte "kaartverhalen" geschreven waarin je met één klik de oude Kadaster-kaart
+(Topotijdreis, CC-BY 4.0) naast de kaart van nu ziet, precies op de plek waar het verhaal over gaat:
+de drooglegging van de Haarlemmermeer (1849–52), de Sint-Elisabethsvloed en de Biesbosch bij
+Dordrecht, de gedempte en weer geopende Catharijnesingel in Utrecht, de Binnendieze in Den Bosch,
+de grachtengordel van 1613 en meer.
+
+https://yunching0513.github.io/Netherlands-historical-map/stories/thema-water.html
+
+Alle teksten staan in het Nederlands, Engels en Chinees; ik ben zelf Taiwanees en geen historicus,
+dus correcties uit lokale archieven of heemkundekringen zijn heel welkom.
+
+**First comment (NL):** Er zijn nog vier andere thema's: 1940–1945 (Rotterdam, Middelburg, Nijmegen,
+Arnhem, Groningen), vestingsteden, rampen en herbouw, en meten/plannen/uitbreiden — allemaal via
+https://yunching0513.github.io/Netherlands-historical-map/stories/index.html
+
+## Theme-page variant — r/MapPorn (EN)
+
+**Title (EN):** Amsterdam in 1815 vs today: the 1613 canal ring still held the whole city two centuries later [Kadaster, CC-BY 4.0]
+
+**Image:** `assets/og/story/amsterdam-grachtengordel.jpg` (1200×630, attribution baked in).
+
+**First comment (EN):** Source maps: Kadaster Topotijdreis (1815) and BRT Achtergrondkaart (today),
+both CC-BY 4.0. Interactive version with a slider, plus 28 more Dutch then/now stories:
+https://yunching0513.github.io/Netherlands-historical-map/stories/amsterdam-grachtengordel.html
+
+---
+
+## Anniversary calendar — one story per date (repeatable every year)
+
+> Why: dated hooks give a reason to post the same evergreen pages again each year, and local
+> media/archives already publish on these days (easy quote-tweets, easy pitch). Post the story
+> link on the date (or the morning before) with its share card; NL first, EN second.
+
+| date | story link (`stories/…`) | hook (NL) |
+|---|---|---|
+| 1 Jan | `eindhoven-groot-eindhoven.html` | 1 januari 1920: vijf gemeenten worden Groot-Eindhoven |
+| 12 Jan | `leiden-buskruitramp.html` | 12 januari 1807: het kruitschip ontploft op het Rapenburg |
+| 22 Feb | `nijmegen-1944.html` | 22 februari 1944: het bombardement op Nijmegen |
+| 13–16 Apr | `groningen-grote-markt-1945.html` | De bevrijding van Groningen en de brand op de Grote Markt |
+| 5 May | `thema-oorlog.html` | Bevrijdingsdag: vijf steden, toen en nu |
+| 14 May | `rotterdam-1940.html` | 14 mei 1940: het bombardement en het Basisplan |
+| 17 May | `middelburg-1940.html` | 17 mei 1940: de brand in Middelburg |
+| 1 Aug | `utrecht-dom-1674.html` | 1 augustus 1674: de storm die het schip van de Dom wegblies |
+| 17 Sep | `arnhem-1944.html` | 17 september 1944: Market Garden begint |
+| 20 Sep | `haarlem-spoorweg-1839.html` | 20 september 1839: de eerste trein van Nederland rijdt Amsterdam–Haarlem |
+| 2nd weekend Sep | `../landmark/index.html` | Open Monumentendag: 32 gebouwen op de oude kaart |
+| 3 Oct | `leiden-ontzet-1574.html` | 3 oktober 1574: Leidens Ontzet — de vloot voer over ondergelopen land |
+| 18–19 Nov | `dordrecht-eiland.html` | De Sint-Elisabethsvloed van 1421 en het ontstaan van de Biesbosch |
+
+### Ready to paste: January dates (added 2026-12-31)
+
+> Post only after B-50 is merged: both links return 404 until then. Image: tap "Deel deze dag als
+> kaartje" under the time slider on the day itself (square card, credits included), or use
+> `assets/og/story/<id>.jpg`.
+
+**1 January, Eindhoven**
+
+> **NL:** Op 1 januari 1920 werden Woensel, Stratum, Strijp, Gestel en Tongelre samengevoegd met
+> Eindhoven. Op de kaart van rond 1900 zijn het nog losse dorpen om een klein stadje. Kaart van toen
+> naast die van nu: https://yunching0513.github.io/Netherlands-historical-map/stories/eindhoven-groot-eindhoven.html (kaarten © Kadaster, CC-BY 4.0)
+>
+> **EN:** On 1 January 1920 five villages were merged into Eindhoven, driven by the growth of Philips.
+> The map of c. 1900 still shows them as separate places around a small town. Then and now, same link.
+
+**12 January, Leiden**
+
+> **NL:** Op 12 januari 1807 ontplofte midden in Leiden een schip met buskruit. Ruim 150 mensen kwamen
+> om. Op de kaart van 1815 is de open plek nog te zien; nu ligt daar het Van der Werfpark.
+> https://yunching0513.github.io/Netherlands-historical-map/stories/leiden-buskruitramp.html (kaarten © Kadaster, CC-BY 4.0)
+>
+> **EN:** On 12 January 1807 a ship loaded with gunpowder exploded in the centre of Leiden, killing more
+> than 150 people. The gap is still visible on the 1815 map; today it is a park. Same link.
+
+### Timeline post (any quiet week)
+
+The new `stories/tijdlijn.html` turns all 32 stories into one chronological list (768–2016).
+Suggested r/thenetherlands / Bluesky copy:
+
+> **NL:** 1250 jaar Nederlandse stad in 32 kaarten — van Lebuinus in Deventer (ca. 768) tot de
+> Spiegelwaal in Nijmegen (2016). Elk jaartal opent de oude Kadaster-kaart op precies die plek.
+> https://yunching0513.github.io/Netherlands-historical-map/stories/tijdlijn.html
+>
+> **EN:** 1,250 years of the Dutch city in 32 old maps, 768–2016 — each date opens the historical
+> Kadaster map at exactly that spot. (same link)
+
+### Kaartkalender + open data (added 2026-12-17)
+
+`stories/kalender.html` lists the anniversary dates above as one page (12 dates; it highlights today
+or the next date automatically), and the app now shows the same "Vandaag / binnenkort in de
+kaartgeschiedenis" strip under the time slider. Use the calendar link as the evergreen URL in bios
+or a pinned post; it stays current all year.
+
+> **NL (Bluesky/Mastodon bio-link of pinned post):** Elke gedenkdag in de Nederlandse stadsgeschiedenis
+> op de oude Kadaster-kaart — van de buskruitramp in Leiden (12 jan 1807) tot de eerste trein (20 sep 1839).
+> https://yunching0513.github.io/Netherlands-historical-map/stories/kalender.html
+
+Open data post (r/gis, r/datasets, r/openstreetmap-NL, DH mailing lists — a research/reuse audience,
+not a general one):
+
+> **EN:** I released the content layer of my Dutch historical-map app as open data: 32 then/now map
+> stories (768–2016, NL/EN/ZH, with key year, anniversary date, point and deep links into exact
+> Kadaster Topotijdreis map views) + 32 architecture landmarks, as GeoJSON/CSV under CC-BY 4.0,
+> with schema.org Dataset metadata and a Zenodo DOI.
+> https://yunching0513.github.io/Netherlands-historical-map/data/index.html
